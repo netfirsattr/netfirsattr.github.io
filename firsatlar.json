@@ -1,5 +1,19 @@
 [
   {
+    "urun_id": "pzr_14725836456415648645",
+    "baslik": "nar ekşisi",
+    "magaza": "PAZARAMA",
+    "kategori": "diger",
+    "fiyat": 225.0,
+    "eski_fiyat": 0.0,
+    "indirim": 25,
+    "url": "https://www.pazarama.com/nar-eksisi-p-14725836456415648645",
+    "img_url": "https://img.pzrmcdn.com/mnresize/452/448/asset/14725836456415648645/images/narekisi-1d392b84d-aeac-4c33-a016-f1f0cf8e1003.png",
+    "son_ts": 1797103308.8413906,
+    "kod": "1121",
+    "kategori_ad": "Diğer"
+  },
+  {
     "urun_id": "pzr_DFNuzum01",
     "baslik": "Besni üzümü",
     "magaza": "PAZARAMA",
@@ -823,20 +837,6 @@
     "img_url": "https://cdn.akakce.com/x/tp-link/tp-link-archer-vx1800v-dual-bant-4-port-wifi-6-adsl2-vdsl-modem-ax1800.jpg",
     "son_ts": 1796875581.3718433,
     "kod": "1036",
-    "kategori_ad": "Diğer"
-  },
-  {
-    "urun_id": "ty_84a2cf001471",
-    "baslik": "Apple iPhone 18 Pro 256GB Burgundy",
-    "magaza": "TRENDYOL",
-    "kategori": "diger",
-    "fiyat": 132041.23,
-    "eski_fiyat": 0.0,
-    "indirim": 20,
-    "url": "https://www.trendyol.com/apple/iphone-18-pro-256gb-burgundy-p-1198082308",
-    "img_url": "https://cdn.dsmcdn.com/ty2003/prod/QC_ENRICHMENT/20261101/12/2f93aff4-6cfd-340c-8694-386ddc0b9316/1_org_zoom.jpg",
-    "son_ts": 1796875444.534524,
-    "kod": "1021",
     "kategori_ad": "Diğer"
   }
 ]
