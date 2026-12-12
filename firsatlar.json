@@ -1,5 +1,19 @@
 [
   {
+    "urun_id": "pzr_8683190364385",
+    "baslik": "Yeni Mahsul Dogal Katkisiz Domates Kurusu 500 Gr Naturel Kurutulmus",
+    "magaza": "PAZARAMA",
+    "kategori": "ev_yasam",
+    "fiyat": 238.0,
+    "eski_fiyat": 0.0,
+    "indirim": 15,
+    "url": "https://www.pazarama.com/yeni-mahsul-dogal-katkisiz-domates-kurusu-500-gr-naturel-kurutulmus-p-8683190364385",
+    "img_url": "https://img.pzrmcdn.com/mnresize/452/448/asset/8683190364385/images/yenimahsldoalkatkszdomateskurusu500grnatrelkurutulmu-1bfcf3529-f5d4-4fc5-8f99-42827be58380.png",
+    "son_ts": 1797092451.5579062,
+    "kod": "1103",
+    "kategori_ad": "Ev & Yaşam"
+  },
+  {
     "urun_id": "tg_e7af4f93f717",
     "baslik": "Melwiss Chocolate Sütlü Çikolata Sosu 330Gr",
     "magaza": "N11",
@@ -823,20 +837,6 @@
     "img_url": "https://cdn.akakce.com/x/apple/apple-earpods-myqy3tu-a-type-c-kulak-ici.jpg",
     "son_ts": 1796873633.6705015,
     "kod": "1038",
-    "kategori_ad": "Teknoloji"
-  },
-  {
-    "urun_id": "amz_B0G4HH2MGF",
-    "baslik": "Minesk G150 Turbo Jet Fan Hava Üfleyici - 【Turbo Modda 150 Gram Hava Basıncı】- Çok Amaçlı Kullanım (Klavye, Ev, Araba Te",
-    "magaza": "AMAZON",
-    "kategori": "teknoloji",
-    "fiyat": 1764.0,
-    "eski_fiyat": 0.0,
-    "indirim": 20,
-    "url": "https://www.amazon.com.tr/dp/B0G4HH2MGF",
-    "img_url": "https://m.media-amazon.com/images/I/71Nd5rkJ5-L._AC_SL500_.jpg?aicid=discounts-widgets-horizonte",
-    "son_ts": 1796873629.022725,
-    "kod": "1037",
     "kategori_ad": "Teknoloji"
   }
 ]
