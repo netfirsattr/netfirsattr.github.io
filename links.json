@@ -1,4 +1,76 @@
 {
+  "1103": {
+    "target": "https://www.pazarama.com/yeni-mahsul-dogal-katkisiz-domates-kurusu-500-gr-naturel-kurutulmus-p-8683190364385?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.pazarama.com/yeni-mahsul-dogal-katkisiz-domates-kurusu-500-gr-naturel-kurutulmus-p-8683190364385",
+    "store": "PAZARAMA",
+    "title": "Yeni Mahsul Dogal Katkisiz Domates Kurusu 500 Gr Naturel Kurutulmus",
+    "discount": 15,
+    "coupon": ""
+  },
+  "1102": {
+    "target": "https://www.n11.com/urun/arac-bagaj-duzenleyici-canta-organizer-48029794?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/arac-bagaj-duzenleyici-canta-organizer-48029794",
+    "store": "N11",
+    "title": "Araç Bagaj Düzenleyici Çanta Organizer",
+    "discount": 16,
+    "coupon": ""
+  },
+  "1101": {
+    "target": "https://www.n11.com/urun/bower-innovations-pure-bluetooth-mikrofonlu-kulak-ustu-kulaklik-1632577?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/bower-innovations-pure-bluetooth-mikrofonlu-kulak-ustu-kulaklik-1632577",
+    "store": "N11",
+    "title": "Bower Innovations Pure Bluetooth Mikrofonlu Kulak Üstü Kulaklık",
+    "discount": 17,
+    "coupon": ""
+  },
+  "1099": {
+    "target": "https://www.n11.com/urun/opalescence-cool-mint-beyazlatici-100-ml-florurlu-dis-macunu-2414528?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/opalescence-cool-mint-beyazlatici-100-ml-florurlu-dis-macunu-2414528",
+    "store": "N11",
+    "title": "Opalescence Cool Mint Beyazlatıcı 100 ML Florürlü Diş Macunu",
+    "discount": 51,
+    "coupon": ""
+  },
+  "1100": {
+    "target": "https://www.n11.com/urun/ceha-kilitli-4lu-metal-ayakkabilik-beyaz-kayk-4-ab9010kl-21320594?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/ceha-kilitli-4lu-metal-ayakkabilik-beyaz-kayk-4-ab9010kl-21320594",
+    "store": "N11",
+    "title": "Ceha Kilitli 4'lü Metal Ayakkabılık Beyaz - K.AYK-4 /AB9010/KL",
+    "discount": 23,
+    "coupon": ""
+  },
+  "1098": {
+    "target": "https://www.n11.com/urun/adidas-erkek-sweatshirt-ent22-hoody-h57513-001-54315741?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/adidas-erkek-sweatshirt-ent22-hoody-h57513-001-54315741",
+    "store": "N11",
+    "title": "Adidas Erkek Sweatshirt Ent22 Hoody H57513 001",
+    "discount": 30,
+    "coupon": ""
+  },
+  "1097": {
+    "target": "https://www.n11.com/urun/anatomik-soft-flex-tabanlik-super-avantaj-paketi-5li-seri-36-45-36-155444304?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/anatomik-soft-flex-tabanlik-super-avantaj-paketi-5li-seri-36-45-36-155444304",
+    "store": "N11",
+    "title": "Anatomik Soft Flex Tabanlık Süper Avantaj Paketi 5'li Seri 36-45 36",
+    "discount": 60,
+    "coupon": ""
+  },
+  "1096": {
+    "target": "https://www.n11.com/urun/waldern-bsnarac-araba-bahce-sulama-sarjli-yuksek-basincli-yikama-tabancasi-99283369?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/waldern-bsnarac-araba-bahce-sulama-sarjli-yuksek-basincli-yikama-tabancasi-99283369",
+    "store": "N11",
+    "title": "Waldern BSNARAC Araba Bahçe Sulama Şarjlı Yüksek Basınçlı Yıkama Tabancası",
+    "discount": 33,
+    "coupon": ""
+  },
+  "1095": {
+    "target": "https://www.n11.com/urun/tefal-express-steam-fv2844-2400-w-buharli-utu-35507032?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/tefal-express-steam-fv2844-2400-w-buharli-utu-35507032",
+    "store": "N11",
+    "title": "Tefal Express Steam FV2844 2400 W Buharlı Ütü",
+    "discount": 33,
+    "coupon": ""
+  },
   "1093": {
     "target": "https://www.trendyol.com/momordica/coconut-mix-250-ml-p-974364895?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.trendyol.com/momordica/coconut-mix-250-ml-p-974364895",
@@ -7,21 +79,53 @@
     "discount": 1,
     "coupon": ""
   },
-  "1092": {
-    "target": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMlNwM3hGUjA5SHRFMXJkVTh3NzZDaWNlejg2Qjl3SktRak4xcU45QU10U05mOGt1cmNYdTdEazZtZ2F5bHJDejZ2UkM1djh4Z1ZsYU1yYTU3c3ltWGlMa21sOWx4ME5zRkhWYzhhdm1ZMU9Pc0ZpZ1VFLU91SkNXbThNUGl0TWgyT01QNV9YdlBUQm9jckR0Wk9HUlJacTk5Z2gxWHZLQXBaNGZKUDJ5NXlYQVVRUHRDeTdYYTJJNA?oc=5&utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMlNwM3hGUjA5SHRFMXJkVTh3NzZDaWNlejg2Qjl3SktRak4xcU45QU10U05mOGt1cmNYdTdEazZtZ2F5bHJDejZ2UkM1djh4Z1ZsYU1yYTU3c3ltWGlMa21sOWx4ME5zRkhWYzhhdm1ZMU9Pc0ZpZ1VFLU91SkNXbThNUGl0TWgyT01QNV9YdlBUQm9jckR0Wk9HUlJacTk5Z2gxWHZLQXBaNGZKUDJ5NXlYQVVRUHRDeTdYYTJJNA?oc=5",
-    "store": "GSPARA",
-    "title": "",
-    "discount": 0,
+  "1094": {
+    "target": "https://www.n11.com/urun/72-parca-manyetik-yapi-bloklari-egitici-miknatisli-insa-oyuncagi-154363579?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/72-parca-manyetik-yapi-bloklari-egitici-miknatisli-insa-oyuncagi-154363579",
+    "store": "N11",
+    "title": "Parça Manyetik Yapı Blokları Eğitici Mıknatıslı İnşa Oyuncağı",
+    "discount": 60,
     "coupon": ""
   },
-  "1091": {
-    "target": "https://sl.n11.com/n/vDvr2mL?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://sl.n11.com/n/vDvr2mL",
-    "store": "N11",
-    "title": "Melwiss Chocolate Sütlü Çikolata Sosu 330Gr",
-    "discount": 79,
-    "coupon": "🎟️ 750 TL Üzeri 250 TL Kupon (6 adetle birim: 105 TL)"
+  "1055": {
+    "target": "https://www.amazon.com.tr/dp/B09QCZB2YC?tag=netfirsattr-21&ascsubtag=__SRC___1055",
+    "raw": "https://www.amazon.com.tr/dp/B09QCZB2YC",
+    "store": "AMAZON",
+    "title": "Hawk Gaming Chair Fab V4 Siyah Kumaş Oyuncu Koltuğu",
+    "discount": 50,
+    "coupon": ""
+  },
+  "1012": {
+    "target": "https://www.trendyol.com/gloceans-feel-the-glow/peptide-complex-keratin-sac-dokulmesine-karsi-saglikli-sac-uzatan-onarici-besleyici-sampuan-p-1057332988?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.trendyol.com/gloceans-feel-the-glow/peptide-complex-keratin-sac-dokulmesine-karsi-saglikli-sac-uzatan-onarici-besleyici-sampuan-p-1057332988",
+    "store": "TRENDYOL",
+    "title": "gloceans feel the glow Peptide Complex & Keratin Saç Dökülmesine Karşı Sağlıklı Saç Uzatan Onarıcı Besleyici Şampuan",
+    "discount": 20,
+    "coupon": ""
+  },
+  "1052": {
+    "target": "https://www.amazon.com.tr/GamePower-Triple-Kablosuz-Bluetooth-Kulakl%C4%B1k/dp/B0FJGD2NJ2?tag=netfirsattr-21&ascsubtag=__SRC___1052",
+    "raw": "https://www.amazon.com.tr/GamePower-Triple-Kablosuz-Bluetooth-Kulakl%C4%B1k/dp/B0FJGD2NJ2",
+    "store": "AMAZON",
+    "title": "GamePower Aero Ultra Siyah Triple Mode (Kablosuz/Bluetooth/2.4G) Gaming (Oyuncu) Kulaklık",
+    "discount": 50,
+    "coupon": ""
+  },
+  "1033": {
+    "target": "https://www.hepsiburada.com/classone-m40-gaming-laptop-sogutucu-notebook-standi-mavi-led-14-15-6-17-inch-uyumlu-2-fan-2-usb-p-HBCV00006SQNPK?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.hepsiburada.com/classone-m40-gaming-laptop-sogutucu-notebook-standi-mavi-led-14-15-6-17-inch-uyumlu-2-fan-2-usb-p-HBCV00006SQNPK",
+    "store": "HEPSIBURADA",
+    "title": "Classone M40 Gaming Laptop Soğutucu  Notebook Standı, Mavi LED ,14-15.6-17 Inch Uyumlu, 2 Fan, 2 USB",
+    "discount": 20,
+    "coupon": ""
+  },
+  "1018": {
+    "target": "https://www.trendyol.com/alfagift/3x3-metre-8-fonksiyonlu-300-ledli-perde-led-isik-uzaktan-kumandali-usb-kancali-dekoratif-gun-isigi-p-101202249?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.trendyol.com/alfagift/3x3-metre-8-fonksiyonlu-300-ledli-perde-led-isik-uzaktan-kumandali-usb-kancali-dekoratif-gun-isigi-p-101202249",
+    "store": "TRENDYOL",
+    "title": "ALFAGİFT 3x3 Metre 8 Fonksiyonlu 300 Ledli Perde Led Işık-Uzaktan Kumandalı USB Kancalı Dekoratif Gün Işığı",
+    "discount": 20,
+    "coupon": ""
   },
   "1085": {
     "target": "https://www.hepsiburada.com/casper-nirvana-a80-1342-bv00x-v-s-intel-core-i5-13420h-16gb-500gb-ssd-freedos-23-8-all-in-one-bilgisayar-p-HBCV00007AW2FM?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
@@ -31,12 +135,124 @@
     "discount": 50,
     "coupon": ""
   },
-  "1090": {
-    "target": "https://www.amazon.com.tr/dp/B0C3W8FSQH?tag=netfirsattr-21&ascsubtag=__SRC___1090",
-    "raw": "https://www.amazon.com.tr/dp/B0C3W8FSQH",
+  "1022": {
+    "target": "https://www.amazon.com.tr/dp/B0F4QN67XW?tag=netfirsattr-21&ascsubtag=__SRC___1022",
+    "raw": "https://www.amazon.com.tr/dp/B0F4QN67XW",
     "store": "AMAZON",
-    "title": "Eti Nero Kakaolu Bisküvi 110 g x 18 Adet",
-    "discount": 27,
+    "title": "Tommy Hilfiger TJM ESSENTIAL JACKET EXT Erkek Diğer Ceketler Dark Night Navy L",
+    "discount": 41,
+    "coupon": ""
+  },
+  "1004": {
+    "target": "https://www.amazon.com.tr/dp/B0DSWJ6CWT?tag=netfirsattr-21&ascsubtag=__SRC___1004",
+    "raw": "https://www.amazon.com.tr/dp/B0DSWJ6CWT",
+    "store": "AMAZON",
+    "title": "Tommy Hilfiger TJM SLIM ESS SWEATER EXT Erkek Kazak Dark Blue XL",
+    "discount": 20,
+    "coupon": ""
+  },
+  "1009": {
+    "target": "https://www.trendyol.com/shell/helix-hx8-5w-30-sentetik-motor-yagi-4l-p-36979513?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.trendyol.com/shell/helix-hx8-5w-30-sentetik-motor-yagi-4l-p-36979513",
+    "store": "TRENDYOL",
+    "title": "Ücretsiz yağ değişimi (Shell istasyonlar)",
+    "discount": 15,
+    "coupon": ""
+  },
+  "1001": {
+    "target": "https://www.amazon.com.tr/dp/B0DFHKSLLP?tag=netfirsattr-21&ascsubtag=__SRC___1001",
+    "raw": "https://www.amazon.com.tr/dp/B0DFHKSLLP",
+    "store": "AMAZON",
+    "title": "L'OR Advent Takvimi 2026 Nespresso Uyumlu Alüminyum Kapsül Kahve 24 Adet",
+    "discount": 32,
+    "coupon": ""
+  },
+  "1007": {
+    "target": "https://www.trendyol.com/relax/bluetoothlu-uzaktan-kumandali-portatif-yurume-ve-kosu-bandi-rl-890-p-1061070593?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.trendyol.com/relax/bluetoothlu-uzaktan-kumandali-portatif-yurume-ve-kosu-bandi-rl-890-p-1061070593",
+    "store": "TRENDYOL",
+    "title": "Relax Bluetoothlu Uzaktan Kumandalı Portatif Yürüme Ve Koşu Bandı RL-890",
+    "discount": 20,
+    "coupon": ""
+  },
+  "1016": {
+    "target": "https://www.trendyol.com/fantom/pratic-s-p1200-toz-torbasiz-dikey-supurge-antrasit-p-35509789?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.trendyol.com/fantom/pratic-s-p1200-toz-torbasiz-dikey-supurge-antrasit-p-35509789",
+    "store": "TRENDYOL",
+    "title": "FANTOM Pratıc-S P1200 Toz Torbasız Dikey Süpürge Antrasit",
+    "discount": 20,
+    "coupon": ""
+  },
+  "1082": {
+    "target": "https://www.hepsiburada.com/hp-victus-intel-core-i5-13420h-16gb-512gb-ssd-rtx4050-windows-11-home-15-6-tasinabilir-bilgisayar-b7tg7ea-p-HBCV00008YPL3K?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.hepsiburada.com/hp-victus-intel-core-i5-13420h-16gb-512gb-ssd-rtx4050-windows-11-home-15-6-tasinabilir-bilgisayar-b7tg7ea-p-HBCV00008YPL3K",
+    "store": "HEPSIBURADA",
+    "title": "HP Victus Intel Core i5 13420H 16GB 512GB SSD RTX4050 Windows 11 Home 15,6\" Taşınabilir Bilgisayar B7TG7EA",
+    "discount": 25,
+    "coupon": ""
+  },
+  "1044": {
+    "target": "https://www.trendyol.com/the-touch-by-seda-altin/sandalwood-reed-diffuser-cubuklu-oda-kokusu-110-ml-p-1221322584?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.trendyol.com/the-touch-by-seda-altin/sandalwood-reed-diffuser-cubuklu-oda-kokusu-110-ml-p-1221322584",
+    "store": "TRENDYOL",
+    "title": "The Touch By Seda Altın Sandalwood Reed Diffuser - Çubuklu Oda Kokusu 110 ML",
+    "discount": 50,
+    "coupon": ""
+  },
+  "1021": {
+    "target": "https://www.trendyol.com/apple/iphone-18-pro-256gb-burgundy-p-1198082308?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.trendyol.com/apple/iphone-18-pro-256gb-burgundy-p-1198082308",
+    "store": "TRENDYOL",
+    "title": "Apple iPhone 18 Pro 256GB Burgundy",
+    "discount": 20,
+    "coupon": ""
+  },
+  "1017": {
+    "target": "https://www.amazon.com.tr/dp/B0CHFG8XBZ?tag=netfirsattr-21&ascsubtag=__SRC___1017",
+    "raw": "https://www.amazon.com.tr/dp/B0CHFG8XBZ",
+    "store": "AMAZON",
+    "title": "Tapo TP-Link C211 2K 3MP Yatay ve Dikey Ev Güvenliği Wi-Fi Kamerası",
+    "discount": 20,
+    "coupon": ""
+  },
+  "1020": {
+    "target": "https://www.trendyol.com/milenyum/15-gr-2-li-burma-mucevher-22-ayar-bilezik-mucevher-p-117372098?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.trendyol.com/milenyum/15-gr-2-li-burma-mucevher-22-ayar-bilezik-mucevher-p-117372098",
+    "store": "TRENDYOL",
+    "title": "Milenyum 15 gr 2'li Burma Mücevher 22 Ayar Bilezik | Mücevher",
+    "discount": 20,
+    "coupon": ""
+  },
+  "1088": {
+    "target": "https://www.hepsiburada.com/hp-653-black-siyah-kartus-3ym75ae-p-HBV000018JGZT?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.hepsiburada.com/hp-653-black-siyah-kartus-3ym75ae-p-HBV000018JGZT",
+    "store": "HEPSIBURADA",
+    "title": "HP 653 Black Siyah Kartuş 3YM75AE",
+    "discount": 50,
+    "coupon": ""
+  },
+  "1036": {
+    "target": "https://www.teknosa.com/tp-link-archer-vx1800v-ax1800-cift-bantli-wifi-6-vdsladsl-modem-router-p-125349503?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.teknosa.com/tp-link-archer-vx1800v-ax1800-cift-bantli-wifi-6-vdsladsl-modem-router-p-125349503",
+    "store": "TEKNOSA",
+    "title": "TP-Link Archer VX1800V 4 Port 1800 Mbps VDSL2 Modem",
+    "discount": 33,
+    "coupon": ""
+  },
+  "1043": {
+    "target": "https://www.trendyol.com/the-touch-by-seda-altin/fresh-floral-reed-diffuser-cubuklu-oda-kokusu-110-ml-p-1221322336?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.trendyol.com/the-touch-by-seda-altin/fresh-floral-reed-diffuser-cubuklu-oda-kokusu-110-ml-p-1221322336",
+    "store": "TRENDYOL",
+    "title": "The Touch By Seda Altın Fresh Floral Reed Diffuser - Çubuklu Oda Kokusu 110 ML",
+    "discount": 20,
+    "coupon": ""
+  },
+  "1061": {
+    "target": "https://www.hepsiburada.com/lenovo-ideapad-slim-3-intel-core-i5-13420h-16gb-512gb-ssd-freedos-15-3-tasinabilir-bilgisayar-83k101letr-p-HBCV0000HIMIIX?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.hepsiburada.com/lenovo-ideapad-slim-3-intel-core-i5-13420h-16gb-512gb-ssd-freedos-15-3-tasinabilir-bilgisayar-83k101letr-p-HBCV0000HIMIIX",
+    "store": "HEPSIBURADA",
+    "title": "Lenovo Ideapad Slim 3 Intel Core i5 13420H 16GB 512GB SSD Freedos 15.3\" Taşınabilir Bilgisayar 83K101LETR",
+    "discount": 25,
     "coupon": ""
   },
   "1084": {
@@ -55,12 +271,44 @@
     "discount": 50,
     "coupon": ""
   },
-  "1082": {
-    "target": "https://www.hepsiburada.com/hp-victus-intel-core-i5-13420h-16gb-512gb-ssd-rtx4050-windows-11-home-15-6-tasinabilir-bilgisayar-b7tg7ea-p-HBCV00008YPL3K?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.hepsiburada.com/hp-victus-intel-core-i5-13420h-16gb-512gb-ssd-rtx4050-windows-11-home-15-6-tasinabilir-bilgisayar-b7tg7ea-p-HBCV00008YPL3K",
-    "store": "HEPSIBURADA",
-    "title": "HP Victus Intel Core i5 13420H 16GB 512GB SSD RTX4050 Windows 11 Home 15,6\" Taşınabilir Bilgisayar B7TG7EA",
-    "discount": 25,
+  "1051": {
+    "target": "https://www.amazon.com.tr/dp/B0FGXXFY16?tag=netfirsattr-21&ascsubtag=__SRC___1051",
+    "raw": "https://www.amazon.com.tr/dp/B0FGXXFY16",
+    "store": "AMAZON",
+    "title": "Fakir iYO Air Sense X Purifier Hava Temizleyici",
+    "discount": 50,
+    "coupon": ""
+  },
+  "1002": {
+    "target": "https://www.teknosa.com/tp-link-archer-be230-688mbps-2882mbps-dual-bant-wi-fi-7-router-p-785231373?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.teknosa.com/tp-link-archer-be230-688mbps-2882mbps-dual-bant-wi-fi-7-router-p-785231373",
+    "store": "TEKNOSA",
+    "title": "TP-Link Archer BE230 5 Port 3600 Mbps Router",
+    "discount": 23,
+    "coupon": ""
+  },
+  "1092": {
+    "target": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMlNwM3hGUjA5SHRFMXJkVTh3NzZDaWNlejg2Qjl3SktRak4xcU45QU10U05mOGt1cmNYdTdEazZtZ2F5bHJDejZ2UkM1djh4Z1ZsYU1yYTU3c3ltWGlMa21sOWx4ME5zRkhWYzhhdm1ZMU9Pc0ZpZ1VFLU91SkNXbThNUGl0TWgyT01QNV9YdlBUQm9jckR0Wk9HUlJacTk5Z2gxWHZLQXBaNGZKUDJ5NXlYQVVRUHRDeTdYYTJJNA?oc=5&utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMlNwM3hGUjA5SHRFMXJkVTh3NzZDaWNlejg2Qjl3SktRak4xcU45QU10U05mOGt1cmNYdTdEazZtZ2F5bHJDejZ2UkM1djh4Z1ZsYU1yYTU3c3ltWGlMa21sOWx4ME5zRkhWYzhhdm1ZMU9Pc0ZpZ1VFLU91SkNXbThNUGl0TWgyT01QNV9YdlBUQm9jckR0Wk9HUlJacTk5Z2gxWHZLQXBaNGZKUDJ5NXlYQVVRUHRDeTdYYTJJNA?oc=5",
+    "store": "GSPARA",
+    "title": "",
+    "discount": 0,
+    "coupon": ""
+  },
+  "1091": {
+    "target": "https://sl.n11.com/n/vDvr2mL?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://sl.n11.com/n/vDvr2mL",
+    "store": "N11",
+    "title": "Melwiss Chocolate Sütlü Çikolata Sosu 330Gr",
+    "discount": 79,
+    "coupon": "🎟️ 750 TL Üzeri 250 TL Kupon (6 adetle birim: 105 TL)"
+  },
+  "1090": {
+    "target": "https://www.amazon.com.tr/dp/B0C3W8FSQH?tag=netfirsattr-21&ascsubtag=__SRC___1090",
+    "raw": "https://www.amazon.com.tr/dp/B0C3W8FSQH",
+    "store": "AMAZON",
+    "title": "Eti Nero Kakaolu Bisküvi 110 g x 18 Adet",
+    "discount": 27,
     "coupon": ""
   },
   "1089": {
@@ -69,14 +317,6 @@
     "store": "AMAZON",
     "title": "Dyson V12s Detect Slim Submarine™ kablosuz dikey süpürge + Fluffy Optic Başlık",
     "discount": 10,
-    "coupon": ""
-  },
-  "1088": {
-    "target": "https://www.hepsiburada.com/hp-653-black-siyah-kartus-3ym75ae-p-HBV000018JGZT?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.hepsiburada.com/hp-653-black-siyah-kartus-3ym75ae-p-HBV000018JGZT",
-    "store": "HEPSIBURADA",
-    "title": "HP 653 Black Siyah Kartuş 3YM75AE",
-    "discount": 50,
     "coupon": ""
   },
   "1081": {
@@ -101,14 +341,6 @@
     "store": "HEPSIBURADA",
     "title": "Casper Nirvana A87.210H-BV00X-V-G Intel Core 5 210H 16GB 500GB SSD Freedos 27\" All In One Bilgisayar",
     "discount": 20,
-    "coupon": ""
-  },
-  "1061": {
-    "target": "https://www.hepsiburada.com/lenovo-ideapad-slim-3-intel-core-i5-13420h-16gb-512gb-ssd-freedos-15-3-tasinabilir-bilgisayar-83k101letr-p-HBCV0000HIMIIX?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.hepsiburada.com/lenovo-ideapad-slim-3-intel-core-i5-13420h-16gb-512gb-ssd-freedos-15-3-tasinabilir-bilgisayar-83k101letr-p-HBCV0000HIMIIX",
-    "store": "HEPSIBURADA",
-    "title": "Lenovo Ideapad Slim 3 Intel Core i5 13420H 16GB 512GB SSD Freedos 15.3\" Taşınabilir Bilgisayar 83K101LETR",
-    "discount": 25,
     "coupon": ""
   },
   "1080": {
@@ -303,14 +535,6 @@
     "discount": 20,
     "coupon": ""
   },
-  "1055": {
-    "target": "https://www.amazon.com.tr/dp/B09QCZB2YC?tag=netfirsattr-21&ascsubtag=__SRC___1055",
-    "raw": "https://www.amazon.com.tr/dp/B09QCZB2YC",
-    "store": "AMAZON",
-    "title": "Hawk Gaming Chair Fab V4 Siyah Kumaş Oyuncu Koltuğu",
-    "discount": 50,
-    "coupon": ""
-  },
   "1024": {
     "target": "https://www.amazon.com.tr/dp/B0CKLKFJGQ?tag=netfirsattr-21&ascsubtag=__SRC___1024",
     "raw": "https://www.amazon.com.tr/dp/B0CKLKFJGQ",
@@ -389,150 +613,6 @@
     "store": "AMAZON",
     "title": "",
     "discount": 0,
-    "coupon": ""
-  },
-  "1012": {
-    "target": "https://www.trendyol.com/gloceans-feel-the-glow/peptide-complex-keratin-sac-dokulmesine-karsi-saglikli-sac-uzatan-onarici-besleyici-sampuan-p-1057332988?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.trendyol.com/gloceans-feel-the-glow/peptide-complex-keratin-sac-dokulmesine-karsi-saglikli-sac-uzatan-onarici-besleyici-sampuan-p-1057332988",
-    "store": "TRENDYOL",
-    "title": "gloceans feel the glow Peptide Complex & Keratin Saç Dökülmesine Karşı Sağlıklı Saç Uzatan Onarıcı Besleyici Şampuan",
-    "discount": 20,
-    "coupon": ""
-  },
-  "1052": {
-    "target": "https://www.amazon.com.tr/GamePower-Triple-Kablosuz-Bluetooth-Kulakl%C4%B1k/dp/B0FJGD2NJ2?tag=netfirsattr-21&ascsubtag=__SRC___1052",
-    "raw": "https://www.amazon.com.tr/GamePower-Triple-Kablosuz-Bluetooth-Kulakl%C4%B1k/dp/B0FJGD2NJ2",
-    "store": "AMAZON",
-    "title": "GamePower Aero Ultra Siyah Triple Mode (Kablosuz/Bluetooth/2.4G) Gaming (Oyuncu) Kulaklık",
-    "discount": 50,
-    "coupon": ""
-  },
-  "1033": {
-    "target": "https://www.hepsiburada.com/classone-m40-gaming-laptop-sogutucu-notebook-standi-mavi-led-14-15-6-17-inch-uyumlu-2-fan-2-usb-p-HBCV00006SQNPK?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.hepsiburada.com/classone-m40-gaming-laptop-sogutucu-notebook-standi-mavi-led-14-15-6-17-inch-uyumlu-2-fan-2-usb-p-HBCV00006SQNPK",
-    "store": "HEPSIBURADA",
-    "title": "Classone M40 Gaming Laptop Soğutucu  Notebook Standı, Mavi LED ,14-15.6-17 Inch Uyumlu, 2 Fan, 2 USB",
-    "discount": 20,
-    "coupon": ""
-  },
-  "1018": {
-    "target": "https://www.trendyol.com/alfagift/3x3-metre-8-fonksiyonlu-300-ledli-perde-led-isik-uzaktan-kumandali-usb-kancali-dekoratif-gun-isigi-p-101202249?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.trendyol.com/alfagift/3x3-metre-8-fonksiyonlu-300-ledli-perde-led-isik-uzaktan-kumandali-usb-kancali-dekoratif-gun-isigi-p-101202249",
-    "store": "TRENDYOL",
-    "title": "ALFAGİFT 3x3 Metre 8 Fonksiyonlu 300 Ledli Perde Led Işık-Uzaktan Kumandalı USB Kancalı Dekoratif Gün Işığı",
-    "discount": 20,
-    "coupon": ""
-  },
-  "1022": {
-    "target": "https://www.amazon.com.tr/dp/B0F4QN67XW?tag=netfirsattr-21&ascsubtag=__SRC___1022",
-    "raw": "https://www.amazon.com.tr/dp/B0F4QN67XW",
-    "store": "AMAZON",
-    "title": "Tommy Hilfiger TJM ESSENTIAL JACKET EXT Erkek Diğer Ceketler Dark Night Navy L",
-    "discount": 41,
-    "coupon": ""
-  },
-  "1004": {
-    "target": "https://www.amazon.com.tr/dp/B0DSWJ6CWT?tag=netfirsattr-21&ascsubtag=__SRC___1004",
-    "raw": "https://www.amazon.com.tr/dp/B0DSWJ6CWT",
-    "store": "AMAZON",
-    "title": "Tommy Hilfiger TJM SLIM ESS SWEATER EXT Erkek Kazak Dark Blue XL",
-    "discount": 20,
-    "coupon": ""
-  },
-  "1009": {
-    "target": "https://www.trendyol.com/shell/helix-hx8-5w-30-sentetik-motor-yagi-4l-p-36979513?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.trendyol.com/shell/helix-hx8-5w-30-sentetik-motor-yagi-4l-p-36979513",
-    "store": "TRENDYOL",
-    "title": "Ücretsiz yağ değişimi (Shell istasyonlar)",
-    "discount": 15,
-    "coupon": ""
-  },
-  "1001": {
-    "target": "https://www.amazon.com.tr/dp/B0DFHKSLLP?tag=netfirsattr-21&ascsubtag=__SRC___1001",
-    "raw": "https://www.amazon.com.tr/dp/B0DFHKSLLP",
-    "store": "AMAZON",
-    "title": "L'OR Advent Takvimi 2026 Nespresso Uyumlu Alüminyum Kapsül Kahve 24 Adet",
-    "discount": 32,
-    "coupon": ""
-  },
-  "1007": {
-    "target": "https://www.trendyol.com/relax/bluetoothlu-uzaktan-kumandali-portatif-yurume-ve-kosu-bandi-rl-890-p-1061070593?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.trendyol.com/relax/bluetoothlu-uzaktan-kumandali-portatif-yurume-ve-kosu-bandi-rl-890-p-1061070593",
-    "store": "TRENDYOL",
-    "title": "Relax Bluetoothlu Uzaktan Kumandalı Portatif Yürüme Ve Koşu Bandı RL-890",
-    "discount": 20,
-    "coupon": ""
-  },
-  "1016": {
-    "target": "https://www.trendyol.com/fantom/pratic-s-p1200-toz-torbasiz-dikey-supurge-antrasit-p-35509789?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.trendyol.com/fantom/pratic-s-p1200-toz-torbasiz-dikey-supurge-antrasit-p-35509789",
-    "store": "TRENDYOL",
-    "title": "FANTOM Pratıc-S P1200 Toz Torbasız Dikey Süpürge Antrasit",
-    "discount": 20,
-    "coupon": ""
-  },
-  "1044": {
-    "target": "https://www.trendyol.com/the-touch-by-seda-altin/sandalwood-reed-diffuser-cubuklu-oda-kokusu-110-ml-p-1221322584?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.trendyol.com/the-touch-by-seda-altin/sandalwood-reed-diffuser-cubuklu-oda-kokusu-110-ml-p-1221322584",
-    "store": "TRENDYOL",
-    "title": "The Touch By Seda Altın Sandalwood Reed Diffuser - Çubuklu Oda Kokusu 110 ML",
-    "discount": 50,
-    "coupon": ""
-  },
-  "1021": {
-    "target": "https://www.trendyol.com/apple/iphone-18-pro-256gb-burgundy-p-1198082308?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.trendyol.com/apple/iphone-18-pro-256gb-burgundy-p-1198082308",
-    "store": "TRENDYOL",
-    "title": "Apple iPhone 18 Pro 256GB Burgundy",
-    "discount": 20,
-    "coupon": ""
-  },
-  "1020": {
-    "target": "https://www.trendyol.com/milenyum/15-gr-2-li-burma-mucevher-22-ayar-bilezik-mucevher-p-117372098?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.trendyol.com/milenyum/15-gr-2-li-burma-mucevher-22-ayar-bilezik-mucevher-p-117372098",
-    "store": "TRENDYOL",
-    "title": "Milenyum 15 gr 2'li Burma Mücevher 22 Ayar Bilezik | Mücevher",
-    "discount": 20,
-    "coupon": ""
-  },
-  "1017": {
-    "target": "https://www.amazon.com.tr/dp/B0CHFG8XBZ?tag=netfirsattr-21&ascsubtag=__SRC___1017",
-    "raw": "https://www.amazon.com.tr/dp/B0CHFG8XBZ",
-    "store": "AMAZON",
-    "title": "Tapo TP-Link C211 2K 3MP Yatay ve Dikey Ev Güvenliği Wi-Fi Kamerası",
-    "discount": 20,
-    "coupon": ""
-  },
-  "1043": {
-    "target": "https://www.trendyol.com/the-touch-by-seda-altin/fresh-floral-reed-diffuser-cubuklu-oda-kokusu-110-ml-p-1221322336?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.trendyol.com/the-touch-by-seda-altin/fresh-floral-reed-diffuser-cubuklu-oda-kokusu-110-ml-p-1221322336",
-    "store": "TRENDYOL",
-    "title": "The Touch By Seda Altın Fresh Floral Reed Diffuser - Çubuklu Oda Kokusu 110 ML",
-    "discount": 20,
-    "coupon": ""
-  },
-  "1036": {
-    "target": "https://www.teknosa.com/tp-link-archer-vx1800v-ax1800-cift-bantli-wifi-6-vdsladsl-modem-router-p-125349503?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.teknosa.com/tp-link-archer-vx1800v-ax1800-cift-bantli-wifi-6-vdsladsl-modem-router-p-125349503",
-    "store": "TEKNOSA",
-    "title": "TP-Link Archer VX1800V 4 Port 1800 Mbps VDSL2 Modem",
-    "discount": 33,
-    "coupon": ""
-  },
-  "1051": {
-    "target": "https://www.amazon.com.tr/dp/B0FGXXFY16?tag=netfirsattr-21&ascsubtag=__SRC___1051",
-    "raw": "https://www.amazon.com.tr/dp/B0FGXXFY16",
-    "store": "AMAZON",
-    "title": "Fakir iYO Air Sense X Purifier Hava Temizleyici",
-    "discount": 50,
-    "coupon": ""
-  },
-  "1002": {
-    "target": "https://www.teknosa.com/tp-link-archer-be230-688mbps-2882mbps-dual-bant-wi-fi-7-router-p-785231373?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.teknosa.com/tp-link-archer-be230-688mbps-2882mbps-dual-bant-wi-fi-7-router-p-785231373",
-    "store": "TEKNOSA",
-    "title": "TP-Link Archer BE230 5 Port 3600 Mbps Router",
-    "discount": 23,
     "coupon": ""
   },
   "1050": {
