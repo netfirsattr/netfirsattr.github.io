@@ -1,5 +1,19 @@
 [
   {
+    "urun_id": "pzr_CgBadem01",
+    "baslik": "Çiğ Badem Adıyaman 500 gr",
+    "magaza": "PAZARAMA",
+    "kategori": "diger",
+    "fiyat": 352.5,
+    "eski_fiyat": 0.0,
+    "indirim": 25,
+    "url": "https://www.pazarama.com/cig-badem-p-CgBadem01",
+    "img_url": "https://img.pzrmcdn.com/mnresize/452/448/asset/CgBadem01/images/ibadem-1c24e12a1-2922-413f-849f-bfe5351cd200.png",
+    "son_ts": 1797093174.0471287,
+    "kod": "1104",
+    "kategori_ad": "Diğer"
+  },
+  {
     "urun_id": "pzr_8683190364385",
     "baslik": "Yeni Mahsul Dogal Katkisiz Domates Kurusu 500 Gr Naturel Kurutulmus",
     "magaza": "PAZARAMA",
@@ -824,19 +838,5 @@
     "son_ts": 1796873637.3013318,
     "kod": "1039",
     "kategori_ad": "Mutfak & Kahve"
-  },
-  {
-    "urun_id": "793185903",
-    "baslik": "Apple EarPods MYQY3TU/A Type-C Kablolu Kulak İçi Kulaklık",
-    "magaza": "N11",
-    "kategori": "teknoloji",
-    "fiyat": 574.0,
-    "eski_fiyat": 0.0,
-    "indirim": 18,
-    "url": "https://www.n11.com/urun/earpods-myqy3tua-usb-c-kulaklik-86374300",
-    "img_url": "https://cdn.akakce.com/x/apple/apple-earpods-myqy3tu-a-type-c-kulak-ici.jpg",
-    "son_ts": 1796873633.6705015,
-    "kod": "1038",
-    "kategori_ad": "Teknoloji"
   }
 ]
