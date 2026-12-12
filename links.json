@@ -1,4 +1,12 @@
 {
+  "1109": {
+    "target": "https://www.pazarama.com/besni-uzumu-p-DFNuzum01?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.pazarama.com/besni-uzumu-p-DFNuzum01",
+    "store": "PAZARAMA",
+    "title": "Besni üzümü",
+    "discount": 25,
+    "coupon": ""
+  },
   "1118": {
     "target": "https://www.n11.com/urun/monoko-beyaz-ayakli-calisma-sandalyesi-bej-117314022?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.n11.com/urun/monoko-beyaz-ayakli-calisma-sandalyesi-bej-117314022",
@@ -133,14 +141,6 @@
     "store": "N11",
     "title": "Auhma AMG6 Yüksek Tork Motor 6 Kademeli Derin Doku Masaj Tabancası - Siyah",
     "discount": 27,
-    "coupon": ""
-  },
-  "1109": {
-    "target": "https://www.pazarama.com/besni-uzumu-p-DFNuzum01?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.pazarama.com/besni-uzumu-p-DFNuzum01",
-    "store": "PAZARAMA",
-    "title": "Besni üzümü",
-    "discount": 25,
     "coupon": ""
   },
   "1108": {
