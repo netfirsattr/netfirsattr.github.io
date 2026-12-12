@@ -1,4 +1,124 @@
 {
+  "1109": {
+    "target": "https://www.pazarama.com/besni-uzumu-p-DFNuzum01?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.pazarama.com/besni-uzumu-p-DFNuzum01",
+    "store": "PAZARAMA",
+    "title": "Besni üzümü",
+    "discount": 25,
+    "coupon": ""
+  },
+  "1108": {
+    "target": "https://www.pazarama.com/karcis-03-soguk-sikim-naturel-sizma-zeytinyagi-5-lt-p-karcis004?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.pazarama.com/karcis-03-soguk-sikim-naturel-sizma-zeytinyagi-5-lt-p-karcis004",
+    "store": "PAZARAMA",
+    "title": "Karcis Yeni Hasat Soğuk Sıkım Natürel Sızma Zeytinyağı 5 Lt",
+    "discount": 20,
+    "coupon": ""
+  },
+  "1107": {
+    "target": "https://www.n11.com/urun/auhma-amg6-yuksek-tork-motor-6-kademeli-derin-doku-masaj-tabancasi-siyah-72073387?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/auhma-amg6-yuksek-tork-motor-6-kademeli-derin-doku-masaj-tabancasi-siyah-72073387",
+    "store": "N11",
+    "title": "Auhma AMG6 Yüksek Tork Motor 6 Kademeli Derin Doku Masaj Tabancası - Siyah",
+    "discount": 27,
+    "coupon": ""
+  },
+  "1106": {
+    "target": "https://www.n11.com/urun/madame-coco-manon-tek-kisilik-100-pamuk-ranforce-lastikli-carsaf-gri-gri-64900894?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/madame-coco-manon-tek-kisilik-100-pamuk-ranforce-lastikli-carsaf-gri-gri-64900894",
+    "store": "N11",
+    "title": "Madame Coco Manon Tek Kişilik %100 Pamuk Ranforce Lastikli Çarşaf - Gri Gri",
+    "discount": 30,
+    "coupon": ""
+  },
+  "1105": {
+    "target": "https://www.n11.com/urun/ks-games-metropol-emlak-ticaret-5188217?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/ks-games-metropol-emlak-ticaret-5188217",
+    "store": "N11",
+    "title": "KS Games Metropol Emlak Ticaret",
+    "discount": 32,
+    "coupon": ""
+  },
+  "1102": {
+    "target": "https://www.n11.com/urun/arac-bagaj-duzenleyici-canta-organizer-48029794?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/arac-bagaj-duzenleyici-canta-organizer-48029794",
+    "store": "N11",
+    "title": "Araç Bagaj Düzenleyici Çanta Organizer",
+    "discount": 16,
+    "coupon": ""
+  },
+  "1100": {
+    "target": "https://www.n11.com/urun/ceha-kilitli-4lu-metal-ayakkabilik-beyaz-kayk-4-ab9010kl-21320594?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/ceha-kilitli-4lu-metal-ayakkabilik-beyaz-kayk-4-ab9010kl-21320594",
+    "store": "N11",
+    "title": "Ceha Kilitli 4'lü Metal Ayakkabılık Beyaz - K.AYK-4 /AB9010/KL",
+    "discount": 23,
+    "coupon": ""
+  },
+  "1101": {
+    "target": "https://www.n11.com/urun/bower-innovations-pure-bluetooth-mikrofonlu-kulak-ustu-kulaklik-1632577?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/bower-innovations-pure-bluetooth-mikrofonlu-kulak-ustu-kulaklik-1632577",
+    "store": "N11",
+    "title": "Bower Innovations Pure Bluetooth Mikrofonlu Kulak Üstü Kulaklık",
+    "discount": 17,
+    "coupon": ""
+  },
+  "1095": {
+    "target": "https://www.n11.com/urun/tefal-express-steam-fv2844-2400-w-buharli-utu-35507032?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/tefal-express-steam-fv2844-2400-w-buharli-utu-35507032",
+    "store": "N11",
+    "title": "Tefal Express Steam FV2844 2400 W Buharlı Ütü",
+    "discount": 33,
+    "coupon": ""
+  },
+  "1099": {
+    "target": "https://www.n11.com/urun/opalescence-cool-mint-beyazlatici-100-ml-florurlu-dis-macunu-2414528?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/opalescence-cool-mint-beyazlatici-100-ml-florurlu-dis-macunu-2414528",
+    "store": "N11",
+    "title": "Opalescence Cool Mint Beyazlatıcı 100 ML Florürlü Diş Macunu",
+    "discount": 51,
+    "coupon": ""
+  },
+  "1098": {
+    "target": "https://www.n11.com/urun/adidas-erkek-sweatshirt-ent22-hoody-h57513-001-54315741?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/adidas-erkek-sweatshirt-ent22-hoody-h57513-001-54315741",
+    "store": "N11",
+    "title": "Adidas Erkek Sweatshirt Ent22 Hoody H57513 001",
+    "discount": 30,
+    "coupon": ""
+  },
+  "1097": {
+    "target": "https://www.n11.com/urun/anatomik-soft-flex-tabanlik-super-avantaj-paketi-5li-seri-36-45-36-155444304?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/anatomik-soft-flex-tabanlik-super-avantaj-paketi-5li-seri-36-45-36-155444304",
+    "store": "N11",
+    "title": "Anatomik Soft Flex Tabanlık Süper Avantaj Paketi 5'li Seri 36-45 36",
+    "discount": 60,
+    "coupon": ""
+  },
+  "1096": {
+    "target": "https://www.n11.com/urun/waldern-bsnarac-araba-bahce-sulama-sarjli-yuksek-basincli-yikama-tabancasi-99283369?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/waldern-bsnarac-araba-bahce-sulama-sarjli-yuksek-basincli-yikama-tabancasi-99283369",
+    "store": "N11",
+    "title": "Waldern BSNARAC Araba Bahçe Sulama Şarjlı Yüksek Basınçlı Yıkama Tabancası",
+    "discount": 33,
+    "coupon": ""
+  },
+  "1093": {
+    "target": "https://www.trendyol.com/momordica/coconut-mix-250-ml-p-974364895?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.trendyol.com/momordica/coconut-mix-250-ml-p-974364895",
+    "store": "TRENDYOL",
+    "title": "MOMORDİCA Coconut Mix - 250 ml",
+    "discount": 1,
+    "coupon": ""
+  },
+  "1094": {
+    "target": "https://www.n11.com/urun/72-parca-manyetik-yapi-bloklari-egitici-miknatisli-insa-oyuncagi-154363579?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/72-parca-manyetik-yapi-bloklari-egitici-miknatisli-insa-oyuncagi-154363579",
+    "store": "N11",
+    "title": "Parça Manyetik Yapı Blokları Eğitici Mıknatıslı İnşa Oyuncağı",
+    "discount": 60,
+    "coupon": ""
+  },
   "1104": {
     "target": "https://www.pazarama.com/cig-badem-p-CgBadem01?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.pazarama.com/cig-badem-p-CgBadem01",
@@ -213,86 +333,6 @@
     "store": "PAZARAMA",
     "title": "Yeni Mahsul Dogal Katkisiz Domates Kurusu 500 Gr Naturel Kurutulmus",
     "discount": 15,
-    "coupon": ""
-  },
-  "1102": {
-    "target": "https://www.n11.com/urun/arac-bagaj-duzenleyici-canta-organizer-48029794?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/arac-bagaj-duzenleyici-canta-organizer-48029794",
-    "store": "N11",
-    "title": "Araç Bagaj Düzenleyici Çanta Organizer",
-    "discount": 16,
-    "coupon": ""
-  },
-  "1101": {
-    "target": "https://www.n11.com/urun/bower-innovations-pure-bluetooth-mikrofonlu-kulak-ustu-kulaklik-1632577?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/bower-innovations-pure-bluetooth-mikrofonlu-kulak-ustu-kulaklik-1632577",
-    "store": "N11",
-    "title": "Bower Innovations Pure Bluetooth Mikrofonlu Kulak Üstü Kulaklık",
-    "discount": 17,
-    "coupon": ""
-  },
-  "1099": {
-    "target": "https://www.n11.com/urun/opalescence-cool-mint-beyazlatici-100-ml-florurlu-dis-macunu-2414528?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/opalescence-cool-mint-beyazlatici-100-ml-florurlu-dis-macunu-2414528",
-    "store": "N11",
-    "title": "Opalescence Cool Mint Beyazlatıcı 100 ML Florürlü Diş Macunu",
-    "discount": 51,
-    "coupon": ""
-  },
-  "1100": {
-    "target": "https://www.n11.com/urun/ceha-kilitli-4lu-metal-ayakkabilik-beyaz-kayk-4-ab9010kl-21320594?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/ceha-kilitli-4lu-metal-ayakkabilik-beyaz-kayk-4-ab9010kl-21320594",
-    "store": "N11",
-    "title": "Ceha Kilitli 4'lü Metal Ayakkabılık Beyaz - K.AYK-4 /AB9010/KL",
-    "discount": 23,
-    "coupon": ""
-  },
-  "1098": {
-    "target": "https://www.n11.com/urun/adidas-erkek-sweatshirt-ent22-hoody-h57513-001-54315741?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/adidas-erkek-sweatshirt-ent22-hoody-h57513-001-54315741",
-    "store": "N11",
-    "title": "Adidas Erkek Sweatshirt Ent22 Hoody H57513 001",
-    "discount": 30,
-    "coupon": ""
-  },
-  "1097": {
-    "target": "https://www.n11.com/urun/anatomik-soft-flex-tabanlik-super-avantaj-paketi-5li-seri-36-45-36-155444304?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/anatomik-soft-flex-tabanlik-super-avantaj-paketi-5li-seri-36-45-36-155444304",
-    "store": "N11",
-    "title": "Anatomik Soft Flex Tabanlık Süper Avantaj Paketi 5'li Seri 36-45 36",
-    "discount": 60,
-    "coupon": ""
-  },
-  "1096": {
-    "target": "https://www.n11.com/urun/waldern-bsnarac-araba-bahce-sulama-sarjli-yuksek-basincli-yikama-tabancasi-99283369?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/waldern-bsnarac-araba-bahce-sulama-sarjli-yuksek-basincli-yikama-tabancasi-99283369",
-    "store": "N11",
-    "title": "Waldern BSNARAC Araba Bahçe Sulama Şarjlı Yüksek Basınçlı Yıkama Tabancası",
-    "discount": 33,
-    "coupon": ""
-  },
-  "1095": {
-    "target": "https://www.n11.com/urun/tefal-express-steam-fv2844-2400-w-buharli-utu-35507032?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/tefal-express-steam-fv2844-2400-w-buharli-utu-35507032",
-    "store": "N11",
-    "title": "Tefal Express Steam FV2844 2400 W Buharlı Ütü",
-    "discount": 33,
-    "coupon": ""
-  },
-  "1093": {
-    "target": "https://www.trendyol.com/momordica/coconut-mix-250-ml-p-974364895?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.trendyol.com/momordica/coconut-mix-250-ml-p-974364895",
-    "store": "TRENDYOL",
-    "title": "MOMORDİCA Coconut Mix - 250 ml",
-    "discount": 1,
-    "coupon": ""
-  },
-  "1094": {
-    "target": "https://www.n11.com/urun/72-parca-manyetik-yapi-bloklari-egitici-miknatisli-insa-oyuncagi-154363579?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/72-parca-manyetik-yapi-bloklari-egitici-miknatisli-insa-oyuncagi-154363579",
-    "store": "N11",
-    "title": "Parça Manyetik Yapı Blokları Eğitici Mıknatıslı İnşa Oyuncağı",
-    "discount": 60,
     "coupon": ""
   },
   "1092": {
