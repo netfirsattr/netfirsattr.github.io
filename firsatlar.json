@@ -1,5 +1,33 @@
 [
   {
+    "urun_id": "pzr_DFNuzum01",
+    "baslik": "Besni üzümü",
+    "magaza": "PAZARAMA",
+    "kategori": "diger",
+    "fiyat": 262.5,
+    "eski_fiyat": 0.0,
+    "indirim": 25,
+    "url": "https://www.pazarama.com/besni-uzumu-p-DFNuzum01",
+    "img_url": "https://img.pzrmcdn.com/mnresize/452/448/asset/DFNuzum01/images/besnizm-11f6ea19f-d24f-46bf-89d8-b5b2866aed7a.png",
+    "son_ts": 1797094187.9328666,
+    "kod": "1109",
+    "kategori_ad": "Diğer"
+  },
+  {
+    "urun_id": "pzr_karcis004",
+    "baslik": "Karcis Yeni Hasat Soğuk Sıkım Natürel Sızma Zeytinyağı 5 Lt",
+    "magaza": "PAZARAMA",
+    "kategori": "market_sarf",
+    "fiyat": 2200.0,
+    "eski_fiyat": 0.0,
+    "indirim": 20,
+    "url": "https://www.pazarama.com/karcis-03-soguk-sikim-naturel-sizma-zeytinyagi-5-lt-p-karcis004",
+    "img_url": "https://img.pzrmcdn.com/mnresize/452/448/asset/karcis004/images/karcisyenihasatsoukskmnatrelszmazeytinya5lt-1db3e26bd-4b0f-4918-98b6-4bdb906b03d5.png",
+    "son_ts": 1797094181.3213902,
+    "kod": "1108",
+    "kategori_ad": "Market & Sarf"
+  },
+  {
     "urun_id": "pzr_CgBadem01",
     "baslik": "Çiğ Badem Adıyaman 500 gr",
     "magaza": "PAZARAMA",
@@ -810,33 +838,5 @@
     "son_ts": 1796875444.534524,
     "kod": "1021",
     "kategori_ad": "Diğer"
-  },
-  {
-    "urun_id": "amz_B0F4QN67XW",
-    "baslik": "Tommy Hilfiger TJM ESSENTIAL JACKET EXT Erkek Diğer Ceketler Dark Night Navy L",
-    "magaza": "AMAZON",
-    "kategori": "diger",
-    "fiyat": 3895.43,
-    "eski_fiyat": 0.0,
-    "indirim": 41,
-    "url": "https://www.amazon.com.tr/dp/B0F4QN67XW",
-    "img_url": "https://m.media-amazon.com/images/I/71c-nVmIl3L._AC_SL500_.jpg?aicid=discounts-widgets-horizonte",
-    "son_ts": 1796875440.7820888,
-    "kod": "1022",
-    "kategori_ad": "Diğer"
-  },
-  {
-    "urun_id": "amz_B08R7V4K1Z",
-    "baslik": "CAMPER Ayakkabı K100752-002 Pelotas XLF Erkek Kahverengi 43 EU",
-    "magaza": "AMAZON",
-    "kategori": "mutfak_kahve",
-    "fiyat": 6315.84,
-    "eski_fiyat": 0.0,
-    "indirim": 20,
-    "url": "https://www.amazon.com.tr/dp/B08R7V4K1Z",
-    "img_url": "https://m.media-amazon.com/images/I/710wUosm83L._AC_SL500_.jpg?aicid=discounts-widgets-horizonte",
-    "son_ts": 1796873637.3013318,
-    "kod": "1039",
-    "kategori_ad": "Mutfak & Kahve"
   }
 ]
