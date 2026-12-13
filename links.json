@@ -7,14 +7,6 @@
     "discount": 36,
     "coupon": ""
   },
-  "1133": {
-    "target": "https://www.pazarama.com/karaca-yilbasi-ayicik-kupa-seramik-450ml-8683650490098-p-8683650490098?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.pazarama.com/karaca-yilbasi-ayicik-kupa-seramik-450ml-8683650490098-p-8683650490098",
-    "store": "PAZARAMA",
-    "title": "Karaca New Year Yılbaşı New Bear Kupa 450 ml",
-    "discount": 21,
-    "coupon": ""
-  },
   "1135": {
     "target": "https://www.pazarama.com/karaca-new-year-yilbasi-carousel-pembe-kupa-450-ml-p-8683650490128?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.pazarama.com/karaca-new-year-yilbasi-carousel-pembe-kupa-450-ml-p-8683650490128",
@@ -37,6 +29,14 @@
     "store": "PAZARAMA",
     "title": "VC 7 Signature Line Elektrikli Dik Süpürge",
     "discount": 27,
+    "coupon": ""
+  },
+  "1133": {
+    "target": "https://www.pazarama.com/karaca-yilbasi-ayicik-kupa-seramik-450ml-8683650490098-p-8683650490098?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.pazarama.com/karaca-yilbasi-ayicik-kupa-seramik-450ml-8683650490098-p-8683650490098",
+    "store": "PAZARAMA",
+    "title": "Karaca New Year Yılbaşı New Bear Kupa 450 ml",
+    "discount": 21,
     "coupon": ""
   },
   "1126": {
