@@ -1,5 +1,19 @@
 [
   {
+    "urun_id": "amz_B0FR452976",
+    "baslik": "Dyson Purifier Hot+Cool™ HP2 De-NOx Isıtıcı Özellikli Hava Temizleyici (Beyaz/Altın)",
+    "magaza": "AMAZON",
+    "kategori": "ev_yasam",
+    "fiyat": 37999.0,
+    "eski_fiyat": 0.0,
+    "indirim": 12,
+    "url": "https://www.amazon.com.tr/dp/B0FR452976",
+    "img_url": "https://m.media-amazon.com/images/I/61F0ny45W+L._AC_SL500_.jpg?aicid=discounts-widgets-horizonte",
+    "son_ts": 1797160713.9939754,
+    "kod": "1134",
+    "kategori_ad": "Ev & Yaşam"
+  },
+  {
     "urun_id": "pzr_4054278999159",
     "baslik": "Karcher SC 1 Multi Mop Buharlı Temizleyici",
     "magaza": "PAZARAMA",
@@ -823,20 +837,6 @@
     "img_url": "https://m.media-amazon.com/images/I/71QWBllnFDL._AC_SL500_.jpg?aicid=discounts-widgets-horizonte",
     "son_ts": 1796877238.8504248,
     "kod": "1041",
-    "kategori_ad": "Moda & Outdoor"
-  },
-  {
-    "urun_id": "amz_B005B7HW12",
-    "baslik": "Camper Erkek Roku Ayakkabı Çok Renkli 40 EU",
-    "magaza": "AMAZON",
-    "kategori": "moda_outdoor",
-    "fiyat": 5849.35,
-    "eski_fiyat": 0.0,
-    "indirim": 20,
-    "url": "https://www.amazon.com.tr/dp/B005B7HW12",
-    "img_url": "https://m.media-amazon.com/images/I/51FfXXRC4NL._AC_SL500_.jpg?aicid=discounts-widgets-horizonte",
-    "son_ts": 1796877234.983318,
-    "kod": "1040",
     "kategori_ad": "Moda & Outdoor"
   }
 ]

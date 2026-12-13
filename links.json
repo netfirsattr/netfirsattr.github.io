@@ -1,4 +1,12 @@
 {
+  "1134": {
+    "target": "https://www.amazon.com.tr/dp/B0FR452976?tag=netfirsattr-21&ascsubtag=__SRC___1134",
+    "raw": "https://www.amazon.com.tr/dp/B0FR452976",
+    "store": "AMAZON",
+    "title": "Dyson Purifier Hot+Cool™ HP2 De-NOx Isıtıcı Özellikli Hava Temizleyici (Beyaz/Altın)",
+    "discount": 12,
+    "coupon": ""
+  },
   "1132": {
     "target": "https://www.n11.com/urun/cam-kazima-bicagi-3-lu-set-paslanmaz-celik-ergonomik-sapli-guvenli-temizlik-araci-diger-111576770?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.n11.com/urun/cam-kazima-bicagi-3-lu-set-paslanmaz-celik-ergonomik-sapli-guvenli-temizlik-araci-diger-111576770",
@@ -29,14 +37,6 @@
     "store": "N11",
     "title": "Clk Home Prime Yönetici Koltuğu Ofis Çalışma Koltuğu - Sandalyesi Siyah",
     "discount": 34,
-    "coupon": ""
-  },
-  "1134": {
-    "target": "https://www.amazon.com.tr/dp/B0FR452976?tag=netfirsattr-21&ascsubtag=__SRC___1134",
-    "raw": "https://www.amazon.com.tr/dp/B0FR452976",
-    "store": "AMAZON",
-    "title": "Dyson Purifier Hot+Cool™ HP2 De-NOx Isıtıcı Özellikli Hava Temizleyici (Beyaz/Altın)",
-    "discount": 12,
     "coupon": ""
   },
   "1128": {
