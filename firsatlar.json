@@ -1,5 +1,19 @@
 [
   {
+    "urun_id": "n11_155119768",
+    "baslik": "Katoys Kutulu Piyanolu Oyun Halısı",
+    "magaza": "N11",
+    "kategori": "teknoloji",
+    "fiyat": 599.0,
+    "eski_fiyat": 0.0,
+    "indirim": 40,
+    "url": "https://www.n11.com/urun/katoys-kutulu-piyanolu-oyun-halisi-155119768",
+    "img_url": "https://n11scdn.akamaized.net/a1/320_480/14/75/70/16/IMG-4409536211350574974.jpg",
+    "son_ts": 1797183363.3108742,
+    "kod": "1141",
+    "kategori_ad": "Teknoloji"
+  },
+  {
     "urun_id": "pzr_4054278975153",
     "baslik": "EWM 2 Kablosuz Zemin Temizleme Makinesi",
     "magaza": "PAZARAMA",
@@ -110,20 +124,6 @@
     "son_ts": 1797182331.8324687,
     "kod": "1142",
     "kategori_ad": "Diğer"
-  },
-  {
-    "urun_id": "n11_155119768",
-    "baslik": "Katoys Kutulu Piyanolu Oyun Halısı",
-    "magaza": "N11",
-    "kategori": "teknoloji",
-    "fiyat": 599.0,
-    "eski_fiyat": 0.0,
-    "indirim": 40,
-    "url": "https://www.n11.com/urun/katoys-kutulu-piyanolu-oyun-halisi-155119768",
-    "img_url": "https://n11scdn.akamaized.net/a1/320_480/14/75/70/16/IMG-4409536211350574974.jpg",
-    "son_ts": 1797182324.226496,
-    "kod": "1141",
-    "kategori_ad": "Teknoloji"
   },
   {
     "urun_id": "n11_2414528",
