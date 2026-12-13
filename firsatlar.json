@@ -1,5 +1,19 @@
 [
   {
+    "urun_id": "pzr_4054278999159",
+    "baslik": "Karcher SC 1 Multi Mop Buharlı Temizleyici",
+    "magaza": "PAZARAMA",
+    "kategori": "diger",
+    "fiyat": 4999.0,
+    "eski_fiyat": 0.0,
+    "indirim": 29,
+    "url": "https://www.pazarama.com/sc-1-multi-up-p-4054278999159",
+    "img_url": "https://img.pzrmcdn.com/mnresize/452/448/asset/4054278999159/images/sc1multiup-1.jpg",
+    "son_ts": 1797152947.9072962,
+    "kod": "1130",
+    "kategori_ad": "Diğer"
+  },
+  {
     "urun_id": "pzr_14725836456415648645",
     "baslik": "nar ekşisi",
     "magaza": "PAZARAMA",
@@ -824,19 +838,5 @@
     "son_ts": 1796877234.983318,
     "kod": "1040",
     "kategori_ad": "Moda & Outdoor"
-  },
-  {
-    "urun_id": "517445233",
-    "baslik": "TP-Link Archer VX1800V 4 Port 1800 Mbps VDSL2 Modem",
-    "magaza": "TEKNOSA",
-    "kategori": "diger",
-    "fiyat": 2399.0,
-    "eski_fiyat": 0.0,
-    "indirim": 33,
-    "url": "https://www.teknosa.com/tp-link-archer-vx1800v-ax1800-cift-bantli-wifi-6-vdsladsl-modem-router-p-125349503",
-    "img_url": "https://cdn.akakce.com/x/tp-link/tp-link-archer-vx1800v-dual-bant-4-port-wifi-6-adsl2-vdsl-modem-ax1800.jpg",
-    "son_ts": 1796875581.3718433,
-    "kod": "1036",
-    "kategori_ad": "Diğer"
   }
 ]
