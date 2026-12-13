@@ -1,5 +1,19 @@
 [
   {
+    "urun_id": "n11_2414528",
+    "baslik": "Opalescence Cool Mint Beyazlatıcı 100 ML Florürlü Diş Macunu",
+    "magaza": "N11",
+    "kategori": "market_sarf",
+    "fiyat": 439.0,
+    "eski_fiyat": 0.0,
+    "indirim": 51,
+    "url": "https://www.n11.com/urun/opalescence-cool-mint-beyazlatici-100-ml-florurlu-dis-macunu-2414528",
+    "img_url": "https://n11scdn.akamaized.net/a1/320_480/15/08/62/19/IMG-3645886019573167885.jpg",
+    "son_ts": 1797181533.4829352,
+    "kod": "1099",
+    "kategori_ad": "Market & Sarf"
+  },
+  {
     "urun_id": "n11_48029794",
     "baslik": "Araç Bagaj Düzenleyici Çanta Organizer",
     "magaza": "N11",
@@ -54,20 +68,6 @@
     "son_ts": 1797179672.6205614,
     "kod": "1096",
     "kategori_ad": "Teknoloji"
-  },
-  {
-    "urun_id": "n11_2414528",
-    "baslik": "Opalescence Cool Mint Beyazlatıcı 100 ML Florürlü Diş Macunu",
-    "magaza": "N11",
-    "kategori": "market_sarf",
-    "fiyat": 439.0,
-    "eski_fiyat": 0.0,
-    "indirim": 51,
-    "url": "https://www.n11.com/urun/opalescence-cool-mint-beyazlatici-100-ml-florurlu-dis-macunu-2414528",
-    "img_url": "https://n11scdn.akamaized.net/a1/320_480/15/08/62/19/IMG-3645886019573167885.jpg",
-    "son_ts": 1797179666.0794303,
-    "kod": "1099",
-    "kategori_ad": "Market & Sarf"
   },
   {
     "urun_id": "tg_a15e9109264e",
