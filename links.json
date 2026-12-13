@@ -1,4 +1,28 @@
 {
+  "1150": {
+    "target": "https://www.pazarama.com/ewm-2-kablosuz-zemin-temizleme-makinesi-p-4054278975153?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.pazarama.com/ewm-2-kablosuz-zemin-temizleme-makinesi-p-4054278975153",
+    "store": "PAZARAMA",
+    "title": "EWM 2 Kablosuz Zemin Temizleme Makinesi",
+    "discount": 17,
+    "coupon": ""
+  },
+  "1149": {
+    "target": "https://www.pazarama.com/se-3-compact-floor-p-4066529001603?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.pazarama.com/se-3-compact-floor-p-4066529001603",
+    "store": "PAZARAMA",
+    "title": "SE 3 Compact Floor",
+    "discount": 23,
+    "coupon": ""
+  },
+  "1148": {
+    "target": "https://www.n11.com/urun/magly-manyetik-yapi-bloklari-new-year-edition-58-parca-yilbasi-ozel-seti-153948229?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/magly-manyetik-yapi-bloklari-new-year-edition-58-parca-yilbasi-ozel-seti-153948229",
+    "store": "N11",
+    "title": "Magly Manyetik Yapı Blokları New Year Edition 58 Parça Yılbaşı Özel Seti",
+    "discount": 20,
+    "coupon": ""
+  },
   "1151": {
     "target": "https://www.pazarama.com/karaca-new-year-yilbasi-flake-kupa-450-ml-p-8683650420859?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.pazarama.com/karaca-new-year-yilbasi-flake-kupa-450-ml-p-8683650420859",
@@ -23,36 +47,12 @@
     "discount": 10,
     "coupon": ""
   },
-  "1149": {
-    "target": "https://www.pazarama.com/se-3-compact-floor-p-4066529001603?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.pazarama.com/se-3-compact-floor-p-4066529001603",
-    "store": "PAZARAMA",
-    "title": "SE 3 Compact Floor",
-    "discount": 23,
-    "coupon": ""
-  },
-  "1150": {
-    "target": "https://www.pazarama.com/ewm-2-kablosuz-zemin-temizleme-makinesi-p-4054278975153?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.pazarama.com/ewm-2-kablosuz-zemin-temizleme-makinesi-p-4054278975153",
-    "store": "PAZARAMA",
-    "title": "EWM 2 Kablosuz Zemin Temizleme Makinesi",
-    "discount": 17,
-    "coupon": ""
-  },
   "1140": {
     "target": "https://www.pazarama.com/karaca-kupa-seti-seramik-235ml-2adet-8683650490166-p-8683650490166?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.pazarama.com/karaca-kupa-seti-seramik-235ml-2adet-8683650490166-p-8683650490166",
     "store": "PAZARAMA",
     "title": "Karaca New Year Yılbaşı Bowgarden 2 Kişilik Kupa Seti 235 ml",
     "discount": 16,
-    "coupon": ""
-  },
-  "1148": {
-    "target": "https://www.n11.com/urun/magly-manyetik-yapi-bloklari-new-year-edition-58-parca-yilbasi-ozel-seti-153948229?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/magly-manyetik-yapi-bloklari-new-year-edition-58-parca-yilbasi-ozel-seti-153948229",
-    "store": "N11",
-    "title": "Magly Manyetik Yapı Blokları New Year Edition 58 Parça Yılbaşı Özel Seti",
-    "discount": 20,
     "coupon": ""
   },
   "1128": {

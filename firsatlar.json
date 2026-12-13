@@ -1,5 +1,47 @@
 [
   {
+    "urun_id": "pzr_4054278975153",
+    "baslik": "EWM 2 Kablosuz Zemin Temizleme Makinesi",
+    "magaza": "PAZARAMA",
+    "kategori": "diger",
+    "fiyat": 7837.5,
+    "eski_fiyat": 0.0,
+    "indirim": 17,
+    "url": "https://www.pazarama.com/ewm-2-kablosuz-zemin-temizleme-makinesi-p-4054278975153",
+    "img_url": "https://img.pzrmcdn.com/mnresize/452/448/asset/4054278975153/images/ewm2kablosuzzemintemizlememakinesi-1f946e59a-4c0e-42a3-8db2-9fafe9e8bb1e.jpg",
+    "son_ts": 1797183248.1278386,
+    "kod": "1150",
+    "kategori_ad": "Diğer"
+  },
+  {
+    "urun_id": "pzr_4066529001603",
+    "baslik": "SE 3 Compact Floor",
+    "magaza": "PAZARAMA",
+    "kategori": "diger",
+    "fiyat": 11499.0,
+    "eski_fiyat": 0.0,
+    "indirim": 23,
+    "url": "https://www.pazarama.com/se-3-compact-floor-p-4066529001603",
+    "img_url": "https://img.pzrmcdn.com/mnresize/452/448/asset/4066529001603/images/se3compactfloor-1.jpg",
+    "son_ts": 1797183241.096306,
+    "kod": "1149",
+    "kategori_ad": "Diğer"
+  },
+  {
+    "urun_id": "n11_153948229",
+    "baslik": "Magly Manyetik Yapı Blokları New Year Edition 58 Parça Yılbaşı Özel Seti",
+    "magaza": "N11",
+    "kategori": "diger",
+    "fiyat": 1876.0,
+    "eski_fiyat": 0.0,
+    "indirim": 20,
+    "url": "https://www.n11.com/urun/magly-manyetik-yapi-bloklari-new-year-edition-58-parca-yilbasi-ozel-seti-153948229",
+    "img_url": "https://n11scdn.akamaized.net/a1/320_480/08/22/86/20/IMG-2008648871018354881.jpg",
+    "son_ts": 1797183233.2891665,
+    "kod": "1148",
+    "kategori_ad": "Diğer"
+  },
+  {
     "urun_id": "n11_37513336",
     "baslik": "Fen Toys 3742 Lola' nın Tatil Evi",
     "magaza": "N11",
@@ -796,47 +838,5 @@
     "son_ts": 1796914209.6886232,
     "kod": "1056",
     "kategori_ad": "Moda & Outdoor"
-  },
-  {
-    "urun_id": "amz_B09QCZB2YC",
-    "baslik": "Hawk Gaming Chair Fab V4 Siyah Kumaş Oyuncu Koltuğu",
-    "magaza": "AMAZON",
-    "kategori": "teknoloji",
-    "fiyat": 8499.0,
-    "eski_fiyat": 0.0,
-    "indirim": 50,
-    "url": "https://www.amazon.com.tr/dp/B09QCZB2YC",
-    "img_url": "https://m.media-amazon.com/images/I/71e19iZFKEL._AC_SL500_.jpg?aicid=discounts-widgets-horizonte",
-    "son_ts": 1796913472.7411702,
-    "kod": "1055",
-    "kategori_ad": "Teknoloji"
-  },
-  {
-    "urun_id": "amz_B0CKLKFJGQ",
-    "baslik": "Delonghi Magnifica Plus Otomatik Kahve Makinesi, 18 İçecek, ECAM322.70.SB | LatteCrema Hot Teknolojisi, Ekstra Shot Espr",
-    "magaza": "AMAZON",
-    "kategori": "mutfak_kahve",
-    "fiyat": 29999.0,
-    "eski_fiyat": 0.0,
-    "indirim": 20,
-    "url": "https://www.amazon.com.tr/dp/B0CKLKFJGQ",
-    "img_url": "https://m.media-amazon.com/images/I/71UckHQvRRL._AC_SL500_.jpg?aicid=discounts-widgets-horizonte",
-    "son_ts": 1796913324.6652915,
-    "kod": "1024",
-    "kategori_ad": "Mutfak & Kahve"
-  },
-  {
-    "urun_id": "tg_3ba433ca5f31",
-    "baslik": "DeFacto Kadın Pelüş Kulaklık",
-    "magaza": "HEPSIBURADA",
-    "kategori": "teknoloji",
-    "fiyat": 79.0,
-    "eski_fiyat": 0.0,
-    "indirim": 20,
-    "url": "https://app.hb.biz/lFDTXMuh4xFG",
-    "img_url": "https://cdn4.telesco.pe/file/gMOTUYRnHIafRWWRAyDhE3ieX68fDOpf9WLVI6cDBfSO-nZxl6QtMh2GvUFlNa_xg3GTMsLsIbvyOXCCWiVE9GRF9JxP26_N745g5NDJuQBPLgJGel8JxRA__SCLdBoRPm--cxaqDZmMfWKJkrlVbAKjPanHagmY8XRIDulEGv7fedoDmeFjtLNNXmUp9k7RgRzC3GA5_tpXY0DEWu-K4nUMJcu84CRUrArhaS5bR--R40Uro0zAhrtraoYKQ0Lw8benvmBn2bclR5KHqLsVd0FQGfNL6n0kD2JjZ3s3PRdHacguA0DPfO8yD4NM7OfZ8-Wjlxmc1qQlzn5pmwrtPQ.jpg",
-    "son_ts": 1796913318.0896914,
-    "kod": "1054",
-    "kategori_ad": "Teknoloji"
   }
 ]
