@@ -1,5 +1,19 @@
 [
   {
+    "urun_id": "hb_HBCV0000DNIMN6",
+    "baslik": "Asus Vivobook 15 X1504VA-BQ4126W Intel Core 5 120U 8GB 512GB SSD Windows 11 Home 15.6\" Taşınabilir Bilgisayar",
+    "magaza": "HEPSIBURADA",
+    "kategori": "teknoloji",
+    "fiyat": 29999.0,
+    "eski_fiyat": 0.0,
+    "indirim": 12,
+    "url": "https://www.hepsiburada.com/asus-vivobook-15-x1504va-bq4126w-intel-core-5-120u-8gb-512gb-ssd-windows-11-home-15-6-tasinabilir-bilgisayar-p-HBCV0000DNIMN6",
+    "img_url": "https://images.hepsiburada.net/banners/s/1/104-105/app3134056183170135731.png",
+    "son_ts": 1797203988.7843525,
+    "kod": "1163",
+    "kategori_ad": "Teknoloji"
+  },
+  {
     "urun_id": "n11_99283369",
     "baslik": "Waldern BSNARAC Araba Bahçe Sulama Şarjlı Yüksek Basınçlı Yıkama Tabancası",
     "magaza": "N11",
@@ -824,19 +838,5 @@
     "son_ts": 1796914221.5146532,
     "kod": "1058",
     "kategori_ad": "Teknoloji"
-  },
-  {
-    "urun_id": "1018567979",
-    "baslik": "Kiwi KAD 6820 Nem Alma Cihazı",
-    "magaza": "N11",
-    "kategori": "diger",
-    "fiyat": 1799.0,
-    "eski_fiyat": 0.0,
-    "indirim": 22,
-    "url": "https://www.n11.com/urun/kiwi-kad-6820-hava-iyilestirici-ve-rutubet-ev-tipi-nem-alma-cihazi-beyaz-85837663",
-    "img_url": "https://cdn.akakce.com/x/kiwi/kiwi-kad-6820.jpg",
-    "son_ts": 1796914215.7450874,
-    "kod": "1057",
-    "kategori_ad": "Diğer"
   }
 ]
