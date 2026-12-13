@@ -1,5 +1,19 @@
 [
   {
+    "urun_id": "n11_154363579",
+    "baslik": "Parça Manyetik Yapı Blokları Eğitici Mıknatıslı İnşa Oyuncağı",
+    "magaza": "N11",
+    "kategori": "teknoloji",
+    "fiyat": 1149.0,
+    "eski_fiyat": 0.0,
+    "indirim": 60,
+    "url": "https://www.n11.com/urun/72-parca-manyetik-yapi-bloklari-egitici-miknatisli-insa-oyuncagi-154363579",
+    "img_url": "https://n11scdn.akamaized.net/a1/320_480/14/65/79/41/IMG-1166819173424691059.jpg",
+    "son_ts": 1797174195.021936,
+    "kod": "1094",
+    "kategori_ad": "Teknoloji"
+  },
+  {
     "urun_id": "n11_70353251",
     "baslik": "Paşabahçe Sahra Sürahi Su Takımı 7 Parça 96396",
     "magaza": "N11",
@@ -824,19 +838,5 @@
     "son_ts": 1796879047.8825996,
     "kod": "1025",
     "kategori_ad": "Diğer"
-  },
-  {
-    "urun_id": "amz_B0H5RB4X28",
-    "baslik": "MERRELL AGILITY TRAIL WP Kadın Outdoor Ayakkabı TALUS 38 EU",
-    "magaza": "AMAZON",
-    "kategori": "moda_outdoor",
-    "fiyat": 4499.0,
-    "eski_fiyat": 0.0,
-    "indirim": 17,
-    "url": "https://www.amazon.com.tr/dp/B0H5RB4X28",
-    "img_url": "https://m.media-amazon.com/images/I/51SKR9CIvaL._AC_SL500_.jpg?aicid=discounts-widgets-horizonte",
-    "son_ts": 1796877242.4218662,
-    "kod": "1042",
-    "kategori_ad": "Moda & Outdoor"
   }
 ]
