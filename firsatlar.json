@@ -1,5 +1,19 @@
 [
   {
+    "urun_id": "n11_99283369",
+    "baslik": "Waldern BSNARAC Araba Bahçe Sulama Şarjlı Yüksek Basınçlı Yıkama Tabancası",
+    "magaza": "N11",
+    "kategori": "teknoloji",
+    "fiyat": 999.0,
+    "eski_fiyat": 0.0,
+    "indirim": 33,
+    "url": "https://www.n11.com/urun/waldern-bsnarac-araba-bahce-sulama-sarjli-yuksek-basincli-yikama-tabancasi-99283369",
+    "img_url": "https://n11scdn.akamaized.net/a1/320_480/11/59/93/78/IMG-7547284432992448621.jpg",
+    "son_ts": 1797187659.6539874,
+    "kod": "1096",
+    "kategori_ad": "Teknoloji"
+  },
+  {
     "urun_id": "n11_146535639",
     "baslik": "Samsung Galaxy A07s 4 GB 128 GB (Samsung Türkiye Garantili)",
     "magaza": "N11",
@@ -194,20 +208,6 @@
     "son_ts": 1797179680.49764,
     "kod": "1107",
     "kategori_ad": "Diğer"
-  },
-  {
-    "urun_id": "n11_99283369",
-    "baslik": "Waldern BSNARAC Araba Bahçe Sulama Şarjlı Yüksek Basınçlı Yıkama Tabancası",
-    "magaza": "N11",
-    "kategori": "teknoloji",
-    "fiyat": 999.0,
-    "eski_fiyat": 0.0,
-    "indirim": 33,
-    "url": "https://www.n11.com/urun/waldern-bsnarac-araba-bahce-sulama-sarjli-yuksek-basincli-yikama-tabancasi-99283369",
-    "img_url": "https://n11scdn.akamaized.net/a1/320_480/11/59/93/78/IMG-7547284432992448621.jpg",
-    "son_ts": 1797179672.6205614,
-    "kod": "1096",
-    "kategori_ad": "Teknoloji"
   },
   {
     "urun_id": "tg_a15e9109264e",
