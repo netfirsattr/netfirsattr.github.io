@@ -1,5 +1,19 @@
 [
   {
+    "urun_id": "n11_48029794",
+    "baslik": "Araç Bagaj Düzenleyici Çanta Organizer",
+    "magaza": "N11",
+    "kategori": "moda_outdoor",
+    "fiyat": 119.65,
+    "eski_fiyat": 0.0,
+    "indirim": 16,
+    "url": "https://www.n11.com/urun/arac-bagaj-duzenleyici-canta-organizer-48029794",
+    "img_url": "https://n11scdn.akamaized.net/a1/320_480/13/86/12/69/IMG-2083162752439448830.jpg",
+    "son_ts": 1797181434.207734,
+    "kod": "1102",
+    "kategori_ad": "Moda & Outdoor"
+  },
+  {
     "urun_id": "n11_139522674",
     "baslik": "VFİT V-Fit Flat Koşu Bandı 34 x 79 CM Minimal Yürüyüş Bandı Uzaktan Kumandalı & Eğimli",
     "magaza": "N11",
@@ -823,20 +837,6 @@
     "img_url": "https://m.media-amazon.com/images/I/61uhqxm7ZKL._AC_SL500_.jpg?aicid=discounts-widgets-horizonte",
     "son_ts": 1796891645.3279777,
     "kod": "1050",
-    "kategori_ad": "Mutfak & Kahve"
-  },
-  {
-    "urun_id": "amz_B0GPDGCSY2",
-    "baslik": "Schwarzkopf Men Perfect 60 Kahve Erkek Saç Boyası 3’Lü Set + Tarak Hediyeli",
-    "magaza": "AMAZON",
-    "kategori": "mutfak_kahve",
-    "fiyat": 520.33,
-    "eski_fiyat": 0.0,
-    "indirim": 34,
-    "url": "https://www.amazon.com.tr/dp/B0GPDGCSY2",
-    "img_url": "https://m.media-amazon.com/images/I/61J9MZD9YfL._AC_SL500_.jpg?aicid=discounts-widgets-horizonte",
-    "son_ts": 1796891641.1282012,
-    "kod": "1049",
     "kategori_ad": "Mutfak & Kahve"
   }
 ]
