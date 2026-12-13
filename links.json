@@ -1,18 +1,26 @@
 {
-  "1152": {
-    "target": "https://www.pazarama.com/karaca-cerezlik-seramik-pembe-30cm-8683650494904-p-8683650494904?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.pazarama.com/karaca-cerezlik-seramik-pembe-30cm-8683650494904-p-8683650494904",
-    "store": "PAZARAMA",
-    "title": "Karaca New Year Candy Twist Pink Tabaklı Çerezlik 30 cm",
-    "discount": 10,
-    "coupon": ""
-  },
   "1151": {
     "target": "https://www.pazarama.com/karaca-new-year-yilbasi-flake-kupa-450-ml-p-8683650420859?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.pazarama.com/karaca-new-year-yilbasi-flake-kupa-450-ml-p-8683650420859",
     "store": "PAZARAMA",
     "title": "Karaca New Year Yılbaşı Flake Kupa 450 ml",
     "discount": 10,
+    "coupon": ""
+  },
+  "1155": {
+    "target": "https://www.n11.com/urun/reebok-id-rlx-clss-sl-jogger-erkek-esofman-alti-102697408-gri-140272758?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/reebok-id-rlx-clss-sl-jogger-erkek-esofman-alti-102697408-gri-140272758",
+    "store": "N11",
+    "title": "Reebok İd Rlx Clss Sl Jogger Erkek Eşofman Altı 102697408 gri",
+    "discount": 13,
+    "coupon": ""
+  },
+  "1156": {
+    "target": "https://www.n11.com/urun/haftalik-ajanda-spiralli-a5-12-aylik-bordo-151418643?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/haftalik-ajanda-spiralli-a5-12-aylik-bordo-151418643",
+    "store": "N11",
+    "title": "Haftalık Ajanda Spiralli A5 12 Aylık Bordo",
+    "discount": 11,
     "coupon": ""
   },
   "1157": {
@@ -31,20 +39,12 @@
     "discount": 16,
     "coupon": ""
   },
-  "1155": {
-    "target": "https://www.n11.com/urun/reebok-id-rlx-clss-sl-jogger-erkek-esofman-alti-102697408-gri-140272758?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/reebok-id-rlx-clss-sl-jogger-erkek-esofman-alti-102697408-gri-140272758",
-    "store": "N11",
-    "title": "Reebok İd Rlx Clss Sl Jogger Erkek Eşofman Altı 102697408 gri",
-    "discount": 13,
-    "coupon": ""
-  },
-  "1156": {
-    "target": "https://www.n11.com/urun/haftalik-ajanda-spiralli-a5-12-aylik-bordo-151418643?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/haftalik-ajanda-spiralli-a5-12-aylik-bordo-151418643",
-    "store": "N11",
-    "title": "Haftalık Ajanda Spiralli A5 12 Aylık Bordo",
-    "discount": 11,
+  "1160": {
+    "target": "https://www.hepsiburada.com/tcl-27c2a-pro-gaming-monitoru-27-1ms-160hz-dual-mode-uhd-4k-qd-mini-led-profesyonel-oyuncu-monitoru-hdmi-dp-2304-bolge-lokal-karartma-xdr-2000-nits-freesync-premium-pro-g-sync-compatible-p-HBCV0000GGBKIB?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.hepsiburada.com/tcl-27c2a-pro-gaming-monitoru-27-1ms-160hz-dual-mode-uhd-4k-qd-mini-led-profesyonel-oyuncu-monitoru-hdmi-dp-2304-bolge-lokal-karartma-xdr-2000-nits-freesync-premium-pro-g-sync-compatible-p-HBCV0000GGBKIB",
+    "store": "HEPSIBURADA",
+    "title": "TCL 27C2A Pro Gaming Monitörü 27\" 1ms 160Hz Dual-Mode UHD 4K Qd-Mini LED Profesyonel Oyuncu Monitörü (Hdmı+Dp, 2304 Bölg",
+    "discount": 0,
     "coupon": ""
   },
   "1145": {
@@ -117,6 +117,14 @@
     "store": "TRENDYOL",
     "title": "MOMORDİCA Coconut Mix - 250 ml",
     "discount": 1,
+    "coupon": ""
+  },
+  "1152": {
+    "target": "https://www.pazarama.com/karaca-cerezlik-seramik-pembe-30cm-8683650494904-p-8683650494904?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.pazarama.com/karaca-cerezlik-seramik-pembe-30cm-8683650494904-p-8683650494904",
+    "store": "PAZARAMA",
+    "title": "Karaca New Year Candy Twist Pink Tabaklı Çerezlik 30 cm",
+    "discount": 10,
     "coupon": ""
   },
   "1096": {
