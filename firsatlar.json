@@ -1,5 +1,19 @@
 [
   {
+    "urun_id": "n11_146535639",
+    "baslik": "Samsung Galaxy A07s 4 GB 128 GB (Samsung Türkiye Garantili)",
+    "magaza": "N11",
+    "kategori": "diger",
+    "fiyat": 10499.0,
+    "eski_fiyat": 0.0,
+    "indirim": 22,
+    "url": "https://www.n11.com/urun/samsung-galaxy-a07s-4-gb-128-gb-samsung-turkiye-garantili-146535639",
+    "img_url": "https://n11scdn.akamaized.net/a1/320_480/11/23/48/30/IMG-3955439392991662339.jpg",
+    "son_ts": 1797184120.3980813,
+    "kod": "1158",
+    "kategori_ad": "Diğer"
+  },
+  {
     "urun_id": "n11_155119768",
     "baslik": "Katoys Kutulu Piyanolu Oyun Halısı",
     "magaza": "N11",
@@ -824,19 +838,5 @@
     "son_ts": 1796914215.7450874,
     "kod": "1057",
     "kategori_ad": "Diğer"
-  },
-  {
-    "urun_id": "amz_B0DJNS51QQ",
-    "baslik": "Camper Erkek Drift Trail Ayakkabı Siyah 46 EU",
-    "magaza": "AMAZON",
-    "kategori": "moda_outdoor",
-    "fiyat": 7123.43,
-    "eski_fiyat": 0.0,
-    "indirim": 20,
-    "url": "https://www.amazon.com.tr/dp/B0DJNS51QQ",
-    "img_url": "https://m.media-amazon.com/images/I/71beDAbOFcL._AC_SL500_.jpg?aicid=discounts-widgets-horizonte",
-    "son_ts": 1796914209.6886232,
-    "kod": "1056",
-    "kategori_ad": "Moda & Outdoor"
   }
 ]
