@@ -1,17 +1,17 @@
 {
-  "1152": {
-    "target": "https://www.pazarama.com/karaca-cerezlik-seramik-pembe-30cm-8683650494904-p-8683650494904?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.pazarama.com/karaca-cerezlik-seramik-pembe-30cm-8683650494904-p-8683650494904",
-    "store": "PAZARAMA",
-    "title": "Karaca New Year Candy Twist Pink Tabaklı Çerezlik 30 cm",
-    "discount": 10,
-    "coupon": ""
-  },
   "1151": {
     "target": "https://www.pazarama.com/karaca-new-year-yilbasi-flake-kupa-450-ml-p-8683650420859?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.pazarama.com/karaca-new-year-yilbasi-flake-kupa-450-ml-p-8683650420859",
     "store": "PAZARAMA",
     "title": "Karaca New Year Yılbaşı Flake Kupa 450 ml",
+    "discount": 10,
+    "coupon": ""
+  },
+  "1152": {
+    "target": "https://www.pazarama.com/karaca-cerezlik-seramik-pembe-30cm-8683650494904-p-8683650494904?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.pazarama.com/karaca-cerezlik-seramik-pembe-30cm-8683650494904-p-8683650494904",
+    "store": "PAZARAMA",
+    "title": "Karaca New Year Candy Twist Pink Tabaklı Çerezlik 30 cm",
     "discount": 10,
     "coupon": ""
   },
@@ -55,14 +55,6 @@
     "discount": 24,
     "coupon": ""
   },
-  "1135": {
-    "target": "https://www.pazarama.com/karaca-new-year-yilbasi-carousel-pembe-kupa-450-ml-p-8683650490128?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.pazarama.com/karaca-new-year-yilbasi-carousel-pembe-kupa-450-ml-p-8683650490128",
-    "store": "PAZARAMA",
-    "title": "Karaca New Year Yılbaşı Carousel Pembe Kupa 450 ml",
-    "discount": 28,
-    "coupon": ""
-  },
   "1139": {
     "target": "https://www.pazarama.com/karaca-new-year-yilbasi-cam-agaci-13-parca-renkli-kurabiye-kalibi-p-8683650424420?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.pazarama.com/karaca-new-year-yilbasi-cam-agaci-13-parca-renkli-kurabiye-kalibi-p-8683650424420",
@@ -93,6 +85,14 @@
     "store": "PAZARAMA",
     "title": "Karaca New Year Yılbaşı New Bear Kupa 450 ml",
     "discount": 31,
+    "coupon": ""
+  },
+  "1135": {
+    "target": "https://www.pazarama.com/karaca-new-year-yilbasi-carousel-pembe-kupa-450-ml-p-8683650490128?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.pazarama.com/karaca-new-year-yilbasi-carousel-pembe-kupa-450-ml-p-8683650490128",
+    "store": "PAZARAMA",
+    "title": "Karaca New Year Yılbaşı Carousel Pembe Kupa 450 ml",
+    "discount": 28,
     "coupon": ""
   },
   "1125": {
