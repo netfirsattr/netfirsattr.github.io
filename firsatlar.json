@@ -1,5 +1,33 @@
 [
   {
+    "urun_id": "pzr_8682442232298",
+    "baslik": "Esmer Ekmek(1200 Gr)",
+    "magaza": "PAZARAMA",
+    "kategori": "diger",
+    "fiyat": 153.0,
+    "eski_fiyat": 0.0,
+    "indirim": 15,
+    "url": "https://www.pazarama.com/esmer-ekmek1200-gr-p-8682442232298",
+    "img_url": "https://img.pzrmcdn.com/mnresize/452/448/asset/8682442232298/images/esmerekmek1200gr-19282dcdc-200f-4746-a60e-8a94e04c7ad7.png",
+    "son_ts": 1797249847.785255,
+    "kod": "1210",
+    "kategori_ad": "Diğer"
+  },
+  {
+    "urun_id": "1225401782",
+    "baslik": "Kiwi KHT-8407 Quartz Isıtıcı",
+    "magaza": "HEPSİBURADA",
+    "kategori": "diger",
+    "fiyat": 1426.0,
+    "eski_fiyat": 0.0,
+    "indirim": 4,
+    "url": "https://www.hepsiburada.com/kiwi-kht-8407-2000-w-quartz-isitici-ic-mekan-kullanimi-icin-metal-tasinabilir-beyaz-tasarim-p-HBCV0000AUXYIO",
+    "img_url": "https://cdn.akakce.com/x/kiwi/kiwi-kht-8407-quartz.jpg",
+    "son_ts": 1797249825.8160164,
+    "kod": "1209",
+    "kategori_ad": "Diğer"
+  },
+  {
     "urun_id": "269182734",
     "baslik": "Logitech MX Keys S Türkçe Q Kablosuz Klavye",
     "magaza": "AMAZON TR",
@@ -810,33 +838,5 @@
     "son_ts": 1797203988.7843525,
     "kod": "1163",
     "kategori_ad": "Teknoloji"
-  },
-  {
-    "urun_id": "n11_99283369",
-    "baslik": "Waldern BSNARAC Araba Bahçe Sulama Şarjlı Yüksek Basınçlı Yıkama Tabancası",
-    "magaza": "N11",
-    "kategori": "teknoloji",
-    "fiyat": 999.0,
-    "eski_fiyat": 0.0,
-    "indirim": 33,
-    "url": "https://www.n11.com/urun/waldern-bsnarac-araba-bahce-sulama-sarjli-yuksek-basincli-yikama-tabancasi-99283369",
-    "img_url": "https://n11scdn.akamaized.net/a1/320_480/11/59/93/78/IMG-7547284432992448621.jpg",
-    "son_ts": 1797187659.6539874,
-    "kod": "1096",
-    "kategori_ad": "Teknoloji"
-  },
-  {
-    "urun_id": "n11_146535639",
-    "baslik": "Samsung Galaxy A07s 4 GB 128 GB (Samsung Türkiye Garantili)",
-    "magaza": "N11",
-    "kategori": "diger",
-    "fiyat": 10499.0,
-    "eski_fiyat": 0.0,
-    "indirim": 22,
-    "url": "https://www.n11.com/urun/samsung-galaxy-a07s-4-gb-128-gb-samsung-turkiye-garantili-146535639",
-    "img_url": "https://n11scdn.akamaized.net/a1/320_480/11/23/48/30/IMG-3955439392991662339.jpg",
-    "son_ts": 1797184120.3980813,
-    "kod": "1158",
-    "kategori_ad": "Diğer"
   }
 ]
