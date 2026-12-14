@@ -1,5 +1,19 @@
 [
   {
+    "urun_id": "52843922",
+    "baslik": "Vileda Turbo Temizlik Seti",
+    "magaza": "AMAZON TR",
+    "kategori": "diger",
+    "fiyat": 1891.99,
+    "eski_fiyat": 0.0,
+    "indirim": 12,
+    "url": "https://www.amazon.com.tr/dp/B07MWFPDR5",
+    "img_url": "https://cdn.akakce.com/x/vileda/vileda-turbo-pedalli.jpg",
+    "son_ts": 1797290315.8008323,
+    "kod": "1230",
+    "kategori_ad": "Diğer"
+  },
+  {
     "urun_id": "1340098205",
     "baslik": "iFFALCON 55U75A 4K Ultra HD 55\" 140 Ekran Uydu Alıcılı Google Smart QLED TV",
     "magaza": "TRENDYOL",
@@ -25,20 +39,6 @@
     "img_url": "https://cdn.akakce.com/x/philips/philips-65oled760-4k-ultra-hd-65-165-ekran-uydu-alicili-smart-ambilight-oled-tv.jpg",
     "son_ts": 1797290289.6558723,
     "kod": "1232",
-    "kategori_ad": "Diğer"
-  },
-  {
-    "urun_id": "52843922",
-    "baslik": "Vileda Turbo Temizlik Seti",
-    "magaza": "AMAZON TR",
-    "kategori": "diger",
-    "fiyat": 1891.99,
-    "eski_fiyat": 0.0,
-    "indirim": 12,
-    "url": "https://www.amazon.com.tr/dp/B07MWFPDR5",
-    "img_url": "https://cdn.akakce.com/x/vileda/vileda-turbo-pedalli.jpg",
-    "son_ts": 1797290283.7237217,
-    "kod": "1230",
     "kategori_ad": "Diğer"
   },
   {
