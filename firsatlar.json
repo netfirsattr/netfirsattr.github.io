@@ -1,5 +1,19 @@
 [
   {
+    "urun_id": "n11_150322358",
+    "baslik": "The North Face M Glacıer Fleece 1/4 Zıp Jacket Erkek Sweatshirt Nf0a8d0qnmf1 Kahverengi",
+    "magaza": "N11",
+    "kategori": "mutfak_kahve",
+    "fiyat": 3316.22,
+    "eski_fiyat": 0.0,
+    "indirim": 35,
+    "url": "https://www.n11.com/urun/the-north-face-m-glacier-fleece-14-zip-jacket-erkek-sweatshirt-nf0a8d0qnmf1-kahverengi-150322358",
+    "img_url": "https://n11scdn.akamaized.net/a1/320_480/05/43/78/23/IMG-5040058199005646040.jpg",
+    "son_ts": 1797228302.5219738,
+    "kod": "1169",
+    "kategori_ad": "Mutfak & Kahve"
+  },
+  {
     "urun_id": "n11_67414179",
     "baslik": "Casper Nirvana S100.1362-DF00X-G-F i7-13620H 32 GB 1 TB NVMe SSD 16\" FreeDos Dizüstü Bilgisayar",
     "magaza": "N11",
@@ -12,20 +26,6 @@
     "son_ts": 1797228197.5647447,
     "kod": "1177",
     "kategori_ad": "Teknoloji"
-  },
-  {
-    "urun_id": "n11_150322358",
-    "baslik": "The North Face M Glacıer Fleece 1/4 Zıp Jacket Erkek Sweatshirt Nf0a8d0qnmf1 Kahverengi",
-    "magaza": "N11",
-    "kategori": "mutfak_kahve",
-    "fiyat": 3316.22,
-    "eski_fiyat": 0.0,
-    "indirim": 35,
-    "url": "https://www.n11.com/urun/the-north-face-m-glacier-fleece-14-zip-jacket-erkek-sweatshirt-nf0a8d0qnmf1-kahverengi-150322358",
-    "img_url": "https://n11scdn.akamaized.net/a1/320_480/05/43/78/23/IMG-5040058199005646040.jpg",
-    "son_ts": 1797227461.901082,
-    "kod": "1169",
-    "kategori_ad": "Mutfak & Kahve"
   },
   {
     "urun_id": "pzr_balvefa11",
