@@ -1,5 +1,19 @@
 [
   {
+    "urun_id": "338082514",
+    "baslik": "Bissell Proheat 2X Revolution 800 W Halı ve Koltuk Yıkama Makinesi",
+    "magaza": "AMAZON TR",
+    "kategori": "diger",
+    "fiyat": 15900.0,
+    "eski_fiyat": 0.0,
+    "indirim": 22,
+    "url": "https://www.amazon.com.tr/dp/B073WY1XVL",
+    "img_url": "https://cdn.akakce.com/x/bissell/bissell-proheat-2x-revelution-800-w-hali-ve-koltuk-yikama-makinesi.jpg",
+    "son_ts": 1797247135.5497513,
+    "kod": "1205",
+    "kategori_ad": "Diğer"
+  },
+  {
     "urun_id": "hb_HBCV0000GGBKID",
     "baslik": "TCL 27P3A Pro Gaming Monitörü 27\" 1ms 320Hz Qhd 2k Qd-Mini LED Fps Oyuncu Monitörü (Hdmı+Dp, 1196 Bölge Lokal Karartma, ",
     "magaza": "HEPSIBURADA",
@@ -54,20 +68,6 @@
     "son_ts": 1797247114.440602,
     "kod": "1164",
     "kategori_ad": "Teknoloji"
-  },
-  {
-    "urun_id": "338082514",
-    "baslik": "Bissell Proheat 2X Revolution 800 W Halı ve Koltuk Yıkama Makinesi",
-    "magaza": "AMAZON TR",
-    "kategori": "diger",
-    "fiyat": 15900.0,
-    "eski_fiyat": 0.0,
-    "indirim": 22,
-    "url": "https://www.amazon.com.tr/dp/B073WY1XVL",
-    "img_url": "https://cdn.akakce.com/x/bissell/bissell-proheat-2x-revelution-800-w-hali-ve-koltuk-yikama-makinesi.jpg",
-    "son_ts": 1797247093.5704567,
-    "kod": "1205",
-    "kategori_ad": "Diğer"
   },
   {
     "urun_id": "pzr_htyagro10kgmandalina",
