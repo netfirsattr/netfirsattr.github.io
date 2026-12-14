@@ -1,5 +1,19 @@
 [
   {
+    "urun_id": "n11_72073387",
+    "baslik": "Auhma AMG6 Yüksek Tork Motor 6 Kademeli Derin Doku Masaj Tabancası - Siyah",
+    "magaza": "N11",
+    "kategori": "diger",
+    "fiyat": 329.0,
+    "eski_fiyat": 0.0,
+    "indirim": 27,
+    "url": "https://www.n11.com/urun/auhma-amg6-yuksek-tork-motor-6-kademeli-derin-doku-masaj-tabancasi-siyah-72073387",
+    "img_url": "https://n11scdn.akamaized.net/a1/320_480/06/56/44/98/IMG-4546842902866360044.jpg",
+    "son_ts": 1797248168.5885932,
+    "kod": "1107",
+    "kategori_ad": "Diğer"
+  },
+  {
     "urun_id": "1667507372",
     "baslik": "Adidas Terrex Rockadia Erkek Outdoor Ayakkabı",
     "magaza": "AMAZON TR",
@@ -12,20 +26,6 @@
     "son_ts": 1797248052.0169914,
     "kod": "1206",
     "kategori_ad": "Moda & Outdoor"
-  },
-  {
-    "urun_id": "n11_72073387",
-    "baslik": "Auhma AMG6 Yüksek Tork Motor 6 Kademeli Derin Doku Masaj Tabancası - Siyah",
-    "magaza": "N11",
-    "kategori": "diger",
-    "fiyat": 329.0,
-    "eski_fiyat": 0.0,
-    "indirim": 27,
-    "url": "https://www.n11.com/urun/auhma-amg6-yuksek-tork-motor-6-kademeli-derin-doku-masaj-tabancasi-siyah-72073387",
-    "img_url": "https://n11scdn.akamaized.net/a1/320_480/06/56/44/98/IMG-4546842902866360044.jpg",
-    "son_ts": 1797247251.1186867,
-    "kod": "1107",
-    "kategori_ad": "Diğer"
   },
   {
     "urun_id": "338082514",
