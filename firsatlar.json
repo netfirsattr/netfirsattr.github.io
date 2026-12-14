@@ -1,5 +1,19 @@
 [
   {
+    "urun_id": "n11_67961741",
+    "baslik": "Viscofoam Boyun Destekli Ortopedik Visco Yastık Yastığı",
+    "magaza": "N11",
+    "kategori": "teknoloji",
+    "fiyat": 369.9,
+    "eski_fiyat": 0.0,
+    "indirim": 14,
+    "url": "https://www.n11.com/urun/viscofoam-boyun-destekli-ortopedik-visco-yastik-yastigi-67961741",
+    "img_url": "https://n11scdn.akamaized.net/a1/320_480/16/67/61/98/IMG-8203527255782510192.jpg",
+    "son_ts": 1797206600.3835797,
+    "kod": "1166",
+    "kategori_ad": "Teknoloji"
+  },
+  {
     "urun_id": "hb_HBCV0000DNIMN6",
     "baslik": "Asus Vivobook 15 X1504VA-BQ4126W Intel Core 5 120U 8GB 512GB SSD Windows 11 Home 15.6\" Taşınabilir Bilgisayar",
     "magaza": "HEPSIBURADA",
@@ -824,19 +838,5 @@
     "son_ts": 1796915098.0743325,
     "kod": "1059",
     "kategori_ad": "Diğer"
-  },
-  {
-    "urun_id": "amz_B09TTZXWFB",
-    "baslik": "Klasse Pro - 10 Farklı Model Dikişli Kenar 90x40 cm Oyuncu Gaming Mouse Pad (Oki Nami Ura, 90x40 cm)",
-    "magaza": "AMAZON",
-    "kategori": "teknoloji",
-    "fiyat": 399.9,
-    "eski_fiyat": 0.0,
-    "indirim": 20,
-    "url": "https://www.amazon.com.tr/dp/B09TTZXWFB",
-    "img_url": "https://m.media-amazon.com/images/I/81Osj2DTbdL._AC_SL500_.jpg?aicid=discounts-widgets-horizonte",
-    "son_ts": 1796914221.5146532,
-    "kod": "1058",
-    "kategori_ad": "Teknoloji"
   }
 ]
