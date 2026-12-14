@@ -1,5 +1,19 @@
 [
   {
+    "urun_id": "tg_13c254c55670",
+    "baslik": "Uni Baby Vücut Temizleme Havlusu XXL",
+    "magaza": "HEPSIBURADA",
+    "kategori": "diger",
+    "fiyat": 100.9,
+    "eski_fiyat": 0.0,
+    "indirim": 71,
+    "url": "https://app.hb.biz/806goXaxC8Dv",
+    "img_url": "https://cdn1.telesco.pe/file/rZvmQL2n7zyjH3G19qi98XaUxSxPHdj3SzhPlEOS6omX3iHPxeIjFqIujpszsomrSWOAbuD04U58zT1PQrkB3fJXrkkr2qGiQ4ok0co_0R4qCLDVHUf3N3VG1x9zdDvZU_A1N5bu0rCQDhq1J5WxzJeXeyx904cQa7NAD7IUVNN_O6dTvJwQJa7XiuhZisOr6n7d6S1dCmWvNZ3LJYdG2svDa_suAJm7VFuKawBEdBM3qKnaB183CEE8dk2ZOVwQx2QdrHh0YqvIwaIxxBAq2vtGKeZMtWgQ9ExmaKl05ull5-ENpatxO7_8R1eQPu_vYiFH3hwzXuH_DaawWK7tVQ.jpg",
+    "son_ts": 1797232671.2491229,
+    "kod": "1186",
+    "kategori_ad": "Diğer"
+  },
+  {
     "urun_id": "1461173160",
     "baslik": "TCL 65C8L 4K Ultra HD 65\" 165 Ekran Uydu Alıcılı Google Smart SQD Mini LED TV",
     "magaza": "N11",
@@ -824,19 +838,5 @@
     "son_ts": 1796944828.3025641,
     "kod": "1076",
     "kategori_ad": "Mutfak & Kahve"
-  },
-  {
-    "urun_id": "amz_B0DM9MZ2VD",
-    "baslik": "Camper Erkek Drift Trail Ayakkabı Siyah 40 EU",
-    "magaza": "AMAZON",
-    "kategori": "moda_outdoor",
-    "fiyat": 7123.43,
-    "eski_fiyat": 0.0,
-    "indirim": 20,
-    "url": "https://www.amazon.com.tr/dp/B0DM9MZ2VD",
-    "img_url": "https://m.media-amazon.com/images/I/71beDAbOFcL._AC_SL500_.jpg?aicid=discounts-widgets-horizonte",
-    "son_ts": 1796944822.2901423,
-    "kod": "1075",
-    "kategori_ad": "Moda & Outdoor"
   }
 ]
