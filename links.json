@@ -39,19 +39,19 @@
     "discount": 15,
     "coupon": ""
   },
-  "1216": {
-    "target": "https://www.pazarama.com/pikan-cevizi-p-PKN01?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.pazarama.com/pikan-cevizi-p-PKN01",
-    "store": "PAZARAMA",
-    "title": "PİKAN CEVİZİ",
-    "discount": 15,
-    "coupon": ""
-  },
   "1217": {
     "target": "https://www.pazarama.com/kuruca-100-giresun-findigi-naturel-cig-findik-ici-500-g-p-KRC-NFIV-500?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.pazarama.com/kuruca-100-giresun-findigi-naturel-cig-findik-ici-500-g-p-KRC-NFIV-500",
     "store": "PAZARAMA",
     "title": "kuruca %100 giresun fındığı natürel çiğ fındık i̇çi 500 g",
+    "discount": 15,
+    "coupon": ""
+  },
+  "1216": {
+    "target": "https://www.pazarama.com/pikan-cevizi-p-PKN01?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.pazarama.com/pikan-cevizi-p-PKN01",
+    "store": "PAZARAMA",
+    "title": "PİKAN CEVİZİ",
     "discount": 15,
     "coupon": ""
   },
@@ -71,19 +71,19 @@
     "discount": 10,
     "coupon": ""
   },
-  "1135": {
-    "target": "https://www.pazarama.com/karaca-new-year-yilbasi-carousel-pembe-kupa-450-ml-p-8683650490128?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.pazarama.com/karaca-new-year-yilbasi-carousel-pembe-kupa-450-ml-p-8683650490128",
-    "store": "PAZARAMA",
-    "title": "Karaca New Year Yılbaşı Carousel Pembe Kupa 450 ml",
-    "discount": 20,
-    "coupon": ""
-  },
   "1139": {
     "target": "https://www.pazarama.com/karaca-new-year-yilbasi-cam-agaci-13-parca-renkli-kurabiye-kalibi-p-8683650424420?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.pazarama.com/karaca-new-year-yilbasi-cam-agaci-13-parca-renkli-kurabiye-kalibi-p-8683650424420",
     "store": "PAZARAMA",
     "title": "Karaca New Year Yılbaşı Çam Ağacı 13 Parça Renkli Kurabiye Kalıbı",
+    "discount": 20,
+    "coupon": ""
+  },
+  "1135": {
+    "target": "https://www.pazarama.com/karaca-new-year-yilbasi-carousel-pembe-kupa-450-ml-p-8683650490128?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.pazarama.com/karaca-new-year-yilbasi-carousel-pembe-kupa-450-ml-p-8683650490128",
+    "store": "PAZARAMA",
+    "title": "Karaca New Year Yılbaşı Carousel Pembe Kupa 450 ml",
     "discount": 20,
     "coupon": ""
   },
