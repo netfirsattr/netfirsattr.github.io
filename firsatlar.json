@@ -1,5 +1,19 @@
 [
   {
+    "urun_id": "1667507372",
+    "baslik": "Adidas Terrex Rockadia Erkek Outdoor Ayakkabı",
+    "magaza": "AMAZON TR",
+    "kategori": "moda_outdoor",
+    "fiyat": 2771.31,
+    "eski_fiyat": 0.0,
+    "indirim": 18,
+    "url": "https://www.amazon.com.tr/dp/B0HQV593W6",
+    "img_url": "https://cdn.akakce.com/x/adidas/adidas-terrex-rockadia-erkek-outdoor-ayakkabi.jpg",
+    "son_ts": 1797247996.1717691,
+    "kod": "1206",
+    "kategori_ad": "Moda & Outdoor"
+  },
+  {
     "urun_id": "n11_72073387",
     "baslik": "Auhma AMG6 Yüksek Tork Motor 6 Kademeli Derin Doku Masaj Tabancası - Siyah",
     "magaza": "N11",
@@ -823,20 +837,6 @@
     "img_url": "https://img.pzrmcdn.com/mnresize/452/448/asset/4054278975153/images/ewm2kablosuzzemintemizlememakinesi-1f946e59a-4c0e-42a3-8db2-9fafe9e8bb1e.jpg",
     "son_ts": 1797183248.1278386,
     "kod": "1150",
-    "kategori_ad": "Diğer"
-  },
-  {
-    "urun_id": "pzr_4066529001603",
-    "baslik": "SE 3 Compact Floor",
-    "magaza": "PAZARAMA",
-    "kategori": "diger",
-    "fiyat": 11499.0,
-    "eski_fiyat": 0.0,
-    "indirim": 23,
-    "url": "https://www.pazarama.com/se-3-compact-floor-p-4066529001603",
-    "img_url": "https://img.pzrmcdn.com/mnresize/452/448/asset/4066529001603/images/se3compactfloor-1.jpg",
-    "son_ts": 1797183241.096306,
-    "kod": "1149",
     "kategori_ad": "Diğer"
   }
 ]
