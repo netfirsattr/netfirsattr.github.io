@@ -1,5 +1,33 @@
 [
   {
+    "urun_id": "27766935",
+    "baslik": "Milestone CarMile Winter 175/70 R13 82T Kış Lastiği",
+    "magaza": "N11",
+    "kategori": "diger",
+    "fiyat": 2327.03,
+    "eski_fiyat": 0.0,
+    "indirim": 8,
+    "url": "https://www.n11.com/urun/milestone-17570r13-82t-carmile-winter-kis-lastigi-2026-117350578",
+    "img_url": "https://cdn.akakce.com/x/milestone/milestone-carmile-winter-175-70-r13-82t-kis-lastigi.jpg",
+    "son_ts": 1797248935.6380117,
+    "kod": "1208",
+    "kategori_ad": "Diğer"
+  },
+  {
+    "urun_id": "269182734",
+    "baslik": "Logitech MX Keys S Türkçe Q Kablosuz Klavye",
+    "magaza": "AMAZON TR",
+    "kategori": "teknoloji",
+    "fiyat": 4840.0,
+    "eski_fiyat": 0.0,
+    "indirim": 15,
+    "url": "https://www.amazon.com.tr/dp/B07W6JN5BK",
+    "img_url": "https://cdn.akakce.com/x/logitech/logitech-mx-keys-s-920-011594-bluetooth-ve-wireless-kablosuz.jpg",
+    "son_ts": 1797248902.4352186,
+    "kod": "1207",
+    "kategori_ad": "Teknoloji"
+  },
+  {
     "urun_id": "n11_72073387",
     "baslik": "Auhma AMG6 Yüksek Tork Motor 6 Kademeli Derin Doku Masaj Tabancası - Siyah",
     "magaza": "N11",
@@ -809,34 +837,6 @@
     "img_url": "https://n11scdn.akamaized.net/a1/320_480/11/23/48/30/IMG-3955439392991662339.jpg",
     "son_ts": 1797184120.3980813,
     "kod": "1158",
-    "kategori_ad": "Diğer"
-  },
-  {
-    "urun_id": "n11_155119768",
-    "baslik": "Katoys Kutulu Piyanolu Oyun Halısı",
-    "magaza": "N11",
-    "kategori": "teknoloji",
-    "fiyat": 599.0,
-    "eski_fiyat": 0.0,
-    "indirim": 40,
-    "url": "https://www.n11.com/urun/katoys-kutulu-piyanolu-oyun-halisi-155119768",
-    "img_url": "https://n11scdn.akamaized.net/a1/320_480/14/75/70/16/IMG-4409536211350574974.jpg",
-    "son_ts": 1797183363.3108742,
-    "kod": "1141",
-    "kategori_ad": "Teknoloji"
-  },
-  {
-    "urun_id": "pzr_4054278975153",
-    "baslik": "EWM 2 Kablosuz Zemin Temizleme Makinesi",
-    "magaza": "PAZARAMA",
-    "kategori": "diger",
-    "fiyat": 7837.5,
-    "eski_fiyat": 0.0,
-    "indirim": 17,
-    "url": "https://www.pazarama.com/ewm-2-kablosuz-zemin-temizleme-makinesi-p-4054278975153",
-    "img_url": "https://img.pzrmcdn.com/mnresize/452/448/asset/4054278975153/images/ewm2kablosuzzemintemizlememakinesi-1f946e59a-4c0e-42a3-8db2-9fafe9e8bb1e.jpg",
-    "son_ts": 1797183248.1278386,
-    "kod": "1150",
     "kategori_ad": "Diğer"
   }
 ]
