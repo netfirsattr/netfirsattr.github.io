@@ -1,5 +1,47 @@
 [
   {
+    "urun_id": "1715584325",
+    "baslik": "Shark PowerDetect Speed Clean&Empty Auto Empty Şarjlı Dikey Süpürge",
+    "magaza": "TRENDYOL",
+    "kategori": "teknoloji",
+    "fiyat": 46980.0,
+    "eski_fiyat": 0.0,
+    "indirim": 14,
+    "url": "https://www.trendyol.com/shark/powerdetect-speed-clean-empty-auto-empty-sistemli-pet-baslikli-sarjli-dikey-supurge-ultramarine-p-1199527036",
+    "img_url": "https://cdn.akakce.com/x/shark/shark-powerdetect-speed-clean-empty-auto-empty-sarjli.jpg",
+    "son_ts": 1797239969.3111918,
+    "kod": "1200",
+    "kategori_ad": "Teknoloji"
+  },
+  {
+    "urun_id": "n11_2482707",
+    "baslik": "Tefal FV9850 Pure Max 3200 W Buharlı Ütü",
+    "magaza": "N11",
+    "kategori": "ev_yasam",
+    "fiyat": 5729.0,
+    "eski_fiyat": 0.0,
+    "indirim": 12,
+    "url": "https://www.n11.com/urun/tefal-fv9850-pure-max-3200-w-buharli-utu-2482707",
+    "img_url": "https://n11scdn.akamaized.net/a1/320_480/10/77/17/84/IMG-4552115951426394872.jpg",
+    "son_ts": 1797239962.8014975,
+    "kod": "1199",
+    "kategori_ad": "Ev & Yaşam"
+  },
+  {
+    "urun_id": "n11_1224518",
+    "baslik": "Hi-Level Elite HLV-SSD30ELT/256G 2.5\" 256 GB SATA 3 SSD",
+    "magaza": "N11",
+    "kategori": "teknoloji",
+    "fiyat": 1799.0,
+    "eski_fiyat": 0.0,
+    "indirim": 27,
+    "url": "https://www.n11.com/urun/hi-level-elite-hlv-ssd30elt256g-25-256-gb-sata-3-ssd-1224518",
+    "img_url": "https://n11scdn.akamaized.net/a1/320_480/02/63/94/49/IMG-2949913874175637809.jpg",
+    "son_ts": 1797239955.1880612,
+    "kod": "1128",
+    "kategori_ad": "Teknoloji"
+  },
+  {
     "urun_id": "893327822",
     "baslik": "Shark Powerdetect Clean&Empty Şarjlı Dikey Süpürge",
     "magaza": "HEPSİBURADA",
@@ -795,48 +837,6 @@
     "img_url": "https://productimages.hepsiburada.net/s/777/90-120/110002993413551.jpg",
     "son_ts": 1796998700.3179169,
     "kod": "1082",
-    "kategori_ad": "Teknoloji"
-  },
-  {
-    "urun_id": "amz_B0HR615LFB",
-    "baslik": "Dyson V12s Detect Slim Submarine™ kablosuz dikey süpürge + Fluffy Optic Başlık",
-    "magaza": "AMAZON",
-    "kategori": "ev_yasam",
-    "fiyat": 27999.0,
-    "eski_fiyat": 0.0,
-    "indirim": 10,
-    "url": "https://www.amazon.com.tr/dp/B0HR615LFB",
-    "img_url": "https://m.media-amazon.com/images/I/51wuRTce+dL._AC_SL500_.jpg?aicid=discounts-widgets-horizonte",
-    "son_ts": 1796997767.444042,
-    "kod": "1089",
-    "kategori_ad": "Ev & Yaşam"
-  },
-  {
-    "urun_id": "hb_HBV000018JGZT",
-    "baslik": "HP 653 Black Siyah Kartuş 3YM75AE",
-    "magaza": "HEPSIBURADA",
-    "kategori": "diger",
-    "fiyat": 1035.0,
-    "eski_fiyat": 0.0,
-    "indirim": 50,
-    "url": "https://www.hepsiburada.com/hp-653-black-siyah-kartus-3ym75ae-p-HBV000018JGZT",
-    "img_url": "https://images.hepsiburada.net/banners/s/1/104-104/app2134056183327422158.png",
-    "son_ts": 1796996953.6945345,
-    "kod": "1088",
-    "kategori_ad": "Diğer"
-  },
-  {
-    "urun_id": "hb_HBCV0000Q9O3ZU",
-    "baslik": "Acer Aspire Lite AL15 AMD Ryzen 5 7430U 8GB 512GB SSD Windows 11 Home 15.6\" Taşınabilir Bilgisayar NX.DJVEY.001",
-    "magaza": "HEPSIBURADA",
-    "kategori": "teknoloji",
-    "fiyat": 32999.0,
-    "eski_fiyat": 0.0,
-    "indirim": 50,
-    "url": "https://www.hepsiburada.com/acer-aspire-lite-al15-amd-ryzen-5-7430u-8gb-512gb-ssd-windows-11-home-15-6-tasinabilir-bilgisayar-nx-djvey-001-p-HBCV0000Q9O3ZU",
-    "img_url": "https://productimages.hepsiburada.net/s/777/90-120/110003083984881.jpg",
-    "son_ts": 1796995211.6576755,
-    "kod": "1081",
     "kategori_ad": "Teknoloji"
   }
 ]
