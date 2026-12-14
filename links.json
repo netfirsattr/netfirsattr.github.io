@@ -1,12 +1,4 @@
 {
-  "1210": {
-    "target": "https://www.pazarama.com/esmer-ekmek1200-gr-p-8682442232298?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.pazarama.com/esmer-ekmek1200-gr-p-8682442232298",
-    "store": "PAZARAMA",
-    "title": "Esmer Ekmek(1200 Gr)",
-    "discount": 15,
-    "coupon": ""
-  },
   "1162": {
     "target": "https://www.hepsiburada.com/tcl-25g64-gaming-monitoru-25-1ms-300hz-fhd-qd-mini-led-fps-oyuncu-monitoru-freesync-premium-tcl-turkiye-garantili-p-HBCV0000GGBKIJ?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.hepsiburada.com/tcl-25g64-gaming-monitoru-25-1ms-300hz-fhd-qd-mini-led-fps-oyuncu-monitoru-freesync-premium-tcl-turkiye-garantili-p-HBCV0000GGBKIJ",
@@ -21,6 +13,14 @@
     "store": "HEPSIBURADA",
     "title": "TCL 27G64 Gaming Monitörü 27\" 1ms 180Hz Qhd 2k Qd-Mini LED Oyuncu Monitörü (Hdmı+Dp, Fast-Hva Panel, Hdr 600, Freesync) ",
     "discount": 10,
+    "coupon": ""
+  },
+  "1212": {
+    "target": "https://www.n11.com/urun/continental-wintercontact-ts-870-20560r16-92t-kis-lastigi-2026-117855290?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/continental-wintercontact-ts-870-20560r16-92t-kis-lastigi-2026-117855290",
+    "store": "N11",
+    "title": "Continental WinterContact TS 870 205/60 R16 92T Kış Lastiği - 2026",
+    "discount": 8,
     "coupon": ""
   },
   "1161": {
@@ -47,12 +47,12 @@
     "discount": 14,
     "coupon": ""
   },
-  "1209": {
-    "target": "https://www.hepsiburada.com/kiwi-kht-8407-2000-w-quartz-isitici-ic-mekan-kullanimi-icin-metal-tasinabilir-beyaz-tasarim-p-HBCV0000AUXYIO?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.hepsiburada.com/kiwi-kht-8407-2000-w-quartz-isitici-ic-mekan-kullanimi-icin-metal-tasinabilir-beyaz-tasarim-p-HBCV0000AUXYIO",
-    "store": "HEPSIBURADA",
-    "title": "Kiwi KHT-8407 Quartz Isıtıcı",
-    "discount": 4,
+  "1145": {
+    "target": "https://www.pazarama.com/karaca-new-year-yilbasi-snowboard-kasikli-2-kisilik-cay-fincan-takimi-300-ml-p-8683650428930?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.pazarama.com/karaca-new-year-yilbasi-snowboard-kasikli-2-kisilik-cay-fincan-takimi-300-ml-p-8683650428930",
+    "store": "PAZARAMA",
+    "title": "Karaca New Year Yılbaşı Snowboard 2 Kişilik Çay Fincan Takımı",
+    "discount": 17,
     "coupon": ""
   },
   "1180": {
@@ -60,14 +60,6 @@
     "raw": "https://www.pazarama.com/karaca-new-year-yilbasi-carousel-4-bolmeli-cerezlik-195-cm-p-8683650487975",
     "store": "PAZARAMA",
     "title": "Karaca New Year Yılbaşı Carousel 4 Bölmeli Çerezlik 19,5 cm",
-    "discount": 17,
-    "coupon": ""
-  },
-  "1145": {
-    "target": "https://www.pazarama.com/karaca-new-year-yilbasi-snowboard-kasikli-2-kisilik-cay-fincan-takimi-300-ml-p-8683650428930?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.pazarama.com/karaca-new-year-yilbasi-snowboard-kasikli-2-kisilik-cay-fincan-takimi-300-ml-p-8683650428930",
-    "store": "PAZARAMA",
-    "title": "Karaca New Year Yılbaşı Snowboard 2 Kişilik Çay Fincan Takımı",
     "discount": 17,
     "coupon": ""
   },
@@ -111,12 +103,36 @@
     "discount": 14,
     "coupon": ""
   },
+  "1211": {
+    "target": "https://www.hepsiburada.com/kioxia-128gb-exceria-g3-micro-sdxc-u1-v30-a2-4k-160-50-mb-sn-hafiza-karti-lmex3l128gg2-p-HBCV0000C6I53C?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.hepsiburada.com/kioxia-128gb-exceria-g3-micro-sdxc-u1-v30-a2-4k-160-50-mb-sn-hafiza-karti-lmex3l128gg2-p-HBCV0000C6I53C",
+    "store": "HEPSIBURADA",
+    "title": "Kioxia Exceria G3 LMEX3L128GG2 Class 10 UHS-I U3 A2 V30 128 GB Micro SD Kart",
+    "discount": 12,
+    "coupon": ""
+  },
   "1093": {
     "target": "https://www.trendyol.com/momordica/coconut-mix-250-ml-p-974364895?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.trendyol.com/momordica/coconut-mix-250-ml-p-974364895",
     "store": "TRENDYOL",
     "title": "MOMORDİCA Coconut Mix - 250 ml",
     "discount": 1,
+    "coupon": ""
+  },
+  "1210": {
+    "target": "https://www.pazarama.com/esmer-ekmek1200-gr-p-8682442232298?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.pazarama.com/esmer-ekmek1200-gr-p-8682442232298",
+    "store": "PAZARAMA",
+    "title": "Esmer Ekmek(1200 Gr)",
+    "discount": 15,
+    "coupon": ""
+  },
+  "1209": {
+    "target": "https://www.hepsiburada.com/kiwi-kht-8407-2000-w-quartz-isitici-ic-mekan-kullanimi-icin-metal-tasinabilir-beyaz-tasarim-p-HBCV0000AUXYIO?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.hepsiburada.com/kiwi-kht-8407-2000-w-quartz-isitici-ic-mekan-kullanimi-icin-metal-tasinabilir-beyaz-tasarim-p-HBCV0000AUXYIO",
+    "store": "HEPSIBURADA",
+    "title": "Kiwi KHT-8407 Quartz Isıtıcı",
+    "discount": 4,
     "coupon": ""
   },
   "1207": {

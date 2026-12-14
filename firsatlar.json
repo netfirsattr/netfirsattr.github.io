@@ -1,5 +1,33 @@
 [
   {
+    "urun_id": "1718478276",
+    "baslik": "Continental WinterContact TS 870 205/60 R16 92T Kış Lastiği - 2026",
+    "magaza": "N11",
+    "kategori": "diger",
+    "fiyat": 5890.5,
+    "eski_fiyat": 0.0,
+    "indirim": 8,
+    "url": "https://www.n11.com/urun/continental-wintercontact-ts-870-20560r16-92t-kis-lastigi-2026-117855290",
+    "img_url": "https://cdn.akakce.com/x/continental/continental-wintercontact-ts-870-205-60-r16-92t-kis-lastigi-2026.jpg",
+    "son_ts": 1797251736.2201009,
+    "kod": "1212",
+    "kategori_ad": "Diğer"
+  },
+  {
+    "urun_id": "1348354889",
+    "baslik": "Kioxia Exceria G3 LMEX3L128GG2 Class 10 UHS-I U3 A2 V30 128 GB Micro SD Kart",
+    "magaza": "HEPSİBURADA",
+    "kategori": "diger",
+    "fiyat": 1099.0,
+    "eski_fiyat": 0.0,
+    "indirim": 12,
+    "url": "https://www.hepsiburada.com/kioxia-128gb-exceria-g3-micro-sdxc-u1-v30-a2-4k-160-50-mb-sn-hafiza-karti-lmex3l128gg2-p-HBCV0000C6I53C",
+    "img_url": "https://cdn.akakce.com/x/kioxia/kioxia-exceria-g3-lmex3l128gg2-class-10-uhs-i-u3-a2-v30-128-gb-micro-sd-kart.jpg",
+    "son_ts": 1797251687.0787363,
+    "kod": "1211",
+    "kategori_ad": "Diğer"
+  },
+  {
     "urun_id": "pzr_8682442232298",
     "baslik": "Esmer Ekmek(1200 Gr)",
     "magaza": "PAZARAMA",
@@ -810,33 +838,5 @@
     "son_ts": 1797224771.1713476,
     "kod": "1142",
     "kategori_ad": "Diğer"
-  },
-  {
-    "urun_id": "n11_67961741",
-    "baslik": "Viscofoam Boyun Destekli Ortopedik Visco Yastık Yastığı",
-    "magaza": "N11",
-    "kategori": "teknoloji",
-    "fiyat": 369.9,
-    "eski_fiyat": 0.0,
-    "indirim": 14,
-    "url": "https://www.n11.com/urun/viscofoam-boyun-destekli-ortopedik-visco-yastik-yastigi-67961741",
-    "img_url": "https://n11scdn.akamaized.net/a1/320_480/16/67/61/98/IMG-8203527255782510192.jpg",
-    "son_ts": 1797206600.3835797,
-    "kod": "1166",
-    "kategori_ad": "Teknoloji"
-  },
-  {
-    "urun_id": "hb_HBCV0000DNIMN6",
-    "baslik": "Asus Vivobook 15 X1504VA-BQ4126W Intel Core 5 120U 8GB 512GB SSD Windows 11 Home 15.6\" Taşınabilir Bilgisayar",
-    "magaza": "HEPSIBURADA",
-    "kategori": "teknoloji",
-    "fiyat": 29999.0,
-    "eski_fiyat": 0.0,
-    "indirim": 12,
-    "url": "https://www.hepsiburada.com/asus-vivobook-15-x1504va-bq4126w-intel-core-5-120u-8gb-512gb-ssd-windows-11-home-15-6-tasinabilir-bilgisayar-p-HBCV0000DNIMN6",
-    "img_url": "https://images.hepsiburada.net/banners/s/1/104-105/app3134056183170135731.png",
-    "son_ts": 1797203988.7843525,
-    "kod": "1163",
-    "kategori_ad": "Teknoloji"
   }
 ]

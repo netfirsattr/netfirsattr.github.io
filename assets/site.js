@@ -148,7 +148,7 @@
     const empty = $('empty-state');
     const hasFilter = Boolean(st.q || st.cat !== 'Tümü' || st.store !== 'all' || st.couponOnly);
     $('reset-btn').classList.toggle('hidden', !hasFilter);
-    $('results-count').textContent = `${list.length} doğrulanmış fırsat listeleniyor`;
+    $('results-count').textContent = `${list.length} kontrol edilmiş fırsat listeleniyor`;
 
     if (!list.length) {
       grid.innerHTML = '';
