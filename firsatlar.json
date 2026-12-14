@@ -1,5 +1,33 @@
 [
   {
+    "urun_id": "pzr_balvefa11",
+    "baslik": "Hizan Petek Balı -  Net 1.25 Kg",
+    "magaza": "PAZARAMA",
+    "kategori": "diger",
+    "fiyat": 756.5,
+    "eski_fiyat": 0.0,
+    "indirim": 15,
+    "url": "https://www.pazarama.com/hizan-petek-bali-15-kg-p-balvefa11",
+    "img_url": "https://img.pzrmcdn.com/mnresize/452/448/asset/balvefa11/images/hizanpetekbal15kg-1.jpg",
+    "son_ts": 1797227326.6375399,
+    "kod": "1176",
+    "kategori_ad": "Diğer"
+  },
+  {
+    "urun_id": "n11_113183316",
+    "baslik": "70MAİ 2.5K Araç Kamerası A410 Ön Kamera ( Arka Kamera Dahil Değil ) Süper Gece Görüşü F1.55 Dahili Wi-fi",
+    "magaza": "N11",
+    "kategori": "teknoloji",
+    "fiyat": 3499.0,
+    "eski_fiyat": 0.0,
+    "indirim": 10,
+    "url": "https://www.n11.com/urun/70mai-25k-arac-kamerasi-a410-on-kamera-arka-kamera-dahil-degil-super-gece-gorusu-f155-dahili-wi-fi-113183316",
+    "img_url": "https://n11scdn.akamaized.net/a1/320_480/01/42/06/72/IMG-2799299887950997607.jpg",
+    "son_ts": 1797227305.5448866,
+    "kod": "1175",
+    "kategori_ad": "Teknoloji"
+  },
+  {
     "urun_id": "n11_150322358",
     "baslik": "The North Face M Glacıer Fleece 1/4 Zıp Jacket Erkek Sweatshirt Nf0a8d0qnmf1 Kahverengi",
     "magaza": "N11",
@@ -810,33 +838,5 @@
     "son_ts": 1796933990.2310772,
     "kod": "1067",
     "kategori_ad": "Market & Sarf"
-  },
-  {
-    "urun_id": "amz_B0002E4Z8M",
-    "baslik": "Shure SM7B Dinamik Stüdyo Vokal Mikrofonu, 50Hz - 20 kHz",
-    "magaza": "AMAZON",
-    "kategori": "hobi_hediye",
-    "fiyat": 31999.0,
-    "eski_fiyat": 0.0,
-    "indirim": 20,
-    "url": "https://www.amazon.com.tr/dp/B0002E4Z8M",
-    "img_url": "https://m.media-amazon.com/images/I/71LYHO3+wnL._AC_SL500_.jpg?aicid=discounts-widgets-horizonte",
-    "son_ts": 1796933104.178375,
-    "kod": "1066",
-    "kategori_ad": "Hobi Hediye"
-  },
-  {
-    "urun_id": "amz_B0CX9BRJ3F",
-    "baslik": "Hawk Gaming Chair Fame Silver Kumaş Oyuncu Koltuğu",
-    "magaza": "AMAZON",
-    "kategori": "teknoloji",
-    "fiyat": 10499.0,
-    "eski_fiyat": 0.0,
-    "indirim": 20,
-    "url": "https://www.amazon.com.tr/dp/B0CX9BRJ3F",
-    "img_url": "https://m.media-amazon.com/images/I/61X5qibrwgL._AC_SL500_.jpg?aicid=discounts-widgets-horizonte",
-    "son_ts": 1796933097.8957589,
-    "kod": "1065",
-    "kategori_ad": "Teknoloji"
   }
 ]
