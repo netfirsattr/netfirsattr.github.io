@@ -1,5 +1,47 @@
 [
   {
+    "urun_id": "n11_123863710",
+    "baslik": "Grundig VCP 3920 G Dik Süpürge",
+    "magaza": "N11",
+    "kategori": "ev_yasam",
+    "fiyat": 5809.0,
+    "eski_fiyat": 0.0,
+    "indirim": 25,
+    "url": "https://www.n11.com/urun/grundig-vcp-3920-g-dik-supurge-123863710",
+    "img_url": "https://n11scdn.akamaized.net/a1/320_480/11/73/28/18/IMG-8072426347131031056.jpg",
+    "son_ts": 1797268760.71663,
+    "kod": "1228",
+    "kategori_ad": "Ev & Yaşam"
+  },
+  {
+    "urun_id": "n11_31920465",
+    "baslik": "Neeko Nexus Rgb Stıck Led Lambader Full Renk Full Rgb Uzaktan Kumandalı Aydınlatma Sistemi Dimlenebilir",
+    "magaza": "N11",
+    "kategori": "ev_yasam",
+    "fiyat": 619.9,
+    "eski_fiyat": 0.0,
+    "indirim": 27,
+    "url": "https://www.n11.com/urun/neeko-nexus-rgb-stick-led-lambader-full-renk-full-rgb-uzaktan-kumandali-aydinlatma-sistemi-dimlenebilir-31920465",
+    "img_url": "https://n11scdn.akamaized.net/a1/320_480/05/87/57/59/IMG-883078437449294392.jpg",
+    "son_ts": 1797268754.0012598,
+    "kod": "1226",
+    "kategori_ad": "Ev & Yaşam"
+  },
+  {
+    "urun_id": "n11_27454131",
+    "baslik": "Dön Dolaş Ördek Oyunu 3 Ördekli Işıklı Müzikli Merdivenden Çıkıp Kaydıraktan Kayan Eğitici Oyuncak",
+    "magaza": "N11",
+    "kategori": "teknoloji",
+    "fiyat": 359.0,
+    "eski_fiyat": 0.0,
+    "indirim": 35,
+    "url": "https://www.n11.com/urun/don-dolas-ordek-oyunu-3-ordekli-isikli-muzikli-merdivenden-cikip-kaydiraktan-kayan-egitici-oyuncak-27454131",
+    "img_url": "https://n11scdn.akamaized.net/a1/320_480/10/30/70/43/IMG-468535887094699340.jpg",
+    "son_ts": 1797268747.073991,
+    "kod": "1225",
+    "kategori_ad": "Teknoloji"
+  },
+  {
     "urun_id": "pzr_8683650490111",
     "baslik": "Karaca New Year Yılbaşı Carousel Kırmızı Kupa 450 ml",
     "magaza": "PAZARAMA",
@@ -42,20 +84,6 @@
     "kategori_ad": "Moda & Outdoor"
   },
   {
-    "urun_id": "n11_123863710",
-    "baslik": "Grundig VCP 3920 G Dik Süpürge",
-    "magaza": "N11",
-    "kategori": "ev_yasam",
-    "fiyat": 5809.0,
-    "eski_fiyat": 0.0,
-    "indirim": 25,
-    "url": "https://www.n11.com/urun/grundig-vcp-3920-g-dik-supurge-123863710",
-    "img_url": "https://n11scdn.akamaized.net/a1/320_480/11/73/28/18/IMG-8072426347131031056.jpg",
-    "son_ts": 1797268707.8231726,
-    "kod": "1228",
-    "kategori_ad": "Ev & Yaşam"
-  },
-  {
     "urun_id": "n11_132189250",
     "baslik": "Light Home 3x3 Metre 300 Led Usb Perde Led Kumandalı 8 Modlu Dekoratif Peri Işığı Gün Işığı Gün ışığı",
     "magaza": "N11",
@@ -68,34 +96,6 @@
     "son_ts": 1797268703.1533213,
     "kod": "1227",
     "kategori_ad": "Diğer"
-  },
-  {
-    "urun_id": "n11_31920465",
-    "baslik": "Neeko Nexus Rgb Stıck Led Lambader Full Renk Full Rgb Uzaktan Kumandalı Aydınlatma Sistemi Dimlenebilir",
-    "magaza": "N11",
-    "kategori": "ev_yasam",
-    "fiyat": 619.9,
-    "eski_fiyat": 0.0,
-    "indirim": 27,
-    "url": "https://www.n11.com/urun/neeko-nexus-rgb-stick-led-lambader-full-renk-full-rgb-uzaktan-kumandali-aydinlatma-sistemi-dimlenebilir-31920465",
-    "img_url": "https://n11scdn.akamaized.net/a1/320_480/05/87/57/59/IMG-883078437449294392.jpg",
-    "son_ts": 1797268699.5974846,
-    "kod": "1226",
-    "kategori_ad": "Ev & Yaşam"
-  },
-  {
-    "urun_id": "n11_27454131",
-    "baslik": "Dön Dolaş Ördek Oyunu 3 Ördekli Işıklı Müzikli Merdivenden Çıkıp Kaydıraktan Kayan Eğitici Oyuncak",
-    "magaza": "N11",
-    "kategori": "teknoloji",
-    "fiyat": 359.0,
-    "eski_fiyat": 0.0,
-    "indirim": 35,
-    "url": "https://www.n11.com/urun/don-dolas-ordek-oyunu-3-ordekli-isikli-muzikli-merdivenden-cikip-kaydiraktan-kayan-egitici-oyuncak-27454131",
-    "img_url": "https://n11scdn.akamaized.net/a1/320_480/10/30/70/43/IMG-468535887094699340.jpg",
-    "son_ts": 1797268695.2858882,
-    "kod": "1225",
-    "kategori_ad": "Teknoloji"
   },
   {
     "urun_id": "hb_HBCV0000GGBKIH",
