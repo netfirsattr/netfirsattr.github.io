@@ -1,5 +1,19 @@
 [
   {
+    "urun_id": "pzr_Ykzytn5Lt",
+    "baslik": "Kırma Yeşil Zeytin 5 lt Pet",
+    "magaza": "PAZARAMA",
+    "kategori": "diger",
+    "fiyat": 611.15,
+    "eski_fiyat": 0.0,
+    "indirim": 15,
+    "url": "https://www.pazarama.com/kirma-yesil-zeytin-5-lt-p-Ykzytn5Lt",
+    "img_url": "https://img.pzrmcdn.com/mnresize/452/448/asset/Ykzytn5Lt/images/krmayeilzeytin5ltpet-11ef06cde-e278-4d5a-830b-2953b25b0ee4.jpg",
+    "son_ts": 1797245326.597942,
+    "kod": "1202",
+    "kategori_ad": "Diğer"
+  },
+  {
     "urun_id": "1280400741",
     "baslik": "Asus ROG Strix OLED XG27AQDMES 27\" 0.03 ms 2K Pivot 240 Hz OLED Oyuncu Monitörü",
     "magaza": "GAMING.GEN",
@@ -12,20 +26,6 @@
     "son_ts": 1797245318.7745566,
     "kod": "1195",
     "kategori_ad": "Teknoloji"
-  },
-  {
-    "urun_id": "pzr_Ykzytn5Lt",
-    "baslik": "Kırma Yeşil Zeytin 5 lt Pet",
-    "magaza": "PAZARAMA",
-    "kategori": "diger",
-    "fiyat": 611.15,
-    "eski_fiyat": 0.0,
-    "indirim": 15,
-    "url": "https://www.pazarama.com/kirma-yesil-zeytin-5-lt-p-Ykzytn5Lt",
-    "img_url": "https://img.pzrmcdn.com/mnresize/452/448/asset/Ykzytn5Lt/images/krmayeilzeytin5ltpet-11ef06cde-e278-4d5a-830b-2953b25b0ee4.jpg",
-    "son_ts": 1797245312.9174697,
-    "kod": "1202",
-    "kategori_ad": "Diğer"
   },
   {
     "urun_id": "n11_123382026",
