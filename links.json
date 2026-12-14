@@ -1,4 +1,20 @@
 {
+  "1203": {
+    "target": "https://www.pazarama.com/hatay-mandalina-10-kg-p-htyagro10kgmandalina?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.pazarama.com/hatay-mandalina-10-kg-p-htyagro10kgmandalina",
+    "store": "PAZARAMA",
+    "title": "Hatay Satsuma Mandalina 10 Kg Dalından Taze Taze",
+    "discount": 15,
+    "coupon": ""
+  },
+  "1204": {
+    "target": "https://www.amazon.com.tr/dp/B0FCKZJCQK?tag=netfirsattr-21&ascsubtag=__SRC___1204",
+    "raw": "https://www.amazon.com.tr/dp/B0FCKZJCQK",
+    "store": "AMAZON TR",
+    "title": "Palit RTX 5070 TI GamingPro-S NE7507T019T2-GB2031U 256 Bit GDDR7 16 GB Ekran Kartı",
+    "discount": 11,
+    "coupon": ""
+  },
   "1195": {
     "target": "https://www.gaming.gen.tr/urun/824047/asus-rog-strix-oled-xg27aqdmes-26-5-inc-240hz-0-03ms-2k-qhd-adaptive-sync-qd-oled-pivot-gaming-monitor/?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.gaming.gen.tr/urun/824047/asus-rog-strix-oled-xg27aqdmes-26-5-inc-240hz-0-03ms-2k-qhd-adaptive-sync-qd-oled-pivot-gaming-monitor/",
@@ -21,14 +37,6 @@
     "store": "PAZARAMA",
     "title": "Karaca New Year Yılbaşı Carousel 4 Bölmeli Çerezlik 19,5 cm",
     "discount": 17,
-    "coupon": ""
-  },
-  "1203": {
-    "target": "https://www.pazarama.com/hatay-mandalina-10-kg-p-htyagro10kgmandalina?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.pazarama.com/hatay-mandalina-10-kg-p-htyagro10kgmandalina",
-    "store": "PAZARAMA",
-    "title": "Hatay Satsuma Mandalina 10 Kg Dalından Taze Taze",
-    "discount": 15,
     "coupon": ""
   },
   "1145": {
@@ -1621,14 +1629,6 @@
     "store": "N11",
     "title": "Bebevo VM903 Bebek Monitörü",
     "discount": 38,
-    "coupon": ""
-  },
-  "1204": {
-    "target": "https://www.amazon.com.tr/dp/B0FCKZJCQK?tag=netfirsattr-21&ascsubtag=__SRC___1204",
-    "raw": "https://www.amazon.com.tr/dp/B0FCKZJCQK",
-    "store": "AMAZON TR",
-    "title": "Palit RTX 5070 TI GamingPro-S NE7507T019T2-GB2031U 256 Bit GDDR7 16 GB Ekran Kartı",
-    "discount": 11,
     "coupon": ""
   }
 }
