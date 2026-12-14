@@ -1,5 +1,19 @@
 [
   {
+    "urun_id": "4782305",
+    "baslik": "Pro Plan Somonlu 3 kg Kısırlaştırılmış Yetişkin Kedi Maması",
+    "magaza": "HEPSİBURADA",
+    "kategori": "diger",
+    "fiyat": 950.0,
+    "eski_fiyat": 0.0,
+    "indirim": 25,
+    "url": "https://www.hepsiburada.com/purina-proplan-sterilised-somon-3-kg-somonlu-kisirlastirilmis-kedi-mamasi-p-HBCV0000MPWLW8",
+    "img_url": "https://cdn.akakce.com/x/pro-plan/pro-plan-sterilised-somonlu-ve-ton-balikli-3-kg-kisirlastirilmis-yetiskin.jpg",
+    "son_ts": 1797233782.4451003,
+    "kod": "1184",
+    "kategori_ad": "Diğer"
+  },
+  {
     "urun_id": "1113719030",
     "baslik": "Asus ROG Strix OLED XG27ACDMS 27\" 0.03 ms 2K Pivot 280 Hz Oyuncu Monitörü",
     "magaza": "AMAZON TR",
@@ -67,20 +81,6 @@
     "img_url": "https://cdn.akakce.com/x/tcl/tcl-65c8l-4k-ultra-hd-65-165-ekran-uydu-alicili-google-smart-mini-led-tv.jpg",
     "son_ts": 1797231888.1282563,
     "kod": "1185",
-    "kategori_ad": "Diğer"
-  },
-  {
-    "urun_id": "4782305",
-    "baslik": "Pro Plan Somonlu 3 kg Kısırlaştırılmış Yetişkin Kedi Maması",
-    "magaza": "HEPSİBURADA",
-    "kategori": "diger",
-    "fiyat": 950.0,
-    "eski_fiyat": 0.0,
-    "indirim": 25,
-    "url": "https://www.hepsiburada.com/purina-proplan-sterilised-somon-3-kg-somonlu-kisirlastirilmis-kedi-mamasi-p-HBCV0000MPWLW8",
-    "img_url": "https://cdn.akakce.com/x/pro-plan/pro-plan-sterilised-somonlu-ve-ton-balikli-3-kg-kisirlastirilmis-yetiskin.jpg",
-    "son_ts": 1797231880.8924446,
-    "kod": "1184",
     "kategori_ad": "Diğer"
   },
   {
