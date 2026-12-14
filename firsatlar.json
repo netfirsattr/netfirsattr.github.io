@@ -1,5 +1,19 @@
 [
   {
+    "urun_id": "n11_124856029",
+    "baslik": "Effe Gold Metal Çerçeveli Oval Ayaklı Boy Aynası 180 X 70 Cm",
+    "magaza": "N11",
+    "kategori": "diger",
+    "fiyat": 1649.0,
+    "eski_fiyat": 0.0,
+    "indirim": 34,
+    "url": "https://www.n11.com/urun/effe-gold-metal-cerceveli-oval-ayakli-boy-aynasi-180-x-70-cm-124856029",
+    "img_url": "https://n11scdn.akamaized.net/a1/320_480/05/14/22/46/IMG-7076046236389642074.jpg",
+    "son_ts": 1797224771.1713476,
+    "kod": "1142",
+    "kategori_ad": "Diğer"
+  },
+  {
     "urun_id": "n11_67961741",
     "baslik": "Viscofoam Boyun Destekli Ortopedik Visco Yastık Yastığı",
     "magaza": "N11",
@@ -166,20 +180,6 @@
     "son_ts": 1797182338.646386,
     "kod": "1143",
     "kategori_ad": "Teknoloji"
-  },
-  {
-    "urun_id": "n11_124856029",
-    "baslik": "Effe Gold Metal Çerçeveli Oval Ayaklı Boy Aynası 180 X 70 Cm",
-    "magaza": "N11",
-    "kategori": "diger",
-    "fiyat": 1649.0,
-    "eski_fiyat": 0.0,
-    "indirim": 34,
-    "url": "https://www.n11.com/urun/effe-gold-metal-cerceveli-oval-ayakli-boy-aynasi-180-x-70-cm-124856029",
-    "img_url": "https://n11scdn.akamaized.net/a1/320_480/05/14/22/46/IMG-7076046236389642074.jpg",
-    "son_ts": 1797182331.8324687,
-    "kod": "1142",
-    "kategori_ad": "Diğer"
   },
   {
     "urun_id": "n11_2414528",
