@@ -1,5 +1,33 @@
 [
   {
+    "urun_id": "n11_64577761",
+    "baslik": "Tema 6 Kapak 2 Çekmeceli Gardırop Atlantik Çam Beyaz",
+    "magaza": "N11",
+    "kategori": "diger",
+    "fiyat": 6999.0,
+    "eski_fiyat": 0.0,
+    "indirim": 20,
+    "url": "https://www.n11.com/urun/tema-6-kapak-2-cekmeceli-gardirop-atlantik-cam-beyaz-64577761",
+    "img_url": "https://n11scdn.akamaized.net/a1/320_480/13/71/28/57/IMG-541313561613089174.jpg",
+    "son_ts": 1797229206.5947523,
+    "kod": "1179",
+    "kategori_ad": "Diğer"
+  },
+  {
+    "urun_id": "pzr_HTY15KG",
+    "baslik": "Hatay Thomson Portakal  (Yemeklik)  10 Kg",
+    "magaza": "PAZARAMA",
+    "kategori": "diger",
+    "fiyat": 595.0,
+    "eski_fiyat": 0.0,
+    "indirim": 15,
+    "url": "https://www.pazarama.com/organik-portakal-15kg-p-HTY15KG",
+    "img_url": "https://img.pzrmcdn.com/mnresize/452/448/asset/HTY15KG/images/hataythomsonportakalyemeklik10kg-153ca2338-b30c-408f-90d4-9ed06a3c9779.png",
+    "son_ts": 1797229189.598866,
+    "kod": "1178",
+    "kategori_ad": "Diğer"
+  },
+  {
     "urun_id": "n11_150322358",
     "baslik": "The North Face M Glacıer Fleece 1/4 Zıp Jacket Erkek Sweatshirt Nf0a8d0qnmf1 Kahverengi",
     "magaza": "N11",
@@ -810,33 +838,5 @@
     "son_ts": 1796935770.7477865,
     "kod": "1070",
     "kategori_ad": "Teknoloji"
-  },
-  {
-    "urun_id": "1703183780",
-    "baslik": "iFFALCON 50U65A Pro 4K Ultra HD 50\" 127 Ekran Uydu Alıcılı Google Smart QLED TV",
-    "magaza": "N11",
-    "kategori": "diger",
-    "fiyat": 20994.0,
-    "eski_fiyat": 0.0,
-    "indirim": 16,
-    "url": "https://www.n11.com/urun/iffalcon-50u65a-pro-50-akilli-tv-4k-qled-renkli-quantum-crystal-153659178",
-    "img_url": "https://cdn.akakce.com/x/iffalcon/iffalcon-50u65a-pro-4k-ultra-hd-50-127-ekran-uydu-alicili-google-smart-qled-tv.jpg",
-    "son_ts": 1796934004.0361316,
-    "kod": "1069",
-    "kategori_ad": "Diğer"
-  },
-  {
-    "urun_id": "475894127",
-    "baslik": "Philips S5887/10 Islak-Kuru Tıraş Makinesi",
-    "magaza": "MEDIAMARKT",
-    "kategori": "diger",
-    "fiyat": 3999.0,
-    "eski_fiyat": 0.0,
-    "indirim": 15,
-    "url": "https://www.mediamarkt.com.tr/tr/product/_philips-5000-serisi-tiras-makinesi-s588710sinekkaydi-tirasskin-iq-teknolojisiislak-ve-kuru-kullanimhassas-duzeltici-1228613.html",
-    "img_url": "https://cdn.akakce.com/x/philips/philips-s5887-10-islak-kuru.jpg",
-    "son_ts": 1796933996.7801502,
-    "kod": "1068",
-    "kategori_ad": "Diğer"
   }
 ]
