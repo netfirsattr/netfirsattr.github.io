@@ -1,5 +1,19 @@
 [
   {
+    "urun_id": "n11_144500677",
+    "baslik": "Bernardo Stone 7 Parça Granit Tencere Seti Siyah",
+    "magaza": "N11",
+    "kategori": "mutfak_kahve",
+    "fiyat": 1999.5,
+    "eski_fiyat": 0.0,
+    "indirim": 50,
+    "url": "https://www.n11.com/urun/bernardo-stone-7-parca-granit-tencere-seti-siyah-144500677",
+    "img_url": "https://n11scdn.akamaized.net/a1/320_480/06/44/56/71/IMG-1073698696689887511.jpg",
+    "son_ts": 1797234618.562785,
+    "kod": "1191",
+    "kategori_ad": "Mutfak & Kahve"
+  },
+  {
     "urun_id": "4782305",
     "baslik": "Pro Plan Somonlu 3 kg Kısırlaştırılmış Yetişkin Kedi Maması",
     "magaza": "HEPSİBURADA",
@@ -823,20 +837,6 @@
     "img_url": "https://m.media-amazon.com/images/I/71cc2XXAsAL._AC_SL500_.jpg?aicid=discounts-widgets-horizonte",
     "son_ts": 1796994107.7484403,
     "kod": "1080",
-    "kategori_ad": "Teknoloji"
-  },
-  {
-    "urun_id": "amz_B0HKD1THZN",
-    "baslik": "HP ProOne 245 G10 D4VB9ET002 Ryzen5 7520U 16GB 512SSD 23.8\" W11P All In One Bilgisayar",
-    "magaza": "AMAZON",
-    "kategori": "teknoloji",
-    "fiyat": 50849.0,
-    "eski_fiyat": 0.0,
-    "indirim": 20,
-    "url": "https://www.amazon.com.tr/dp/B0HKD1THZN",
-    "img_url": "https://m.media-amazon.com/images/I/61xjXkxmfKL._AC_SL500_.jpg?aicid=discounts-widgets-horizonte",
-    "son_ts": 1796982573.2332234,
-    "kod": "1079",
     "kategori_ad": "Teknoloji"
   }
 ]
