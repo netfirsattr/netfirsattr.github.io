@@ -1,5 +1,19 @@
 [
   {
+    "urun_id": "n11_150322358",
+    "baslik": "The North Face M Glacıer Fleece 1/4 Zıp Jacket Erkek Sweatshirt Nf0a8d0qnmf1 Kahverengi",
+    "magaza": "N11",
+    "kategori": "mutfak_kahve",
+    "fiyat": 3316.22,
+    "eski_fiyat": 0.0,
+    "indirim": 35,
+    "url": "https://www.n11.com/urun/the-north-face-m-glacier-fleece-14-zip-jacket-erkek-sweatshirt-nf0a8d0qnmf1-kahverengi-150322358",
+    "img_url": "https://n11scdn.akamaized.net/a1/320_480/05/43/78/23/IMG-5040058199005646040.jpg",
+    "son_ts": 1797225473.2320094,
+    "kod": "1169",
+    "kategori_ad": "Mutfak & Kahve"
+  },
+  {
     "urun_id": "n11_124856029",
     "baslik": "Effe Gold Metal Çerçeveli Oval Ayaklı Boy Aynası 180 X 70 Cm",
     "magaza": "N11",
@@ -824,19 +838,5 @@
     "son_ts": 1796916013.150662,
     "kod": "1060",
     "kategori_ad": "Teknoloji"
-  },
-  {
-    "urun_id": "amz_B092W8FNJK",
-    "baslik": "Eti Burçak Tam Buğday Unlu Bisküvi 131 g x 24 Adet",
-    "magaza": "AMAZON",
-    "kategori": "diger",
-    "fiyat": 528.7,
-    "eski_fiyat": 0.0,
-    "indirim": 12,
-    "url": "https://www.amazon.com.tr/dp/B092W8FNJK",
-    "img_url": "https://m.media-amazon.com/images/I/71bDjSnj1-L._AC_SL500_.jpg?aicid=discounts-widgets-horizonte",
-    "son_ts": 1796915098.0743325,
-    "kod": "1059",
-    "kategori_ad": "Diğer"
   }
 ]
