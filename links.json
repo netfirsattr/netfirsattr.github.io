@@ -1,18 +1,10 @@
 {
-  "1214": {
-    "target": "https://www.pazarama.com/hepyerinden-kusburnu-marmelati-p-8682476842418?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.pazarama.com/hepyerinden-kusburnu-marmelati-p-8682476842418",
-    "store": "PAZARAMA",
-    "title": "HEPYERİNDEN KUŞBURNU MARMELATI",
-    "discount": 15,
-    "coupon": ""
-  },
-  "1210": {
-    "target": "https://www.pazarama.com/esmer-ekmek1200-gr-p-8682442232298?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.pazarama.com/esmer-ekmek1200-gr-p-8682442232298",
-    "store": "PAZARAMA",
-    "title": "Esmer Ekmek(1200 Gr)",
-    "discount": 15,
+  "1160": {
+    "target": "https://www.hepsiburada.com/tcl-27c2a-pro-gaming-monitoru-27-1ms-160hz-dual-mode-uhd-4k-qd-mini-led-profesyonel-oyuncu-monitoru-hdmi-dp-2304-bolge-lokal-karartma-xdr-2000-nits-freesync-premium-pro-g-sync-compatible-p-HBCV0000GGBKIB?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.hepsiburada.com/tcl-27c2a-pro-gaming-monitoru-27-1ms-160hz-dual-mode-uhd-4k-qd-mini-led-profesyonel-oyuncu-monitoru-hdmi-dp-2304-bolge-lokal-karartma-xdr-2000-nits-freesync-premium-pro-g-sync-compatible-p-HBCV0000GGBKIB",
+    "store": "HEPSIBURADA",
+    "title": "TCL 27C2A Pro Gaming Monitörü 27\" 1ms 160Hz Dual-Mode UHD 4K Qd-Mini LED Profesyonel Oyuncu Monitörü (Hdmı+Dp, 2304 Bölg",
+    "discount": 0,
     "coupon": ""
   },
   "1165": {
@@ -31,20 +23,20 @@
     "discount": 14,
     "coupon": ""
   },
+  "1164": {
+    "target": "https://www.hepsiburada.com/asus-vivobook-15-x1504va-bq5919w-intel-core-5-120u-16gb-512gb-ssd-windows-11-home-15-6-tasinabilir-bilgisayar-p-HBCV0000HKMMHX?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.hepsiburada.com/asus-vivobook-15-x1504va-bq5919w-intel-core-5-120u-16gb-512gb-ssd-windows-11-home-15-6-tasinabilir-bilgisayar-p-HBCV0000HKMMHX",
+    "store": "HEPSIBURADA",
+    "title": "Asus Vivobook 15 X1504VA-BQ5919W Intel Core 5 120U 16GB 512GB SSD Windows 11 Home 15.6\" Taşınabilir Bilgisayar",
+    "discount": 12,
+    "coupon": ""
+  },
   "1195": {
     "target": "https://www.gaming.gen.tr/urun/824047/asus-rog-strix-oled-xg27aqdmes-26-5-inc-240hz-0-03ms-2k-qhd-adaptive-sync-qd-oled-pivot-gaming-monitor/?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.gaming.gen.tr/urun/824047/asus-rog-strix-oled-xg27aqdmes-26-5-inc-240hz-0-03ms-2k-qhd-adaptive-sync-qd-oled-pivot-gaming-monitor/",
     "store": "GAMING.GEN",
     "title": "Asus ROG Strix OLED XG27AQDMES 27\" 0.03 ms 2K Pivot 240 Hz OLED Oyuncu Monitörü",
     "discount": 12,
-    "coupon": ""
-  },
-  "1201": {
-    "target": "https://www.pazarama.com/karaca-new-year-yilbasi-diy-pinetree-kupa-seti-550-ml-p-8683650490074?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.pazarama.com/karaca-new-year-yilbasi-diy-pinetree-kupa-seti-550-ml-p-8683650490074",
-    "store": "PAZARAMA",
-    "title": "Karaca New Year Yılbaşı Dıy Pinetree Kupa Seti 550 ml",
-    "discount": 16,
     "coupon": ""
   },
   "1180": {
@@ -55,12 +47,12 @@
     "discount": 17,
     "coupon": ""
   },
-  "1145": {
-    "target": "https://www.pazarama.com/karaca-new-year-yilbasi-snowboard-kasikli-2-kisilik-cay-fincan-takimi-300-ml-p-8683650428930?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.pazarama.com/karaca-new-year-yilbasi-snowboard-kasikli-2-kisilik-cay-fincan-takimi-300-ml-p-8683650428930",
+  "1168": {
+    "target": "https://www.pazarama.com/karaca-new-year-yilbasi-carousel-kirmizi-kupa-450-ml-p-8683650490111?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.pazarama.com/karaca-new-year-yilbasi-carousel-kirmizi-kupa-450-ml-p-8683650490111",
     "store": "PAZARAMA",
-    "title": "Karaca New Year Yılbaşı Snowboard 2 Kişilik Çay Fincan Takımı",
-    "discount": 17,
+    "title": "Karaca New Year Yılbaşı Carousel Kırmızı Kupa 450 ml",
+    "discount": 18,
     "coupon": ""
   },
   "1139": {
@@ -79,14 +71,6 @@
     "discount": 20,
     "coupon": ""
   },
-  "1131": {
-    "target": "https://www.pazarama.com/vc-7-signature-line-elektrikli-dik-supurge-p-4066529038159?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.pazarama.com/vc-7-signature-line-elektrikli-dik-supurge-p-4066529038159",
-    "store": "PAZARAMA",
-    "title": "VC 7 Signature Line Elektrikli Dik Süpürge",
-    "discount": 27,
-    "coupon": ""
-  },
   "1133": {
     "target": "https://www.pazarama.com/karaca-yilbasi-ayicik-kupa-seramik-450ml-8683650490098-p-8683650490098?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.pazarama.com/karaca-yilbasi-ayicik-kupa-seramik-450ml-8683650490098-p-8683650490098",
@@ -95,12 +79,28 @@
     "discount": 21,
     "coupon": ""
   },
-  "1213": {
-    "target": "https://www.pazarama.com/karaca-kupa-porselen-460ml-pelus-oyuncak-8683650490340-p-8683650490340?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.pazarama.com/karaca-kupa-porselen-460ml-pelus-oyuncak-8683650490340-p-8683650490340",
+  "1189": {
+    "target": "https://www.hepsiburada.com/tcl-27g64-gaming-monitoru-27-1ms-180hz-qhd-2k-qd-mini-led-oyuncu-monitoru-hdmi-dp-fast-hva-panel-hdr-600-freesync-tcl-turkiye-garantili-p-HBCV0000GGBKIH?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.hepsiburada.com/tcl-27g64-gaming-monitoru-27-1ms-180hz-qhd-2k-qd-mini-led-oyuncu-monitoru-hdmi-dp-fast-hva-panel-hdr-600-freesync-tcl-turkiye-garantili-p-HBCV0000GGBKIH",
+    "store": "HEPSIBURADA",
+    "title": "TCL 27G64 Gaming Monitörü 27\" 1ms 180Hz Qhd 2k Qd-Mini LED Oyuncu Monitörü (Hdmı+Dp, Fast-Hva Panel, Hdr 600, Freesync) ",
+    "discount": 10,
+    "coupon": ""
+  },
+  "1131": {
+    "target": "https://www.pazarama.com/vc-7-signature-line-elektrikli-dik-supurge-p-4066529038159?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.pazarama.com/vc-7-signature-line-elektrikli-dik-supurge-p-4066529038159",
     "store": "PAZARAMA",
-    "title": "Karaca New Year Yılbaşı Fluffy Cookie Peluş Oyuncak Hediyeli Kupa Seti 460 ml",
-    "discount": 18,
+    "title": "VC 7 Signature Line Elektrikli Dik Süpürge",
+    "discount": 27,
+    "coupon": ""
+  },
+  "1161": {
+    "target": "https://www.hepsiburada.com/tcl-25g54-ofis-ve-calisma-monitoru-24-5-144hz-fhd-mini-led-ips-panel-ev-okul-ve-is-ekrani-hdmi-vga-84-bolge-450-nits-tcl-turkiye-garantili-p-HBCV0000GGBKIL?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.hepsiburada.com/tcl-25g54-ofis-ve-calisma-monitoru-24-5-144hz-fhd-mini-led-ips-panel-ev-okul-ve-is-ekrani-hdmi-vga-84-bolge-450-nits-tcl-turkiye-garantili-p-HBCV0000GGBKIL",
+    "store": "HEPSIBURADA",
+    "title": "TCL 25G54 Ofis ve Çalışma Monitörü 24.5\" 144Hz Fhd Mini LED IPS Panel Ev, Okul ve Iş Ekranı (Hdmı+Vga, 84 Bölge, 450 Nit",
+    "discount": 10,
     "coupon": ""
   },
   "1125": {
@@ -119,36 +119,44 @@
     "discount": 1,
     "coupon": ""
   },
-  "1160": {
-    "target": "https://www.hepsiburada.com/tcl-27c2a-pro-gaming-monitoru-27-1ms-160hz-dual-mode-uhd-4k-qd-mini-led-profesyonel-oyuncu-monitoru-hdmi-dp-2304-bolge-lokal-karartma-xdr-2000-nits-freesync-premium-pro-g-sync-compatible-p-HBCV0000GGBKIB?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.hepsiburada.com/tcl-27c2a-pro-gaming-monitoru-27-1ms-160hz-dual-mode-uhd-4k-qd-mini-led-profesyonel-oyuncu-monitoru-hdmi-dp-2304-bolge-lokal-karartma-xdr-2000-nits-freesync-premium-pro-g-sync-compatible-p-HBCV0000GGBKIB",
-    "store": "HEPSIBURADA",
-    "title": "TCL 27C2A Pro Gaming Monitörü 27\" 1ms 160Hz Dual-Mode UHD 4K Qd-Mini LED Profesyonel Oyuncu Monitörü (Hdmı+Dp, 2304 Bölg",
-    "discount": 0,
+  "1214": {
+    "target": "https://www.pazarama.com/hepyerinden-kusburnu-marmelati-p-8682476842418?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.pazarama.com/hepyerinden-kusburnu-marmelati-p-8682476842418",
+    "store": "PAZARAMA",
+    "title": "HEPYERİNDEN KUŞBURNU MARMELATI",
+    "discount": 15,
     "coupon": ""
   },
-  "1164": {
-    "target": "https://www.hepsiburada.com/asus-vivobook-15-x1504va-bq5919w-intel-core-5-120u-16gb-512gb-ssd-windows-11-home-15-6-tasinabilir-bilgisayar-p-HBCV0000HKMMHX?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.hepsiburada.com/asus-vivobook-15-x1504va-bq5919w-intel-core-5-120u-16gb-512gb-ssd-windows-11-home-15-6-tasinabilir-bilgisayar-p-HBCV0000HKMMHX",
-    "store": "HEPSIBURADA",
-    "title": "Asus Vivobook 15 X1504VA-BQ5919W Intel Core 5 120U 16GB 512GB SSD Windows 11 Home 15.6\" Taşınabilir Bilgisayar",
-    "discount": 12,
+  "1210": {
+    "target": "https://www.pazarama.com/esmer-ekmek1200-gr-p-8682442232298?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.pazarama.com/esmer-ekmek1200-gr-p-8682442232298",
+    "store": "PAZARAMA",
+    "title": "Esmer Ekmek(1200 Gr)",
+    "discount": 15,
     "coupon": ""
   },
-  "1189": {
-    "target": "https://www.hepsiburada.com/tcl-27g64-gaming-monitoru-27-1ms-180hz-qhd-2k-qd-mini-led-oyuncu-monitoru-hdmi-dp-fast-hva-panel-hdr-600-freesync-tcl-turkiye-garantili-p-HBCV0000GGBKIH?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.hepsiburada.com/tcl-27g64-gaming-monitoru-27-1ms-180hz-qhd-2k-qd-mini-led-oyuncu-monitoru-hdmi-dp-fast-hva-panel-hdr-600-freesync-tcl-turkiye-garantili-p-HBCV0000GGBKIH",
-    "store": "HEPSIBURADA",
-    "title": "TCL 27G64 Gaming Monitörü 27\" 1ms 180Hz Qhd 2k Qd-Mini LED Oyuncu Monitörü (Hdmı+Dp, Fast-Hva Panel, Hdr 600, Freesync) ",
-    "discount": 10,
+  "1201": {
+    "target": "https://www.pazarama.com/karaca-new-year-yilbasi-diy-pinetree-kupa-seti-550-ml-p-8683650490074?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.pazarama.com/karaca-new-year-yilbasi-diy-pinetree-kupa-seti-550-ml-p-8683650490074",
+    "store": "PAZARAMA",
+    "title": "Karaca New Year Yılbaşı Dıy Pinetree Kupa Seti 550 ml",
+    "discount": 16,
     "coupon": ""
   },
-  "1161": {
-    "target": "https://www.hepsiburada.com/tcl-25g54-ofis-ve-calisma-monitoru-24-5-144hz-fhd-mini-led-ips-panel-ev-okul-ve-is-ekrani-hdmi-vga-84-bolge-450-nits-tcl-turkiye-garantili-p-HBCV0000GGBKIL?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.hepsiburada.com/tcl-25g54-ofis-ve-calisma-monitoru-24-5-144hz-fhd-mini-led-ips-panel-ev-okul-ve-is-ekrani-hdmi-vga-84-bolge-450-nits-tcl-turkiye-garantili-p-HBCV0000GGBKIL",
-    "store": "HEPSIBURADA",
-    "title": "TCL 25G54 Ofis ve Çalışma Monitörü 24.5\" 144Hz Fhd Mini LED IPS Panel Ev, Okul ve Iş Ekranı (Hdmı+Vga, 84 Bölge, 450 Nit",
-    "discount": 10,
+  "1145": {
+    "target": "https://www.pazarama.com/karaca-new-year-yilbasi-snowboard-kasikli-2-kisilik-cay-fincan-takimi-300-ml-p-8683650428930?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.pazarama.com/karaca-new-year-yilbasi-snowboard-kasikli-2-kisilik-cay-fincan-takimi-300-ml-p-8683650428930",
+    "store": "PAZARAMA",
+    "title": "Karaca New Year Yılbaşı Snowboard 2 Kişilik Çay Fincan Takımı",
+    "discount": 17,
+    "coupon": ""
+  },
+  "1213": {
+    "target": "https://www.pazarama.com/karaca-kupa-porselen-460ml-pelus-oyuncak-8683650490340-p-8683650490340?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.pazarama.com/karaca-kupa-porselen-460ml-pelus-oyuncak-8683650490340-p-8683650490340",
+    "store": "PAZARAMA",
+    "title": "Karaca New Year Yılbaşı Fluffy Cookie Peluş Oyuncak Hediyeli Kupa Seti 460 ml",
+    "discount": 18,
     "coupon": ""
   },
   "1162": {
@@ -245,14 +253,6 @@
     "store": "AMAZON TR",
     "title": "Palit RTX 5070 TI GamingPro-S NE7507T019T2-GB2031U 256 Bit GDDR7 16 GB Ekran Kartı",
     "discount": 11,
-    "coupon": ""
-  },
-  "1168": {
-    "target": "https://www.pazarama.com/karaca-new-year-yilbasi-carousel-kirmizi-kupa-450-ml-p-8683650490111?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.pazarama.com/karaca-new-year-yilbasi-carousel-kirmizi-kupa-450-ml-p-8683650490111",
-    "store": "PAZARAMA",
-    "title": "Karaca New Year Yılbaşı Carousel Kırmızı Kupa 450 ml",
-    "discount": 20,
     "coupon": ""
   },
   "1202": {
