@@ -1,5 +1,19 @@
 [
   {
+    "urun_id": "105082051",
+    "baslik": "Lumberjack Shell HI Su Geçirmez Erkek Outdoor Bot",
+    "magaza": "HEPSİBURADA",
+    "kategori": "moda_outdoor",
+    "fiyat": 2150.0,
+    "eski_fiyat": 0.0,
+    "indirim": 19,
+    "url": "https://www.hepsiburada.com/lumberjack-shell-hi-krk-5pr-siyah-erkek-outdoor-bot-p-HBCV0000AER2MU",
+    "img_url": "https://cdn.akakce.com/x/lumberjack/lumberjack-shell-hi-erkek.jpg",
+    "son_ts": 1797260572.9245358,
+    "kod": "1215",
+    "kategori_ad": "Moda & Outdoor"
+  },
+  {
     "urun_id": "pzr_8682476842418",
     "baslik": "HEPYERİNDEN KUŞBURNU MARMELATI",
     "magaza": "PAZARAMA",
@@ -824,19 +838,5 @@
     "son_ts": 1797227305.5448866,
     "kod": "1175",
     "kategori_ad": "Teknoloji"
-  },
-  {
-    "urun_id": "n11_28923640",
-    "baslik": "3+ Yaş Eğitici Etkinlikli Kolay Boyama Seti - 5 Kitap Takım- Harika Çocuk",
-    "magaza": "N11",
-    "kategori": "hobi_hediye",
-    "fiyat": 134.91,
-    "eski_fiyat": 0.0,
-    "indirim": 10,
-    "url": "https://www.n11.com/urun/3-yas-egitici-etkinlikli-kolay-boyama-seti-5-kitap-takim-harika-cocuk-28923640",
-    "img_url": "https://n11scdn.akamaized.net/a1/320_480/09/46/46/65/IMG-6896722095645223340.jpg",
-    "son_ts": 1797226504.2304454,
-    "kod": "1174",
-    "kategori_ad": "Hobi Hediye"
   }
 ]

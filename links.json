@@ -39,28 +39,20 @@
     "discount": 12,
     "coupon": ""
   },
-  "1180": {
-    "target": "https://www.pazarama.com/karaca-new-year-yilbasi-carousel-4-bolmeli-cerezlik-195-cm-p-8683650487975?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.pazarama.com/karaca-new-year-yilbasi-carousel-4-bolmeli-cerezlik-195-cm-p-8683650487975",
-    "store": "PAZARAMA",
-    "title": "Karaca New Year Yılbaşı Carousel 4 Bölmeli Çerezlik 19,5 cm",
-    "discount": 17,
-    "coupon": ""
-  },
-  "1168": {
-    "target": "https://www.pazarama.com/karaca-new-year-yilbasi-carousel-kirmizi-kupa-450-ml-p-8683650490111?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.pazarama.com/karaca-new-year-yilbasi-carousel-kirmizi-kupa-450-ml-p-8683650490111",
-    "store": "PAZARAMA",
-    "title": "Karaca New Year Yılbaşı Carousel Kırmızı Kupa 450 ml",
-    "discount": 18,
-    "coupon": ""
-  },
   "1139": {
     "target": "https://www.pazarama.com/karaca-new-year-yilbasi-cam-agaci-13-parca-renkli-kurabiye-kalibi-p-8683650424420?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.pazarama.com/karaca-new-year-yilbasi-cam-agaci-13-parca-renkli-kurabiye-kalibi-p-8683650424420",
     "store": "PAZARAMA",
     "title": "Karaca New Year Yılbaşı Çam Ağacı 13 Parça Renkli Kurabiye Kalıbı",
     "discount": 20,
+    "coupon": ""
+  },
+  "1180": {
+    "target": "https://www.pazarama.com/karaca-new-year-yilbasi-carousel-4-bolmeli-cerezlik-195-cm-p-8683650487975?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.pazarama.com/karaca-new-year-yilbasi-carousel-4-bolmeli-cerezlik-195-cm-p-8683650487975",
+    "store": "PAZARAMA",
+    "title": "Karaca New Year Yılbaşı Carousel 4 Bölmeli Çerezlik 19,5 cm",
+    "discount": 17,
     "coupon": ""
   },
   "1135": {
@@ -117,6 +109,22 @@
     "store": "TRENDYOL",
     "title": "MOMORDİCA Coconut Mix - 250 ml",
     "discount": 1,
+    "coupon": ""
+  },
+  "1215": {
+    "target": "https://www.hepsiburada.com/lumberjack-shell-hi-krk-5pr-siyah-erkek-outdoor-bot-p-HBCV0000AER2MU?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.hepsiburada.com/lumberjack-shell-hi-krk-5pr-siyah-erkek-outdoor-bot-p-HBCV0000AER2MU",
+    "store": "HEPSIBURADA",
+    "title": "Lumberjack Shell HI Su Geçirmez Erkek Outdoor Bot",
+    "discount": 19,
+    "coupon": ""
+  },
+  "1168": {
+    "target": "https://www.pazarama.com/karaca-new-year-yilbasi-carousel-kirmizi-kupa-450-ml-p-8683650490111?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.pazarama.com/karaca-new-year-yilbasi-carousel-kirmizi-kupa-450-ml-p-8683650490111",
+    "store": "PAZARAMA",
+    "title": "Karaca New Year Yılbaşı Carousel Kırmızı Kupa 450 ml",
+    "discount": 18,
     "coupon": ""
   },
   "1214": {
