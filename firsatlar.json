@@ -1,5 +1,19 @@
 [
   {
+    "urun_id": "893327822",
+    "baslik": "Shark Powerdetect Clean&Empty Şarjlı Dikey Süpürge",
+    "magaza": "HEPSİBURADA",
+    "kategori": "teknoloji",
+    "fiyat": 47200.0,
+    "eski_fiyat": 0.0,
+    "indirim": 27,
+    "url": "https://www.hepsiburada.com/shark-powerdetect-clean-empty-pet-baslikli-sarjli-dikey-supurge-p-HBCV00007K2P2B",
+    "img_url": "https://cdn.akakce.com/x/shark/shark-powerdetect-clean-and-empty-sarjli.jpg",
+    "son_ts": 1797238255.8269854,
+    "kod": "1183",
+    "kategori_ad": "Teknoloji"
+  },
+  {
     "urun_id": "pzr_8682530",
     "baslik": "Ayaş Akkaya Kooperatifi Domates Salçası 680 G 2 Adet",
     "magaza": "PAZARAMA",
@@ -152,20 +166,6 @@
     "son_ts": 1797231888.1282563,
     "kod": "1185",
     "kategori_ad": "Diğer"
-  },
-  {
-    "urun_id": "893327822",
-    "baslik": "Shark Powerdetect Clean&Empty Şarjlı Dikey Süpürge",
-    "magaza": "HEPSİBURADA",
-    "kategori": "teknoloji",
-    "fiyat": 47200.0,
-    "eski_fiyat": 0.0,
-    "indirim": 23,
-    "url": "https://www.hepsiburada.com/shark-powerdetect-clean-empty-pet-baslikli-sarjli-dikey-supurge-p-HBCV00007K2P2B",
-    "img_url": "https://cdn.akakce.com/x/shark/shark-powerdetect-clean-and-empty-sarjli.jpg",
-    "son_ts": 1797231873.5851808,
-    "kod": "1183",
-    "kategori_ad": "Teknoloji"
   },
   {
     "urun_id": "1453408716",
