@@ -1,5 +1,47 @@
 [
   {
+    "urun_id": "pzr_8682476842418",
+    "baslik": "HEPYERİNDEN KUŞBURNU MARMELATI",
+    "magaza": "PAZARAMA",
+    "kategori": "diger",
+    "fiyat": 161.5,
+    "eski_fiyat": 0.0,
+    "indirim": 15,
+    "url": "https://www.pazarama.com/hepyerinden-kusburnu-marmelati-p-8682476842418",
+    "img_url": "https://img.pzrmcdn.com/mnresize/452/448/asset/8682476842418/images/hepyerndenkuburnumarmelati-13716e72b-471c-4dfc-870d-168cc0fa5ed1.png",
+    "son_ts": 1797257938.423414,
+    "kod": "1214",
+    "kategori_ad": "Diğer"
+  },
+  {
+    "urun_id": "pzr_8683650490074",
+    "baslik": "Karaca New Year Yılbaşı Dıy Pinetree Kupa Seti 550 ml",
+    "magaza": "PAZARAMA",
+    "kategori": "diger",
+    "fiyat": 699.98,
+    "eski_fiyat": 0.0,
+    "indirim": 16,
+    "url": "https://www.pazarama.com/karaca-new-year-yilbasi-diy-pinetree-kupa-seti-550-ml-p-8683650490074",
+    "img_url": "https://img.pzrmcdn.com/mnresize/452/448/asset/8683650490074/images/karacanewyearylbadypinetreekupaseti550ml-1e0e560b7-5605-4b66-8d70-f0fd1a01127d.jpg",
+    "son_ts": 1797257920.9664378,
+    "kod": "1201",
+    "kategori_ad": "Diğer"
+  },
+  {
+    "urun_id": "pzr_8683650490340",
+    "baslik": "Karaca New Year Yılbaşı Fluffy Cookie Peluş Oyuncak Hediyeli Kupa Seti 460 ml",
+    "magaza": "PAZARAMA",
+    "kategori": "teknoloji",
+    "fiyat": 599.98,
+    "eski_fiyat": 0.0,
+    "indirim": 18,
+    "url": "https://www.pazarama.com/karaca-kupa-porselen-460ml-pelus-oyuncak-8683650490340-p-8683650490340",
+    "img_url": "https://img.pzrmcdn.com/mnresize/452/448/asset/8683650490340/images/karacanewyearylbafluffycookiepeluoyuncakhediyelikupaseti460ml-1abdcb515-0820-4257-b9bd-a542af786145.jpg",
+    "son_ts": 1797257895.1384518,
+    "kod": "1213",
+    "kategori_ad": "Teknoloji"
+  },
+  {
     "urun_id": "1348354889",
     "baslik": "Kioxia Exceria G3 LMEX3L128GG2 Class 10 UHS-I U3 A2 V30 128 GB Micro SD Kart",
     "magaza": "HEPSİBURADA",
@@ -796,47 +838,5 @@
     "son_ts": 1797226504.2304454,
     "kod": "1174",
     "kategori_ad": "Hobi Hediye"
-  },
-  {
-    "urun_id": "n11_83579459",
-    "baslik": "INTEX Full Dura-Beam Prestige Downy Şişme Yatak-Koyu Yeşil-Küçük Çift Kişilik Koyu Yeşil",
-    "magaza": "N11",
-    "kategori": "diger",
-    "fiyat": 1290.0,
-    "eski_fiyat": 0.0,
-    "indirim": 22,
-    "url": "https://www.n11.com/urun/intex-full-dura-beam-prestige-downy-sisme-yatak-koyu-yesil-kucuk-cift-kisilik-koyu-yesil-83579459",
-    "img_url": "https://n11scdn.akamaized.net/a1/320_480/11/57/84/43/IMG-1531560085827275461.jpg",
-    "son_ts": 1797226480.7278516,
-    "kod": "1173",
-    "kategori_ad": "Diğer"
-  },
-  {
-    "urun_id": "n11_25956078",
-    "baslik": "Ceha Kilitli 4'lü Metal Ayakkabılık Füme - K.AYK-4 /AB7979/KL",
-    "magaza": "N11",
-    "kategori": "moda_outdoor",
-    "fiyat": 2079.0,
-    "eski_fiyat": 0.0,
-    "indirim": 23,
-    "url": "https://www.n11.com/urun/ceha-kilitli-4lu-metal-ayakkabilik-fume-kayk-4-ab7979kl-25956078",
-    "img_url": "https://n11scdn.akamaized.net/a1/320_480/08/54/31/80/IMG-815327683337008035.jpg",
-    "son_ts": 1797226447.2903817,
-    "kod": "1172",
-    "kategori_ad": "Moda & Outdoor"
-  },
-  {
-    "urun_id": "n11_124856029",
-    "baslik": "Effe Gold Metal Çerçeveli Oval Ayaklı Boy Aynası 180 X 70 Cm",
-    "magaza": "N11",
-    "kategori": "diger",
-    "fiyat": 1649.0,
-    "eski_fiyat": 0.0,
-    "indirim": 34,
-    "url": "https://www.n11.com/urun/effe-gold-metal-cerceveli-oval-ayakli-boy-aynasi-180-x-70-cm-124856029",
-    "img_url": "https://n11scdn.akamaized.net/a1/320_480/05/14/22/46/IMG-7076046236389642074.jpg",
-    "son_ts": 1797224771.1713476,
-    "kod": "1142",
-    "kategori_ad": "Diğer"
   }
 ]
