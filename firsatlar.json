@@ -1,5 +1,19 @@
 [
   {
+    "urun_id": "1348354889",
+    "baslik": "Kioxia Exceria G3 LMEX3L128GG2 Class 10 UHS-I U3 A2 V30 128 GB Micro SD Kart",
+    "magaza": "HEPSİBURADA",
+    "kategori": "diger",
+    "fiyat": 1099.0,
+    "eski_fiyat": 0.0,
+    "indirim": 12,
+    "url": "https://www.hepsiburada.com/kioxia-128gb-exceria-g3-micro-sdxc-u1-v30-a2-4k-160-50-mb-sn-hafiza-karti-lmex3l128gg2-p-HBCV0000C6I53C",
+    "img_url": "https://cdn.akakce.com/x/kioxia/kioxia-exceria-g3-lmex3l128gg2-class-10-uhs-i-u3-a2-v30-128-gb-micro-sd-kart.jpg",
+    "son_ts": 1797251764.942229,
+    "kod": "1211",
+    "kategori_ad": "Diğer"
+  },
+  {
     "urun_id": "1718478276",
     "baslik": "Continental WinterContact TS 870 205/60 R16 92T Kış Lastiği - 2026",
     "magaza": "N11",
@@ -11,20 +25,6 @@
     "img_url": "https://cdn.akakce.com/x/continental/continental-wintercontact-ts-870-205-60-r16-92t-kis-lastigi-2026.jpg",
     "son_ts": 1797251736.2201009,
     "kod": "1212",
-    "kategori_ad": "Diğer"
-  },
-  {
-    "urun_id": "1348354889",
-    "baslik": "Kioxia Exceria G3 LMEX3L128GG2 Class 10 UHS-I U3 A2 V30 128 GB Micro SD Kart",
-    "magaza": "HEPSİBURADA",
-    "kategori": "diger",
-    "fiyat": 1099.0,
-    "eski_fiyat": 0.0,
-    "indirim": 12,
-    "url": "https://www.hepsiburada.com/kioxia-128gb-exceria-g3-micro-sdxc-u1-v30-a2-4k-160-50-mb-sn-hafiza-karti-lmex3l128gg2-p-HBCV0000C6I53C",
-    "img_url": "https://cdn.akakce.com/x/kioxia/kioxia-exceria-g3-lmex3l128gg2-class-10-uhs-i-u3-a2-v30-128-gb-micro-sd-kart.jpg",
-    "son_ts": 1797251687.0787363,
-    "kod": "1211",
     "kategori_ad": "Diğer"
   },
   {
