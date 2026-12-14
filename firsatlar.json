@@ -1,5 +1,19 @@
 [
   {
+    "urun_id": "n11_72073387",
+    "baslik": "Auhma AMG6 Yüksek Tork Motor 6 Kademeli Derin Doku Masaj Tabancası - Siyah",
+    "magaza": "N11",
+    "kategori": "diger",
+    "fiyat": 329.0,
+    "eski_fiyat": 0.0,
+    "indirim": 27,
+    "url": "https://www.n11.com/urun/auhma-amg6-yuksek-tork-motor-6-kademeli-derin-doku-masaj-tabancasi-siyah-72073387",
+    "img_url": "https://n11scdn.akamaized.net/a1/320_480/06/56/44/98/IMG-4546842902866360044.jpg",
+    "son_ts": 1797247251.1186867,
+    "kod": "1107",
+    "kategori_ad": "Diğer"
+  },
+  {
     "urun_id": "338082514",
     "baslik": "Bissell Proheat 2X Revolution 800 W Halı ve Koltuk Yıkama Makinesi",
     "magaza": "AMAZON TR",
@@ -823,20 +837,6 @@
     "img_url": "https://img.pzrmcdn.com/mnresize/452/448/asset/4066529001603/images/se3compactfloor-1.jpg",
     "son_ts": 1797183241.096306,
     "kod": "1149",
-    "kategori_ad": "Diğer"
-  },
-  {
-    "urun_id": "n11_153948229",
-    "baslik": "Magly Manyetik Yapı Blokları New Year Edition 58 Parça Yılbaşı Özel Seti",
-    "magaza": "N11",
-    "kategori": "diger",
-    "fiyat": 1876.0,
-    "eski_fiyat": 0.0,
-    "indirim": 20,
-    "url": "https://www.n11.com/urun/magly-manyetik-yapi-bloklari-new-year-edition-58-parca-yilbasi-ozel-seti-153948229",
-    "img_url": "https://n11scdn.akamaized.net/a1/320_480/08/22/86/20/IMG-2008648871018354881.jpg",
-    "son_ts": 1797183233.2891665,
-    "kod": "1148",
     "kategori_ad": "Diğer"
   }
 ]
