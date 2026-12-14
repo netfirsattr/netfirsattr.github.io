@@ -1,5 +1,19 @@
 [
   {
+    "urun_id": "1280400741",
+    "baslik": "Asus ROG Strix OLED XG27AQDMES 27\" 0.03 ms 2K Pivot 240 Hz OLED Oyuncu Monitörü",
+    "magaza": "GAMING.GEN",
+    "kategori": "teknoloji",
+    "fiyat": 25299.0,
+    "eski_fiyat": 0.0,
+    "indirim": 12,
+    "url": "https://www.gaming.gen.tr/urun/824047/asus-rog-strix-oled-xg27aqdmes-26-5-inc-240hz-0-03ms-2k-qhd-adaptive-sync-qd-oled-pivot-gaming-monitor/",
+    "img_url": "https://cdn.akakce.com/x/asus/asus-rog-strix-oled-xg27aqdmes-27-0-03-ms-2k-pivot-240-hz-oled-oyuncu-u.jpg",
+    "son_ts": 1797270476.1405294,
+    "kod": "1195",
+    "kategori_ad": "Teknoloji"
+  },
+  {
     "urun_id": "n11_123863710",
     "baslik": "Grundig VCP 3920 G Dik Süpürge",
     "magaza": "N11",
@@ -656,20 +670,6 @@
     "son_ts": 1797245326.597942,
     "kod": "1202",
     "kategori_ad": "Diğer"
-  },
-  {
-    "urun_id": "1280400741",
-    "baslik": "Asus ROG Strix OLED XG27AQDMES 27\" 0.03 ms 2K Pivot 240 Hz OLED Oyuncu Monitörü",
-    "magaza": "GAMING.GEN",
-    "kategori": "teknoloji",
-    "fiyat": 25299.0,
-    "eski_fiyat": 0.0,
-    "indirim": 12,
-    "url": "https://www.gaming.gen.tr/urun/824047/asus-rog-strix-oled-xg27aqdmes-26-5-inc-240hz-0-03ms-2k-qhd-adaptive-sync-qd-oled-pivot-gaming-monitor/",
-    "img_url": "https://cdn.akakce.com/x/asus/asus-rog-strix-oled-xg27aqdmes-27-0-03-ms-2k-pivot-240-hz-oled-oyuncu-u.jpg",
-    "son_ts": 1797245318.7745566,
-    "kod": "1195",
-    "kategori_ad": "Teknoloji"
   },
   {
     "urun_id": "n11_123382026",
