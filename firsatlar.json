@@ -1,5 +1,19 @@
 [
   {
+    "urun_id": "269182734",
+    "baslik": "Logitech MX Keys S Türkçe Q Kablosuz Klavye",
+    "magaza": "AMAZON TR",
+    "kategori": "teknoloji",
+    "fiyat": 4840.0,
+    "eski_fiyat": 0.0,
+    "indirim": 15,
+    "url": "https://www.amazon.com.tr/dp/B07W6JN5BK",
+    "img_url": "https://cdn.akakce.com/x/logitech/logitech-mx-keys-s-920-011594-bluetooth-ve-wireless-kablosuz.jpg",
+    "son_ts": 1797248964.1415224,
+    "kod": "1207",
+    "kategori_ad": "Teknoloji"
+  },
+  {
     "urun_id": "27766935",
     "baslik": "Milestone CarMile Winter 175/70 R13 82T Kış Lastiği",
     "magaza": "N11",
@@ -12,20 +26,6 @@
     "son_ts": 1797248935.6380117,
     "kod": "1208",
     "kategori_ad": "Diğer"
-  },
-  {
-    "urun_id": "269182734",
-    "baslik": "Logitech MX Keys S Türkçe Q Kablosuz Klavye",
-    "magaza": "AMAZON TR",
-    "kategori": "teknoloji",
-    "fiyat": 4840.0,
-    "eski_fiyat": 0.0,
-    "indirim": 15,
-    "url": "https://www.amazon.com.tr/dp/B07W6JN5BK",
-    "img_url": "https://cdn.akakce.com/x/logitech/logitech-mx-keys-s-920-011594-bluetooth-ve-wireless-kablosuz.jpg",
-    "son_ts": 1797248902.4352186,
-    "kod": "1207",
-    "kategori_ad": "Teknoloji"
   },
   {
     "urun_id": "n11_72073387",

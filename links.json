@@ -1,4 +1,12 @@
 {
+  "1207": {
+    "target": "https://www.amazon.com.tr/dp/B07W6JN5BK?tag=netfirsattr-21&ascsubtag=__SRC___1207",
+    "raw": "https://www.amazon.com.tr/dp/B07W6JN5BK",
+    "store": "AMAZON",
+    "title": "Logitech MX Keys S Türkçe Q Kablosuz Klavye",
+    "discount": 15,
+    "coupon": ""
+  },
   "1195": {
     "target": "https://www.gaming.gen.tr/urun/824047/asus-rog-strix-oled-xg27aqdmes-26-5-inc-240hz-0-03ms-2k-qhd-adaptive-sync-qd-oled-pivot-gaming-monitor/?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.gaming.gen.tr/urun/824047/asus-rog-strix-oled-xg27aqdmes-26-5-inc-240hz-0-03ms-2k-qhd-adaptive-sync-qd-oled-pivot-gaming-monitor/",
@@ -85,14 +93,6 @@
     "store": "PAZARAMA",
     "title": "VC 7 Signature Line Elektrikli Dik Süpürge",
     "discount": 27,
-    "coupon": ""
-  },
-  "1207": {
-    "target": "https://www.amazon.com.tr/dp/B07W6JN5BK?tag=netfirsattr-21&ascsubtag=__SRC___1207",
-    "raw": "https://www.amazon.com.tr/dp/B07W6JN5BK",
-    "store": "AMAZON",
-    "title": "Logitech MX Keys S Türkçe Q Kablosuz Klavye",
-    "discount": 15,
     "coupon": ""
   },
   "1161": {
