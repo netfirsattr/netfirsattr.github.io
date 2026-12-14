@@ -1,5 +1,19 @@
 [
   {
+    "urun_id": "n11_123382026",
+    "baslik": "Samsung Galaxy A57 8 GB 256 GB (Samsung Türkiye Garantili)",
+    "magaza": "N11",
+    "kategori": "diger",
+    "fiyat": 31399.0,
+    "eski_fiyat": 0.0,
+    "indirim": 32,
+    "url": "https://www.n11.com/urun/samsung-galaxy-a57-8-gb-256-gb-samsung-turkiye-garantili-123382026",
+    "img_url": "https://n11scdn.akamaized.net/a1/320_480/08/97/55/29/IMG-7652719178984299910.png",
+    "son_ts": 1797244473.5270815,
+    "kod": "1159",
+    "kategori_ad": "Diğer"
+  },
+  {
     "urun_id": "hb_HBCV0000GGBKIJ",
     "baslik": "TCL 25G64 Gaming Monitörü 25\" 1ms 300Hz Fhd Qd-Mini LED Fps Oyuncu Monitörü (Freesync Premium) (TCL Türkiye Garantili)",
     "magaza": "HEPSIBURADA",
@@ -26,20 +40,6 @@
     "son_ts": 1797244454.0539894,
     "kod": "1189",
     "kategori_ad": "Teknoloji"
-  },
-  {
-    "urun_id": "n11_123382026",
-    "baslik": "Samsung Galaxy A57 8 GB 256 GB (Samsung Türkiye Garantili)",
-    "magaza": "N11",
-    "kategori": "diger",
-    "fiyat": 31399.0,
-    "eski_fiyat": 0.0,
-    "indirim": 32,
-    "url": "https://www.n11.com/urun/samsung-galaxy-a57-8-gb-256-gb-samsung-turkiye-garantili-123382026",
-    "img_url": "https://n11scdn.akamaized.net/a1/320_480/08/97/55/29/IMG-7652719178984299910.png",
-    "son_ts": 1797244450.7570355,
-    "kod": "1159",
-    "kategori_ad": "Diğer"
   },
   {
     "urun_id": "hb_HBCV0000GGBKIL",
