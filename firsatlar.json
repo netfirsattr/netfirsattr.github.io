@@ -1,5 +1,19 @@
 [
   {
+    "urun_id": "n11_67414179",
+    "baslik": "Casper Nirvana S100.1362-DF00X-G-F i7-13620H 32 GB 1 TB NVMe SSD 16\" FreeDos Dizüstü Bilgisayar",
+    "magaza": "N11",
+    "kategori": "teknoloji",
+    "fiyat": 56599.0,
+    "eski_fiyat": 0.0,
+    "indirim": 25,
+    "url": "https://www.n11.com/urun/casper-nirvana-s1001362-df00x-g-f-i7-13620h-32-gb-1-tb-nvme-ssd-16-freedos-dizustu-bilgisayar-67414179",
+    "img_url": "https://n11scdn.akamaized.net/a1/320_480/06/99/35/54/IMG-5916884381061029788.jpg",
+    "son_ts": 1797228197.5647447,
+    "kod": "1177",
+    "kategori_ad": "Teknoloji"
+  },
+  {
     "urun_id": "n11_150322358",
     "baslik": "The North Face M Glacıer Fleece 1/4 Zıp Jacket Erkek Sweatshirt Nf0a8d0qnmf1 Kahverengi",
     "magaza": "N11",
@@ -824,19 +838,5 @@
     "son_ts": 1796933996.7801502,
     "kod": "1068",
     "kategori_ad": "Diğer"
-  },
-  {
-    "urun_id": "1496322",
-    "baslik": "Bioxcin Forte 3x300 ml Saç Dökülmesine Karşı Şampuan",
-    "magaza": "HEPSİBURADA",
-    "kategori": "market_sarf",
-    "fiyat": 415.9,
-    "eski_fiyat": 0.0,
-    "indirim": 17,
-    "url": "https://www.hepsiburada.com/bioxcin-forte-sampuan-tum-sac-tipleri-icin-3x300ml-yogun-dokulme-sampuani-avantajli-paket-p-HBV00000OW3D2",
-    "img_url": "https://cdn.akakce.com/x/bioxcin/bioxcin-forte-300-ml-3-al-2-ode.jpg",
-    "son_ts": 1796933990.2310772,
-    "kod": "1067",
-    "kategori_ad": "Market & Sarf"
   }
 ]
