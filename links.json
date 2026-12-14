@@ -1,18 +1,18 @@
 {
-  "1164": {
-    "target": "https://www.hepsiburada.com/asus-vivobook-15-x1504va-bq5919w-intel-core-5-120u-16gb-512gb-ssd-windows-11-home-15-6-tasinabilir-bilgisayar-p-HBCV0000HKMMHX?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.hepsiburada.com/asus-vivobook-15-x1504va-bq5919w-intel-core-5-120u-16gb-512gb-ssd-windows-11-home-15-6-tasinabilir-bilgisayar-p-HBCV0000HKMMHX",
-    "store": "HEPSIBURADA",
-    "title": "Asus Vivobook 15 X1504VA-BQ5919W Intel Core 5 120U 16GB 512GB SSD Windows 11 Home 15.6\" Taşınabilir Bilgisayar",
-    "discount": 12,
-    "coupon": ""
-  },
   "1196": {
     "target": "https://www.pazarama.com/ayas-akkaya-kooperatifi-domates-salcasi-680-g-2-adet-p-8682530?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.pazarama.com/ayas-akkaya-kooperatifi-domates-salcasi-680-g-2-adet-p-8682530",
     "store": "PAZARAMA",
     "title": "Ayaş Akkaya Kooperatifi Domates Salçası 680 G 2 Adet",
     "discount": 15,
+    "coupon": ""
+  },
+  "1164": {
+    "target": "https://www.hepsiburada.com/asus-vivobook-15-x1504va-bq5919w-intel-core-5-120u-16gb-512gb-ssd-windows-11-home-15-6-tasinabilir-bilgisayar-p-HBCV0000HKMMHX?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.hepsiburada.com/asus-vivobook-15-x1504va-bq5919w-intel-core-5-120u-16gb-512gb-ssd-windows-11-home-15-6-tasinabilir-bilgisayar-p-HBCV0000HKMMHX",
+    "store": "HEPSIBURADA",
+    "title": "Asus Vivobook 15 X1504VA-BQ5919W Intel Core 5 120U 16GB 512GB SSD Windows 11 Home 15.6\" Taşınabilir Bilgisayar",
+    "discount": 12,
     "coupon": ""
   },
   "1140": {
