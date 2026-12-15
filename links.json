@@ -1,4 +1,20 @@
 {
+  "1366": {
+    "target": "https://www.akakce.com/airfryer-aksesuarlari/en-ucuz-tefal-actifry-fritoz-kapak-1500993604-siyah-fzxx-ghxx-fiyati,731825147.html?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.akakce.com/airfryer-aksesuarlari/en-ucuz-tefal-actifry-fritoz-kapak-1500993604-siyah-fzxx-ghxx-fiyati,731825147.html",
+    "store": "AKAKCE_EN_UCUZ",
+    "title": "Tefal Actifry Fritöz Kapak/1500993604/Siyah - FZXX/GHXX",
+    "discount": 0,
+    "coupon": ""
+  },
+  "1057": {
+    "target": "https://www.n11.com/urun/kiwi-kad-6820-hava-iyilestirici-ve-rutubet-ev-tipi-nem-alma-cihazi-beyaz-85837663?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/kiwi-kad-6820-hava-iyilestirici-ve-rutubet-ev-tipi-nem-alma-cihazi-beyaz-85837663",
+    "store": "N11",
+    "title": "Kiwi KAD 6820 Nem Alma Cihazı",
+    "discount": 22,
+    "coupon": ""
+  },
   "1350": {
     "target": "https://www.n11.com/urun/familia-3-katli-bambu-natural-tuvalet-kagidi-40-rulo-44651611?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.n11.com/urun/familia-3-katli-bambu-natural-tuvalet-kagidi-40-rulo-44651611",
@@ -2381,38 +2397,6 @@
     "store": "N11",
     "title": "Madame Coco Manon Tek Kişilik %100 Pamuk Ranforce Lastikli Çarşaf - Gri Gri",
     "discount": 30,
-    "coupon": ""
-  },
-  "1105": {
-    "target": "https://www.n11.com/urun/ks-games-metropol-emlak-ticaret-5188217?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/ks-games-metropol-emlak-ticaret-5188217",
-    "store": "N11",
-    "title": "KS Games Metropol Emlak Ticaret",
-    "discount": 32,
-    "coupon": ""
-  },
-  "1100": {
-    "target": "https://www.n11.com/urun/ceha-kilitli-4lu-metal-ayakkabilik-beyaz-kayk-4-ab9010kl-21320594?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/ceha-kilitli-4lu-metal-ayakkabilik-beyaz-kayk-4-ab9010kl-21320594",
-    "store": "N11",
-    "title": "Ceha Kilitli 4'lü Metal Ayakkabılık Beyaz - K.AYK-4 /AB9010/KL",
-    "discount": 23,
-    "coupon": ""
-  },
-  "1057": {
-    "target": "https://www.n11.com/urun/kiwi-kad-6820-hava-iyilestirici-ve-rutubet-ev-tipi-nem-alma-cihazi-beyaz-85837663?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/kiwi-kad-6820-hava-iyilestirici-ve-rutubet-ev-tipi-nem-alma-cihazi-beyaz-85837663",
-    "store": "N11",
-    "title": "Kiwi KAD 6820 Nem Alma Cihazı",
-    "discount": 0,
-    "coupon": ""
-  },
-  "1366": {
-    "target": "https://www.akakce.com/airfryer-aksesuarlari/en-ucuz-tefal-actifry-fritoz-kapak-1500993604-siyah-fzxx-ghxx-fiyati,731825147.html?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.akakce.com/airfryer-aksesuarlari/en-ucuz-tefal-actifry-fritoz-kapak-1500993604-siyah-fzxx-ghxx-fiyati,731825147.html",
-    "store": "AKAKCE_EN_UCUZ",
-    "title": "Tefal Actifry Fritöz Kapak/1500993604/Siyah - FZXX/GHXX",
-    "discount": 0,
     "coupon": ""
   }
 }
