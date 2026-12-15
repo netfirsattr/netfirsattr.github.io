@@ -1,5 +1,33 @@
 [
   {
+    "urun_id": "1209793606",
+    "baslik": "Fissler Vitaquick Premium Buhar Aparatlı 4.5 lt Düdüklü Tencere",
+    "magaza": "AMAZON TR",
+    "kategori": "mutfak_kahve",
+    "fiyat": 9939.9,
+    "eski_fiyat": 0.0,
+    "indirim": 14,
+    "url": "https://www.amazon.com.tr/dp/B0DXFH5JZT",
+    "img_url": "https://cdn.akakce.com/x/fissler/fissler-vitaquick-premium-buhar-aparatli-4-5-lt.jpg",
+    "son_ts": 1797321825.2100136,
+    "kod": "1282",
+    "kategori_ad": "Mutfak & Kahve"
+  },
+  {
+    "urun_id": "9018103",
+    "baslik": "Bioderma Atoderm Intensive 500 ml Nemlendirici Balm",
+    "magaza": "HEPSİBURADA",
+    "kategori": "ev_yasam",
+    "fiyat": 649.0,
+    "eski_fiyat": 0.0,
+    "indirim": 12,
+    "url": "https://www.hepsiburada.com/pazar-bioderma-atoderm-intensive-balm-cok-kuru-atopi-egilimli-cilt-nemlendirici-krem-yetiskin-cocuk-500-ml-p-HBCV0000DMWQWS",
+    "img_url": "https://cdn.akakce.com/x/bioderma/bioderma-atoderm-intensive-balm-500-ml-vucut-nemlendirici.jpg",
+    "son_ts": 1797321818.883731,
+    "kod": "1283",
+    "kategori_ad": "Ev & Yaşam"
+  },
+  {
     "urun_id": "tg_f63d8de84756",
     "baslik": "Kod tüm ayakkabı ve çanta kategorisinde 1000/250 TL indirim uygular",
     "magaza": "HEPSIBURADA",
@@ -810,33 +838,5 @@
     "son_ts": 1797303837.955362,
     "kod": "1280",
     "kategori_ad": "Diğer"
-  },
-  {
-    "urun_id": "pzr_8683650490104",
-    "baslik": "Karaca New Year Yılbaşı Lovely Bear Kupa 450 ml",
-    "magaza": "PAZARAMA",
-    "kategori": "diger",
-    "fiyat": 549.99,
-    "eski_fiyat": 0.0,
-    "indirim": 13,
-    "url": "https://www.pazarama.com/karaca-lovely-bear-kupa-seramik-450ml-8683650490104-p-8683650490104",
-    "img_url": "https://img.pzrmcdn.com/mnresize/452/448/asset/8683650490104/images/karacanewyearylbalovelybearkupa450ml-133ac1555-1169-4cc7-ab86-316c9b038b90.jpg",
-    "son_ts": 1797303834.0572538,
-    "kod": "1281",
-    "kategori_ad": "Diğer"
-  },
-  {
-    "urun_id": "hb_HBCV0000CKD5H6",
-    "baslik": "Rampage KM-9858 JAZZY V2 Siyah Usb RGB Aydınlatmalı Q 12800 DPI Mouse Gaming Oyuncu Klavye Mouse Set",
-    "magaza": "HEPSIBURADA",
-    "kategori": "teknoloji",
-    "fiyat": 1479.0,
-    "eski_fiyat": 0.0,
-    "indirim": 12,
-    "url": "https://www.hepsiburada.com/rampage-km-9858-jazzy-v2-siyah-usb-rgb-aydinlatmali-q-12800-dpi-mouse-gaming-oyuncu-klavye-mouse-set-p-HBCV0000CKD5H6",
-    "img_url": "https://images.hepsiburada.net/banners/s/1/104-105/app134056176801991801.png",
-    "son_ts": 1797303830.647513,
-    "kod": "1250",
-    "kategori_ad": "Teknoloji"
   }
 ]
