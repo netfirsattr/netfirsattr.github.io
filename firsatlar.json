@@ -1,5 +1,19 @@
 [
   {
+    "urun_id": "n11_113183316",
+    "baslik": "70MAİ 2.5K Araç Kamerası A410 Ön Kamera ( Arka Kamera Dahil Değil ) Süper Gece Görüşü F1.55 Dahili Wi-fi",
+    "magaza": "N11",
+    "kategori": "teknoloji",
+    "fiyat": 3299.0,
+    "eski_fiyat": 0.0,
+    "indirim": 0,
+    "url": "https://www.n11.com/urun/70mai-25k-arac-kamerasi-a410-on-kamera-arka-kamera-dahil-degil-super-gece-gorusu-f155-dahili-wi-fi-113183316",
+    "img_url": "https://n11scdn.akamaized.net/a1/320_480/01/42/06/72/IMG-2799299887950997607.jpg",
+    "son_ts": 1797367415.2853563,
+    "kod": "1175",
+    "kategori_ad": "Teknoloji"
+  },
+  {
     "urun_id": "372619392",
     "baslik": "Familia Plus Natural 40'lı Tuvalet Kağıdı",
     "magaza": "N11",
@@ -823,20 +837,6 @@
     "img_url": "https://images.hepsiburada.net/banners/s/1/104-105/app3134056183170135731.png",
     "son_ts": 1797362253.5351763,
     "kod": "1165",
-    "kategori_ad": "Teknoloji"
-  },
-  {
-    "urun_id": "hb_HBCV0000HKMMHX",
-    "baslik": "Asus Vivobook 15 X1504VA-BQ5919W Intel Core 5 120U 16GB 512GB SSD Windows 11 Home 15.6\" Taşınabilir Bilgisayar",
-    "magaza": "HEPSIBURADA",
-    "kategori": "teknoloji",
-    "fiyat": 37999.0,
-    "eski_fiyat": 0.0,
-    "indirim": 12,
-    "url": "https://www.hepsiburada.com/asus-vivobook-15-x1504va-bq5919w-intel-core-5-120u-16gb-512gb-ssd-windows-11-home-15-6-tasinabilir-bilgisayar-p-HBCV0000HKMMHX",
-    "img_url": "https://images.hepsiburada.net/banners/s/1/104-105/app3134056183170135731.png",
-    "son_ts": 1797362250.5479982,
-    "kod": "1164",
     "kategori_ad": "Teknoloji"
   }
 ]
