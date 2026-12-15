@@ -1,4 +1,36 @@
 {
+  "1350": {
+    "target": "https://www.n11.com/urun/familia-3-katli-bambu-natural-tuvalet-kagidi-40-rulo-44651611?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/familia-3-katli-bambu-natural-tuvalet-kagidi-40-rulo-44651611",
+    "store": "N11",
+    "title": "Familia Plus Natural 40'lı Tuvalet Kağıdı",
+    "discount": 25,
+    "coupon": ""
+  },
+  "1074": {
+    "target": "https://www.pazarama.com/braun-fs1000-mini-yuz-tuy-alma-makinesi-pil-ve-temizleme-fircasi-seyahat-boy-kablosuz-kullanim-p-8006530193863?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.pazarama.com/braun-fs1000-mini-yuz-tuy-alma-makinesi-pil-ve-temizleme-fircasi-seyahat-boy-kablosuz-kullanim-p-8006530193863",
+    "store": "PAZARAMA",
+    "title": "Braun FS1000 Mini Tüy Alma Makinesi",
+    "discount": 18,
+    "coupon": ""
+  },
+  "1103": {
+    "target": "https://www.pazarama.com/yeni-mahsul-dogal-katkisiz-domates-kurusu-500-gr-naturel-kurutulmus-p-8683190364385?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.pazarama.com/yeni-mahsul-dogal-katkisiz-domates-kurusu-500-gr-naturel-kurutulmus-p-8683190364385",
+    "store": "PAZARAMA",
+    "title": "Yeni Mahsul Dogal Katkisiz Domates Kurusu 500 Gr Naturel Kurutulmus",
+    "discount": 15,
+    "coupon": ""
+  },
+  "1104": {
+    "target": "https://www.pazarama.com/cig-badem-p-CgBadem01?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.pazarama.com/cig-badem-p-CgBadem01",
+    "store": "PAZARAMA",
+    "title": "Çiğ Badem Adıyaman 500 gr",
+    "discount": 25,
+    "coupon": ""
+  },
   "1352": {
     "target": "https://www.pazarama.com/lenovo-tablet-13-inc-8gb-256gb-gri-0199273487554-p-0199273487554?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.pazarama.com/lenovo-tablet-13-inc-8gb-256gb-gri-0199273487554-p-0199273487554",
@@ -13,14 +45,6 @@
     "store": "N11",
     "title": "Dyson V10 Konical Şarjlı Dikey Süpürge",
     "discount": 10,
-    "coupon": ""
-  },
-  "1350": {
-    "target": "https://www.n11.com/urun/familia-3-katli-bambu-natural-tuvalet-kagidi-40-rulo-44651611?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/familia-3-katli-bambu-natural-tuvalet-kagidi-40-rulo-44651611",
-    "store": "N11",
-    "title": "Familia Plus Natural 40'lı Tuvalet Kağıdı",
-    "discount": 25,
     "coupon": ""
   },
   "1365": {
@@ -2375,51 +2399,19 @@
     "discount": 23,
     "coupon": ""
   },
-  "1101": {
-    "target": "https://www.n11.com/urun/bower-innovations-pure-bluetooth-mikrofonlu-kulak-ustu-kulaklik-1632577?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/bower-innovations-pure-bluetooth-mikrofonlu-kulak-ustu-kulaklik-1632577",
+  "1057": {
+    "target": "https://www.n11.com/urun/kiwi-kad-6820-hava-iyilestirici-ve-rutubet-ev-tipi-nem-alma-cihazi-beyaz-85837663?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/kiwi-kad-6820-hava-iyilestirici-ve-rutubet-ev-tipi-nem-alma-cihazi-beyaz-85837663",
     "store": "N11",
-    "title": "Bower Innovations Pure Bluetooth Mikrofonlu Kulak Üstü Kulaklık",
-    "discount": 17,
-    "coupon": ""
-  },
-  "1095": {
-    "target": "https://www.n11.com/urun/tefal-express-steam-fv2844-2400-w-buharli-utu-35507032?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/tefal-express-steam-fv2844-2400-w-buharli-utu-35507032",
-    "store": "N11",
-    "title": "Tefal Express Steam FV2844 2400 W Buharlı Ütü",
-    "discount": 33,
-    "coupon": ""
-  },
-  "1098": {
-    "target": "https://www.n11.com/urun/adidas-erkek-sweatshirt-ent22-hoody-h57513-001-54315741?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/adidas-erkek-sweatshirt-ent22-hoody-h57513-001-54315741",
-    "store": "N11",
-    "title": "Adidas Erkek Sweatshirt Ent22 Hoody H57513 001",
-    "discount": 30,
-    "coupon": ""
-  },
-  "1104": {
-    "target": "https://www.pazarama.com/cig-badem-p-CgBadem01?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.pazarama.com/cig-badem-p-CgBadem01",
-    "store": "PAZARAMA",
-    "title": "Çiğ Badem Adıyaman 500 gr",
+    "title": "Kiwi KAD 6820 Nem Alma Cihazı",
     "discount": 0,
     "coupon": ""
   },
-  "1103": {
-    "target": "https://www.pazarama.com/yeni-mahsul-dogal-katkisiz-domates-kurusu-500-gr-naturel-kurutulmus-p-8683190364385?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.pazarama.com/yeni-mahsul-dogal-katkisiz-domates-kurusu-500-gr-naturel-kurutulmus-p-8683190364385",
-    "store": "PAZARAMA",
-    "title": "Yeni Mahsul Dogal Katkisiz Domates Kurusu 500 Gr Naturel Kurutulmus",
-    "discount": 0,
-    "coupon": ""
-  },
-  "1074": {
-    "target": "https://www.pazarama.com/braun-fs1000-mini-yuz-tuy-alma-makinesi-pil-ve-temizleme-fircasi-seyahat-boy-kablosuz-kullanim-p-8006530193863?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.pazarama.com/braun-fs1000-mini-yuz-tuy-alma-makinesi-pil-ve-temizleme-fircasi-seyahat-boy-kablosuz-kullanim-p-8006530193863",
-    "store": "PAZARAMA",
-    "title": "Braun FS1000 Mini Tüy Alma Makinesi",
+  "1366": {
+    "target": "https://www.akakce.com/airfryer-aksesuarlari/en-ucuz-tefal-actifry-fritoz-kapak-1500993604-siyah-fzxx-ghxx-fiyati,731825147.html?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.akakce.com/airfryer-aksesuarlari/en-ucuz-tefal-actifry-fritoz-kapak-1500993604-siyah-fzxx-ghxx-fiyati,731825147.html",
+    "store": "AKAKCE_EN_UCUZ",
+    "title": "Tefal Actifry Fritöz Kapak/1500993604/Siyah - FZXX/GHXX",
     "discount": 0,
     "coupon": ""
   }
