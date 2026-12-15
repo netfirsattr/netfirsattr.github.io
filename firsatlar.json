@@ -1,5 +1,47 @@
 [
   {
+    "urun_id": "1703090462",
+    "baslik": "Lenovo Idea Tab Pro Gen 2 ZAHD0618TR 256 GB 13\" Tablet",
+    "magaza": "PAZARAMA",
+    "kategori": "teknoloji",
+    "fiyat": 32340.0,
+    "eski_fiyat": 0.0,
+    "indirim": 14,
+    "url": "https://www.pazarama.com/lenovo-tablet-13-inc-8gb-256gb-gri-0199273487554-p-0199273487554",
+    "img_url": "https://cdn.akakce.com/x/lenovo/lenovo-idea-tab-pro-gen-2-zahd0618tr-256-gb-13.jpg",
+    "son_ts": 1797367097.779824,
+    "kod": "1352",
+    "kategori_ad": "Teknoloji"
+  },
+  {
+    "urun_id": "1479615963",
+    "baslik": "Dyson V10 Konical Şarjlı Dikey Süpürge",
+    "magaza": "N11",
+    "kategori": "teknoloji",
+    "fiyat": 17399.0,
+    "eski_fiyat": 0.0,
+    "indirim": 10,
+    "url": "https://www.n11.com/urun/dyson-v10-cyclone-konical-kablosuz-supurge-126350296",
+    "img_url": "https://cdn.akakce.com/x/dyson/dyson-v10-cyclone-konical-sarjli.jpg",
+    "son_ts": 1797367088.553445,
+    "kod": "1351",
+    "kategori_ad": "Teknoloji"
+  },
+  {
+    "urun_id": "372619392",
+    "baslik": "Familia Plus Natural 40'lı Tuvalet Kağıdı",
+    "magaza": "N11",
+    "kategori": "market_sarf",
+    "fiyat": 299.0,
+    "eski_fiyat": 0.0,
+    "indirim": 25,
+    "url": "https://www.n11.com/urun/familia-3-katli-bambu-natural-tuvalet-kagidi-40-rulo-44651611",
+    "img_url": "https://cdn.akakce.com/x/familia/familia-plus-natural-40-li-tuvalet-kagidi.jpg",
+    "son_ts": 1797367080.3496883,
+    "kod": "1350",
+    "kategori_ad": "Market & Sarf"
+  },
+  {
     "urun_id": "tg_79c16954f68a",
     "baslik": "Paşabahçe 3’lü Dikdörtgen Cam Kase",
     "magaza": "N11",
@@ -70,20 +112,6 @@
     "kategori_ad": "Diğer"
   },
   {
-    "urun_id": "1703090462",
-    "baslik": "Lenovo Idea Tab Pro Gen 2 ZAHD0618TR 256 GB 13\" Tablet",
-    "magaza": "AKAKCE_EN_UCUZ",
-    "kategori": "diger",
-    "fiyat": 30689.0,
-    "eski_fiyat": 0.0,
-    "indirim": 0,
-    "url": "https://www.akakce.com/tablet/en-ucuz-lenovo-idea-tab-pro-gen-2-zahd0618tr-256-gb-13-fiyati,1703090462.html",
-    "img_url": "",
-    "son_ts": 1797366892.695752,
-    "kod": "1304",
-    "kategori_ad": "Diğer"
-  },
-  {
     "urun_id": "n11_155119768",
     "baslik": "Katoys Kutulu Piyanolu Oyun Halısı",
     "magaza": "N11",
@@ -151,20 +179,6 @@
     "img_url": "",
     "son_ts": 1797366839.2640705,
     "kod": "1357",
-    "kategori_ad": "Diğer"
-  },
-  {
-    "urun_id": "372619392",
-    "baslik": "Familia Plus Natural 40'lı Tuvalet Kağıdı",
-    "magaza": "AKAKCE_EN_UCUZ",
-    "kategori": "diger",
-    "fiyat": 299.0,
-    "eski_fiyat": 0.0,
-    "indirim": 0,
-    "url": "https://www.akakce.com/tuvalet-kagidi/en-ucuz-familia-plus-natural-40-li-tuvalet-kagidi-fiyati,372619392.html",
-    "img_url": "",
-    "son_ts": 1797366825.7023182,
-    "kod": "1358",
     "kategori_ad": "Diğer"
   },
   {
@@ -277,20 +291,6 @@
     "img_url": "",
     "son_ts": 1797366750.3445356,
     "kod": "1362",
-    "kategori_ad": "Diğer"
-  },
-  {
-    "urun_id": "1479615963",
-    "baslik": "Dyson V10 Konical Şarjlı Dikey Süpürge",
-    "magaza": "AKAKCE_EN_UCUZ",
-    "kategori": "diger",
-    "fiyat": 17399.0,
-    "eski_fiyat": 0.0,
-    "indirim": 0,
-    "url": "https://www.akakce.com/dikey-supurge/en-ucuz-dyson-v10-cyclone-konical-sarjli-fiyati,1479615963.html",
-    "img_url": "",
-    "son_ts": 1797366738.5393028,
-    "kod": "1329",
     "kategori_ad": "Diğer"
   },
   {
