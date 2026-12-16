@@ -7,6 +7,22 @@
     "discount": 15,
     "coupon": ""
   },
+  "1109": {
+    "target": "https://www.pazarama.com/besni-uzumu-p-DFNuzum01?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.pazarama.com/besni-uzumu-p-DFNuzum01",
+    "store": "PAZARAMA",
+    "title": "Besni üzümü",
+    "discount": 25,
+    "coupon": ""
+  },
+  "1121": {
+    "target": "https://www.pazarama.com/nar-eksisi-p-14725836456415648645?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.pazarama.com/nar-eksisi-p-14725836456415648645",
+    "store": "PAZARAMA",
+    "title": "nar ekşisi",
+    "discount": 25,
+    "coupon": ""
+  },
   "1284": {
     "target": "https://www.n11.com/urun/philips-marathon-9000-serisi-ultimate-xb955010-899-w-toz-torbasiz-elektrikli-supurge-141214490?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.n11.com/urun/philips-marathon-9000-serisi-ultimate-xb955010-899-w-toz-torbasiz-elektrikli-supurge-141214490",
@@ -2381,38 +2397,6 @@
     "store": "N11",
     "title": "Rowenta Hy9430 Maestria For You Entegre Ekran Ve 6 Başlıklı 1800 Watt Öze Kurutma Makinesi",
     "discount": 60,
-    "coupon": ""
-  },
-  "1113": {
-    "target": "https://www.n11.com/urun/madame-coco-chapele-cift-kisilik-100-pamuk-ranforce-baskili-nevresim-seti-mavi-8684427360804-cok-renkli-140694631?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/madame-coco-chapele-cift-kisilik-100-pamuk-ranforce-baskili-nevresim-seti-mavi-8684427360804-cok-renkli-140694631",
-    "store": "N11",
-    "title": "Madame Coco Chapele Çift Kişilik %100 Pamuk Ranforce Baskılı Nevresim Seti - Mavi 8684427360804 Çok Renkli",
-    "discount": 30,
-    "coupon": ""
-  },
-  "1097": {
-    "target": "https://www.n11.com/urun/anatomik-soft-flex-tabanlik-super-avantaj-paketi-5li-seri-36-45-36-155444304?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/anatomik-soft-flex-tabanlik-super-avantaj-paketi-5li-seri-36-45-36-155444304",
-    "store": "N11",
-    "title": "Anatomik Soft Flex Tabanlık Süper Avantaj Paketi 5'li Seri 36-45 36",
-    "discount": 60,
-    "coupon": ""
-  },
-  "1121": {
-    "target": "https://www.pazarama.com/nar-eksisi-p-14725836456415648645?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.pazarama.com/nar-eksisi-p-14725836456415648645",
-    "store": "PAZARAMA",
-    "title": "nar ekşisi",
-    "discount": 25,
-    "coupon": ""
-  },
-  "1109": {
-    "target": "https://www.pazarama.com/besni-uzumu-p-DFNuzum01?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.pazarama.com/besni-uzumu-p-DFNuzum01",
-    "store": "PAZARAMA",
-    "title": "Besni üzümü",
-    "discount": 25,
     "coupon": ""
   }
 }
