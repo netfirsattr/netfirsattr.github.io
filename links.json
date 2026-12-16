@@ -1,26 +1,34 @@
 {
-  "1374": {
-    "target": "https://www.amazon.com.tr/dp/B09B31Z3GG?tag=netfirsattr-21&ascsubtag=__SRC___1374",
-    "raw": "https://www.amazon.com.tr/dp/B09B31Z3GG",
-    "store": "AMAZON",
-    "title": "Asus ROG Strix OLED XG27AQDMESZ 26.5\" 0.03 ms 2K Pivot 240 Hz OLED Oyuncu Monitörü",
-    "discount": 12,
-    "coupon": ""
-  },
-  "1055": {
-    "target": "https://www.amazon.com.tr/dp/B09QCZB2YC?tag=netfirsattr-21&ascsubtag=__SRC___1055",
-    "raw": "https://www.amazon.com.tr/dp/B09QCZB2YC",
-    "store": "AMAZON",
-    "title": "Hawk Gaming Chair Fab V4 Siyah Kumaş Oyuncu Koltuğu",
-    "discount": 50,
-    "coupon": ""
-  },
   "1373": {
     "target": "https://www.hepsiburada.com/asus-rog-strix-xg27aqdmes-27-qd-oled-2560x1440-0-03ms-240hz-200cd-dp-hdmi-3-yil-garanti-p-HBCV0000D1Y37A?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.hepsiburada.com/asus-rog-strix-xg27aqdmes-27-qd-oled-2560x1440-0-03ms-240hz-200cd-dp-hdmi-3-yil-garanti-p-HBCV0000D1Y37A",
     "store": "HEPSIBURADA",
     "title": "Asus ROG Strix OLED XG27AQDMES 27\" 0.03 ms 2K Pivot 240 Hz OLED Oyuncu Monitörü",
     "discount": 12,
+    "coupon": ""
+  },
+  "1367": {
+    "target": "https://www.n11.com/urun/tcl-65c7l-65-165-ekran-uydu-alicili-smart-4k-sqd-miniled-google-tv-130022729?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/tcl-65c7l-65-165-ekran-uydu-alicili-smart-4k-sqd-miniled-google-tv-130022729",
+    "store": "N11",
+    "title": "TCL 65C7L 4K Ultra HD 65\" 165 Ekran Uydu Alıcılı Google Smart SQD Mini LED TV",
+    "discount": 13,
+    "coupon": ""
+  },
+  "1284": {
+    "target": "https://www.n11.com/urun/philips-marathon-9000-serisi-ultimate-xb955010-899-w-toz-torbasiz-elektrikli-supurge-141214490?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/philips-marathon-9000-serisi-ultimate-xb955010-899-w-toz-torbasiz-elektrikli-supurge-141214490",
+    "store": "N11",
+    "title": "Philips Marathon Ultimate XB9550/10 899 W Toz Torbasız Elektrikli Süpürge",
+    "discount": 13,
+    "coupon": ""
+  },
+  "1375": {
+    "target": "https://www.n11.com/urun/dyson-v12-detect-slim-absolute-545-w-akulu-elektrikli-supurge-137371800?magaza=saraticaret21&renk=gri-sari&utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/dyson-v12-detect-slim-absolute-545-w-akulu-elektrikli-supurge-137371800?magaza=saraticaret21&renk=gri-sari",
+    "store": "N11",
+    "title": "",
+    "discount": 0,
     "coupon": ""
   },
   "1012": {
@@ -55,20 +63,20 @@
     "discount": 20,
     "coupon": ""
   },
-  "1085": {
-    "target": "https://www.hepsiburada.com/casper-nirvana-a80-1342-bv00x-v-s-intel-core-i5-13420h-16gb-500gb-ssd-freedos-23-8-all-in-one-bilgisayar-p-HBCV00007AW2FM?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.hepsiburada.com/casper-nirvana-a80-1342-bv00x-v-s-intel-core-i5-13420h-16gb-500gb-ssd-freedos-23-8-all-in-one-bilgisayar-p-HBCV00007AW2FM",
-    "store": "HEPSIBURADA",
-    "title": "Casper Nirvana A80.1342-BV00X-V-S Intel Core i5 13420H 16GB 500GB SSD Freedos 23.8\" All In One Bilgisayar",
-    "discount": 50,
-    "coupon": ""
-  },
   "1022": {
     "target": "https://www.amazon.com.tr/dp/B0F4QN67XW?tag=netfirsattr-21&ascsubtag=__SRC___1022",
     "raw": "https://www.amazon.com.tr/dp/B0F4QN67XW",
     "store": "AMAZON",
     "title": "Tommy Hilfiger TJM ESSENTIAL JACKET EXT Erkek Diğer Ceketler Dark Night Navy L",
     "discount": 41,
+    "coupon": ""
+  },
+  "1085": {
+    "target": "https://www.hepsiburada.com/casper-nirvana-a80-1342-bv00x-v-s-intel-core-i5-13420h-16gb-500gb-ssd-freedos-23-8-all-in-one-bilgisayar-p-HBCV00007AW2FM?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.hepsiburada.com/casper-nirvana-a80-1342-bv00x-v-s-intel-core-i5-13420h-16gb-500gb-ssd-freedos-23-8-all-in-one-bilgisayar-p-HBCV00007AW2FM",
+    "store": "HEPSIBURADA",
+    "title": "Casper Nirvana A80.1342-BV00X-V-S Intel Core i5 13420H 16GB 500GB SSD Freedos 23.8\" All In One Bilgisayar",
+    "discount": 50,
     "coupon": ""
   },
   "1004": {
@@ -79,20 +87,20 @@
     "discount": 20,
     "coupon": ""
   },
-  "1009": {
-    "target": "https://www.trendyol.com/shell/helix-hx8-5w-30-sentetik-motor-yagi-4l-p-36979513?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.trendyol.com/shell/helix-hx8-5w-30-sentetik-motor-yagi-4l-p-36979513",
-    "store": "TRENDYOL",
-    "title": "Ücretsiz yağ değişimi (Shell istasyonlar)",
-    "discount": 15,
-    "coupon": ""
-  },
   "1001": {
     "target": "https://www.amazon.com.tr/dp/B0DFHKSLLP?tag=netfirsattr-21&ascsubtag=__SRC___1001",
     "raw": "https://www.amazon.com.tr/dp/B0DFHKSLLP",
     "store": "AMAZON",
     "title": "L'OR Advent Takvimi 2026 Nespresso Uyumlu Alüminyum Kapsül Kahve 24 Adet",
     "discount": 32,
+    "coupon": ""
+  },
+  "1009": {
+    "target": "https://www.trendyol.com/shell/helix-hx8-5w-30-sentetik-motor-yagi-4l-p-36979513?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.trendyol.com/shell/helix-hx8-5w-30-sentetik-motor-yagi-4l-p-36979513",
+    "store": "TRENDYOL",
+    "title": "Ücretsiz yağ değişimi (Shell istasyonlar)",
+    "discount": 15,
     "coupon": ""
   },
   "1007": {
@@ -119,20 +127,20 @@
     "discount": 20,
     "coupon": ""
   },
-  "1044": {
-    "target": "https://www.trendyol.com/the-touch-by-seda-altin/sandalwood-reed-diffuser-cubuklu-oda-kokusu-110-ml-p-1221322584?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.trendyol.com/the-touch-by-seda-altin/sandalwood-reed-diffuser-cubuklu-oda-kokusu-110-ml-p-1221322584",
-    "store": "TRENDYOL",
-    "title": "The Touch By Seda Altın Sandalwood Reed Diffuser - Çubuklu Oda Kokusu 110 ML",
-    "discount": 50,
-    "coupon": ""
-  },
   "1021": {
     "target": "https://www.trendyol.com/apple/iphone-18-pro-256gb-burgundy-p-1198082308?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.trendyol.com/apple/iphone-18-pro-256gb-burgundy-p-1198082308",
     "store": "TRENDYOL",
     "title": "Apple iPhone 18 Pro 256GB Burgundy",
     "discount": 20,
+    "coupon": ""
+  },
+  "1044": {
+    "target": "https://www.trendyol.com/the-touch-by-seda-altin/sandalwood-reed-diffuser-cubuklu-oda-kokusu-110-ml-p-1221322584?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.trendyol.com/the-touch-by-seda-altin/sandalwood-reed-diffuser-cubuklu-oda-kokusu-110-ml-p-1221322584",
+    "store": "TRENDYOL",
+    "title": "The Touch By Seda Altın Sandalwood Reed Diffuser - Çubuklu Oda Kokusu 110 ML",
+    "discount": 50,
     "coupon": ""
   },
   "1020": {
@@ -143,20 +151,20 @@
     "discount": 20,
     "coupon": ""
   },
-  "1370": {
-    "target": "https://www.trendyol.com/msi/mag-274qf-x24-27-240hz-0-5ms-2k-freesync-wqhd-flat-rapid-ips-premium-gaming-oyuncu-monitor-p-1077166194?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.trendyol.com/msi/mag-274qf-x24-27-240hz-0-5ms-2k-freesync-wqhd-flat-rapid-ips-premium-gaming-oyuncu-monitor-p-1077166194",
-    "store": "TRENDYOL",
-    "title": "MSI MAG 274QF X24 27\" 0.5 ms 2K IPS 240 Hz Oyuncu Monitörü",
-    "discount": 27,
-    "coupon": ""
-  },
   "1088": {
     "target": "https://www.hepsiburada.com/hp-653-black-siyah-kartus-3ym75ae-p-HBV000018JGZT?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.hepsiburada.com/hp-653-black-siyah-kartus-3ym75ae-p-HBV000018JGZT",
     "store": "HEPSIBURADA",
     "title": "HP 653 Black Siyah Kartuş 3YM75AE",
     "discount": 50,
+    "coupon": ""
+  },
+  "1370": {
+    "target": "https://www.trendyol.com/msi/mag-274qf-x24-27-240hz-0-5ms-2k-freesync-wqhd-flat-rapid-ips-premium-gaming-oyuncu-monitor-p-1077166194?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.trendyol.com/msi/mag-274qf-x24-27-240hz-0-5ms-2k-freesync-wqhd-flat-rapid-ips-premium-gaming-oyuncu-monitor-p-1077166194",
+    "store": "TRENDYOL",
+    "title": "MSI MAG 274QF X24 27\" 0.5 ms 2K IPS 240 Hz Oyuncu Monitörü",
+    "discount": 27,
     "coupon": ""
   },
   "1017": {
@@ -223,6 +231,30 @@
     "discount": 23,
     "coupon": ""
   },
+  "1136": {
+    "target": "https://www.n11.com/urun/pasabahce-sahra-surahi-su-takimi-7-parca-96396-70353251?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/pasabahce-sahra-surahi-su-takimi-7-parca-96396-70353251",
+    "store": "N11",
+    "title": "Paşabahçe Sahra Sürahi Su Takımı 7 Parça 96396",
+    "discount": 50,
+    "coupon": ""
+  },
+  "1374": {
+    "target": "https://www.amazon.com.tr/dp/B09B31Z3GG?tag=netfirsattr-21&ascsubtag=__SRC___1374",
+    "raw": "https://www.amazon.com.tr/dp/B09B31Z3GG",
+    "store": "AMAZON",
+    "title": "Asus ROG Strix OLED XG27AQDMESZ 26.5\" 0.03 ms 2K Pivot 240 Hz OLED Oyuncu Monitörü",
+    "discount": 12,
+    "coupon": ""
+  },
+  "1055": {
+    "target": "https://www.amazon.com.tr/dp/B09QCZB2YC?tag=netfirsattr-21&ascsubtag=__SRC___1055",
+    "raw": "https://www.amazon.com.tr/dp/B09QCZB2YC",
+    "store": "AMAZON",
+    "title": "Hawk Gaming Chair Fab V4 Siyah Kumaş Oyuncu Koltuğu",
+    "discount": 50,
+    "coupon": ""
+  },
   "1130": {
     "target": "https://www.pazarama.com/sc-1-multi-up-p-4054278999159?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.pazarama.com/sc-1-multi-up-p-4054278999159",
@@ -245,14 +277,6 @@
     "store": "N11",
     "title": "iFFALCON 55U75A 4K Ultra HD 55\" 140 Ekran Uydu Alıcılı Google Smart QLED TV",
     "discount": 41,
-    "coupon": ""
-  },
-  "1284": {
-    "target": "https://www.n11.com/urun/philips-marathon-9000-serisi-ultimate-xb955010-899-w-toz-torbasiz-elektrikli-supurge-141214490?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/philips-marathon-9000-serisi-ultimate-xb955010-899-w-toz-torbasiz-elektrikli-supurge-141214490",
-    "store": "N11",
-    "title": "Philips Marathon Ultimate XB9550/10 899 W Toz Torbasız Elektrikli Süpürge",
-    "discount": 13,
     "coupon": ""
   },
   "1159": {
@@ -285,14 +309,6 @@
     "store": "AMAZON",
     "title": "NextStar YE-65IDWG11 4K Ultra HD 65\" 165 Ekran Uydu Alıcılı Google Smart Mini LED TV",
     "discount": 12,
-    "coupon": ""
-  },
-  "1367": {
-    "target": "https://www.n11.com/urun/tcl-65c7l-65-165-ekran-uydu-alicili-smart-4k-sqd-miniled-google-tv-130022729?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/tcl-65c7l-65-165-ekran-uydu-alicili-smart-4k-sqd-miniled-google-tv-130022729",
-    "store": "N11",
-    "title": "TCL 65C7L 4K Ultra HD 65\" 165 Ekran Uydu Alıcılı Google Smart SQD Mini LED TV",
-    "discount": 15,
     "coupon": ""
   },
   "1109": {
@@ -2389,7 +2405,7 @@
     "store": "N11",
     "title": "Şımart Teknoloji E27 9W 16 Milyon Renk Akıllı Bluetooth Ampul",
     "discount": 33,
-    "coupon": "🎟️ 200 TL Kupon İndirimi"
+    "coupon": ""
   },
   "1094": {
     "target": "https://www.n11.com/urun/72-parca-manyetik-yapi-bloklari-egitici-miknatisli-insa-oyuncagi-154363579?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
@@ -2397,14 +2413,6 @@
     "store": "N11",
     "title": "Parça Manyetik Yapı Blokları Eğitici Mıknatıslı İnşa Oyuncağı",
     "discount": 60,
-    "coupon": ""
-  },
-  "1136": {
-    "target": "https://www.n11.com/urun/pasabahce-sahra-surahi-su-takimi-7-parca-96396-70353251?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/pasabahce-sahra-surahi-su-takimi-7-parca-96396-70353251",
-    "store": "N11",
-    "title": "Paşabahçe Sahra Sürahi Su Takımı 7 Parça 96396",
-    "discount": 50,
     "coupon": ""
   }
 }
