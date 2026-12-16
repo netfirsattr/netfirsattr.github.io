@@ -7,6 +7,14 @@
     "discount": 41,
     "coupon": ""
   },
+  "1372": {
+    "target": "https://www.amazon.com.tr/dp/B0FJ1F5QZM?tag=netfirsattr-21&ascsubtag=__SRC___1372",
+    "raw": "https://www.amazon.com.tr/dp/B0FJ1F5QZM",
+    "store": "AMAZON",
+    "title": "DJI Neo 2 Fly More Combo RC-N3 Kumandalı Drone",
+    "discount": 24,
+    "coupon": ""
+  },
   "1284": {
     "target": "https://www.n11.com/urun/philips-marathon-9000-serisi-ultimate-xb955010-899-w-toz-torbasiz-elektrikli-supurge-141214490?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.n11.com/urun/philips-marathon-9000-serisi-ultimate-xb955010-899-w-toz-torbasiz-elektrikli-supurge-141214490",
@@ -2388,14 +2396,6 @@
     "raw": "https://www.pazarama.com/sc-1-multi-up-p-4054278999159",
     "store": "PAZARAMA",
     "title": "Karcher SC 1 Multi Mop Buharlı Temizleyici",
-    "discount": 29,
-    "coupon": ""
-  },
-  "1117": {
-    "target": "https://www.n11.com/urun/munchkin-tiklama-kilitli-uclu-alistirma-bardagi-6-ay-207-ml-mavi-4973650?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/munchkin-tiklama-kilitli-uclu-alistirma-bardagi-6-ay-207-ml-mavi-4973650",
-    "store": "N11",
-    "title": "Munchkin Tıklama Kilitli Uçlu Alıştırma Bardağı 6+ Ay 207 ML Mavi",
     "discount": 29,
     "coupon": ""
   }
