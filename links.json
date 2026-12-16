@@ -23,6 +23,22 @@
     "discount": 13,
     "coupon": ""
   },
+  "1094": {
+    "target": "https://www.n11.com/urun/72-parca-manyetik-yapi-bloklari-egitici-miknatisli-insa-oyuncagi-154363579?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/72-parca-manyetik-yapi-bloklari-egitici-miknatisli-insa-oyuncagi-154363579",
+    "store": "N11",
+    "title": "Parça Manyetik Yapı Blokları Eğitici Mıknatıslı İnşa Oyuncağı",
+    "discount": 60,
+    "coupon": ""
+  },
+  "1138": {
+    "target": "https://sl.n11.com/n/vDCOXhv?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://sl.n11.com/n/vDCOXhv",
+    "store": "N11",
+    "title": "Şımart Teknoloji E27 9W 16 Milyon Renk Akıllı Bluetooth Ampul",
+    "discount": 33,
+    "coupon": "🎟️ 200 TL Kupon İndirimi"
+  },
   "1375": {
     "target": "https://www.n11.com/urun/dyson-v12-detect-slim-absolute-545-w-akulu-elektrikli-supurge-137371800?magaza=saraticaret21&renk=gri-sari&utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.n11.com/urun/dyson-v12-detect-slim-absolute-545-w-akulu-elektrikli-supurge-137371800?magaza=saraticaret21&renk=gri-sari",
@@ -2383,36 +2399,12 @@
     "discount": 20,
     "coupon": ""
   },
-  "1123": {
-    "target": "https://www.n11.com/urun/bic-flex-5-tiras-bicagi-yedek-tiras-bicagi-6li-canta-3040173?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/bic-flex-5-tiras-bicagi-yedek-tiras-bicagi-6li-canta-3040173",
-    "store": "N11",
-    "title": "Bic Flex 5 Tıraş Bıçağı + Yedek Tıraş Bıçağı 6'lı + Çanta",
-    "discount": 45,
-    "coupon": ""
-  },
   "1137": {
     "target": "https://www.n11.com/urun/vfit-v-fit-flat-kosu-bandi-34-x-79-cm-minimal-yuruyus-bandi-uzaktan-kumandali-egimli-139522674?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.n11.com/urun/vfit-v-fit-flat-kosu-bandi-34-x-79-cm-minimal-yuruyus-bandi-uzaktan-kumandali-egimli-139522674",
     "store": "N11",
     "title": "VFİT V-Fit Flat Koşu Bandı 34 x 79 CM Minimal Yürüyüş Bandı Uzaktan Kumandalı & Eğimli",
     "discount": 62,
-    "coupon": ""
-  },
-  "1138": {
-    "target": "https://sl.n11.com/n/vDCOXhv?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://sl.n11.com/n/vDCOXhv",
-    "store": "N11",
-    "title": "Şımart Teknoloji E27 9W 16 Milyon Renk Akıllı Bluetooth Ampul",
-    "discount": 33,
-    "coupon": ""
-  },
-  "1094": {
-    "target": "https://www.n11.com/urun/72-parca-manyetik-yapi-bloklari-egitici-miknatisli-insa-oyuncagi-154363579?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/72-parca-manyetik-yapi-bloklari-egitici-miknatisli-insa-oyuncagi-154363579",
-    "store": "N11",
-    "title": "Parça Manyetik Yapı Blokları Eğitici Mıknatıslı İnşa Oyuncağı",
-    "discount": 60,
     "coupon": ""
   }
 }
