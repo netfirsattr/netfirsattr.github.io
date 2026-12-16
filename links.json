@@ -1,4 +1,20 @@
 {
+  "1374": {
+    "target": "https://www.amazon.com.tr/dp/B09B31Z3GG?tag=netfirsattr-21&ascsubtag=__SRC___1374",
+    "raw": "https://www.amazon.com.tr/dp/B09B31Z3GG",
+    "store": "AMAZON",
+    "title": "Asus ROG Strix OLED XG27AQDMESZ 26.5\" 0.03 ms 2K Pivot 240 Hz OLED Oyuncu Monitörü",
+    "discount": 12,
+    "coupon": ""
+  },
+  "1373": {
+    "target": "https://www.hepsiburada.com/asus-rog-strix-xg27aqdmes-27-qd-oled-2560x1440-0-03ms-240hz-200cd-dp-hdmi-3-yil-garanti-p-HBCV0000D1Y37A?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.hepsiburada.com/asus-rog-strix-xg27aqdmes-27-qd-oled-2560x1440-0-03ms-240hz-200cd-dp-hdmi-3-yil-garanti-p-HBCV0000D1Y37A",
+    "store": "HEPSIBURADA",
+    "title": "Asus ROG Strix OLED XG27AQDMES 27\" 0.03 ms 2K Pivot 240 Hz OLED Oyuncu Monitörü",
+    "discount": 12,
+    "coupon": ""
+  },
   "1012": {
     "target": "https://www.trendyol.com/gloceans-feel-the-glow/peptide-complex-keratin-sac-dokulmesine-karsi-saglikli-sac-uzatan-onarici-besleyici-sampuan-p-1057332988?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.trendyol.com/gloceans-feel-the-glow/peptide-complex-keratin-sac-dokulmesine-karsi-saglikli-sac-uzatan-onarici-besleyici-sampuan-p-1057332988",
@@ -197,14 +213,6 @@
     "store": "TEKNOSA",
     "title": "TP-Link Archer BE230 5 Port 3600 Mbps Router",
     "discount": 23,
-    "coupon": ""
-  },
-  "1373": {
-    "target": "https://www.hepsiburada.com/asus-rog-strix-xg27aqdmes-27-qd-oled-2560x1440-0-03ms-240hz-200cd-dp-hdmi-3-yil-garanti-p-HBCV0000D1Y37A?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.hepsiburada.com/asus-rog-strix-xg27aqdmes-27-qd-oled-2560x1440-0-03ms-240hz-200cd-dp-hdmi-3-yil-garanti-p-HBCV0000D1Y37A",
-    "store": "HEPSIBURADA",
-    "title": "Asus ROG Strix OLED XG27AQDMES 27\" 0.03 ms 2K Pivot 240 Hz OLED Oyuncu Monitörü",
-    "discount": 12,
     "coupon": ""
   },
   "1130": {
