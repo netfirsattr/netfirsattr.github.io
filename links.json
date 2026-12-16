@@ -1,4 +1,12 @@
 {
+  "1368": {
+    "target": "https://www.amazon.com.tr/dp/B0FXV1WZ1Z?tag=netfirsattr-21&ascsubtag=__SRC___1368",
+    "raw": "https://www.amazon.com.tr/dp/B0FXV1WZ1Z",
+    "store": "AMAZON",
+    "title": "NextStar YE-65IDWG11 4K Ultra HD 65\" 165 Ekran Uydu Alıcılı Google Smart Mini LED TV",
+    "discount": 12,
+    "coupon": ""
+  },
   "1367": {
     "target": "https://www.n11.com/urun/tcl-65c7l-65-165-ekran-uydu-alicili-smart-4k-sqd-miniled-google-tv-130022729?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.n11.com/urun/tcl-65c7l-65-165-ekran-uydu-alicili-smart-4k-sqd-miniled-google-tv-130022729",
@@ -2389,14 +2397,6 @@
     "store": "N11",
     "title": "Chakra Limited Edition Çubuklu Oda Kokusu 525 Ml Soft Linen",
     "discount": 50,
-    "coupon": ""
-  },
-  "1114": {
-    "target": "https://www.n11.com/urun/rowenta-hy9430-maestria-for-you-entegre-ekran-ve-6-baslikli-1800-watt-oze-kurutma-makinesi-123880837?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/rowenta-hy9430-maestria-for-you-entegre-ekran-ve-6-baslikli-1800-watt-oze-kurutma-makinesi-123880837",
-    "store": "N11",
-    "title": "Rowenta Hy9430 Maestria For You Entegre Ekran Ve 6 Başlıklı 1800 Watt Öze Kurutma Makinesi",
-    "discount": 60,
     "coupon": ""
   }
 }
