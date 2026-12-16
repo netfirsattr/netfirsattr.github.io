@@ -1,18 +1,26 @@
 {
-  "1370": {
-    "target": "https://www.trendyol.com/msi/mag-274qf-x24-27-240hz-0-5ms-2k-freesync-wqhd-flat-rapid-ips-premium-gaming-oyuncu-monitor-p-1077166194?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.trendyol.com/msi/mag-274qf-x24-27-240hz-0-5ms-2k-freesync-wqhd-flat-rapid-ips-premium-gaming-oyuncu-monitor-p-1077166194",
-    "store": "TRENDYOL",
-    "title": "MSI MAG 274QF X24 27\" 0.5 ms 2K IPS 240 Hz Oyuncu Monitörü",
-    "discount": 27,
-    "coupon": ""
-  },
   "1369": {
     "target": "https://www.n11.com/urun/iffalcon-55u75a-55-4k-qled-google-tv-129887739?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.n11.com/urun/iffalcon-55u75a-55-4k-qled-google-tv-129887739",
     "store": "N11",
     "title": "iFFALCON 55U75A 4K Ultra HD 55\" 140 Ekran Uydu Alıcılı Google Smart QLED TV",
     "discount": 41,
+    "coupon": ""
+  },
+  "1371": {
+    "target": "https://www.n11.com/urun/sge-teknoloji-16-led-2-renk-5-modlu-beyaz-ve-gun-isigi-hareket-sensorlu-type-c-girisli-led-lamba-44150241?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/sge-teknoloji-16-led-2-renk-5-modlu-beyaz-ve-gun-isigi-hareket-sensorlu-type-c-girisli-led-lamba-44150241",
+    "store": "N11",
+    "title": "Sge Teknoloji 16 Led 2 Renk 5 Modlu Beyaz Ve Gün Işığı Hareket Sensörlü Type-c Girişli Led Lamba",
+    "discount": 15,
+    "coupon": ""
+  },
+  "1370": {
+    "target": "https://www.trendyol.com/msi/mag-274qf-x24-27-240hz-0-5ms-2k-freesync-wqhd-flat-rapid-ips-premium-gaming-oyuncu-monitor-p-1077166194?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.trendyol.com/msi/mag-274qf-x24-27-240hz-0-5ms-2k-freesync-wqhd-flat-rapid-ips-premium-gaming-oyuncu-monitor-p-1077166194",
+    "store": "TRENDYOL",
+    "title": "MSI MAG 274QF X24 27\" 0.5 ms 2K IPS 240 Hz Oyuncu Monitörü",
+    "discount": 27,
     "coupon": ""
   },
   "1368": {
@@ -2389,14 +2397,6 @@
     "store": "N11",
     "title": "Munchkin Tıklama Kilitli Uçlu Alıştırma Bardağı 6+ Ay 207 ML Mavi",
     "discount": 29,
-    "coupon": ""
-  },
-  "1118": {
-    "target": "https://www.n11.com/urun/monoko-beyaz-ayakli-calisma-sandalyesi-bej-117314022?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/monoko-beyaz-ayakli-calisma-sandalyesi-bej-117314022",
-    "store": "N11",
-    "title": "Monoko Beyaz Ayaklı Çalışma Sandalyesi Bej",
-    "discount": 27,
     "coupon": ""
   }
 }
