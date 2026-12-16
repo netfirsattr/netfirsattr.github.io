@@ -7,6 +7,14 @@
     "discount": 12,
     "coupon": ""
   },
+  "1130": {
+    "target": "https://www.pazarama.com/sc-1-multi-up-p-4054278999159?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.pazarama.com/sc-1-multi-up-p-4054278999159",
+    "store": "PAZARAMA",
+    "title": "Karcher SC 1 Multi Mop Buharlı Temizleyici",
+    "discount": 29,
+    "coupon": ""
+  },
   "1372": {
     "target": "https://www.amazon.com.tr/dp/B0FJ1F5QZM?tag=netfirsattr-21&ascsubtag=__SRC___1372",
     "raw": "https://www.amazon.com.tr/dp/B0FJ1F5QZM",
@@ -2389,22 +2397,6 @@
     "store": "TEKNOSA",
     "title": "TP-Link Archer BE230 5 Port 3600 Mbps Router",
     "discount": 23,
-    "coupon": ""
-  },
-  "1134": {
-    "target": "https://www.amazon.com.tr/dp/B0FR452976?tag=netfirsattr-21&ascsubtag=__SRC___1134",
-    "raw": "https://www.amazon.com.tr/dp/B0FR452976",
-    "store": "AMAZON",
-    "title": "Dyson Purifier Hot+Cool™ HP2 De-NOx Isıtıcı Özellikli Hava Temizleyici (Beyaz/Altın)",
-    "discount": 12,
-    "coupon": ""
-  },
-  "1130": {
-    "target": "https://www.pazarama.com/sc-1-multi-up-p-4054278999159?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.pazarama.com/sc-1-multi-up-p-4054278999159",
-    "store": "PAZARAMA",
-    "title": "Karcher SC 1 Multi Mop Buharlı Temizleyici",
-    "discount": 29,
     "coupon": ""
   }
 }
