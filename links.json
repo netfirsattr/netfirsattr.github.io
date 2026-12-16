@@ -7,6 +7,14 @@
     "discount": 12,
     "coupon": ""
   },
+  "1055": {
+    "target": "https://www.amazon.com.tr/dp/B09QCZB2YC?tag=netfirsattr-21&ascsubtag=__SRC___1055",
+    "raw": "https://www.amazon.com.tr/dp/B09QCZB2YC",
+    "store": "AMAZON",
+    "title": "Hawk Gaming Chair Fab V4 Siyah Kumaş Oyuncu Koltuğu",
+    "discount": 50,
+    "coupon": ""
+  },
   "1373": {
     "target": "https://www.hepsiburada.com/asus-rog-strix-xg27aqdmes-27-qd-oled-2560x1440-0-03ms-240hz-200cd-dp-hdmi-3-yil-garanti-p-HBCV0000D1Y37A?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.hepsiburada.com/asus-rog-strix-xg27aqdmes-27-qd-oled-2560x1440-0-03ms-240hz-200cd-dp-hdmi-3-yil-garanti-p-HBCV0000D1Y37A",
@@ -2396,14 +2404,6 @@
     "raw": "https://www.n11.com/urun/pasabahce-sahra-surahi-su-takimi-7-parca-96396-70353251",
     "store": "N11",
     "title": "Paşabahçe Sahra Sürahi Su Takımı 7 Parça 96396",
-    "discount": 50,
-    "coupon": ""
-  },
-  "1055": {
-    "target": "https://www.amazon.com.tr/dp/B09QCZB2YC?tag=netfirsattr-21&ascsubtag=__SRC___1055",
-    "raw": "https://www.amazon.com.tr/dp/B09QCZB2YC",
-    "store": "AMAZON",
-    "title": "Hawk Gaming Chair Fab V4 Siyah Kumaş Oyuncu Koltuğu",
     "discount": 50,
     "coupon": ""
   }
