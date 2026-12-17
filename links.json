@@ -15,6 +15,14 @@
     "discount": 15,
     "coupon": ""
   },
+  "1147": {
+    "target": "https://www.n11.com/urun/fen-toys-3742-lola-nin-tatil-evi-37513336?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/fen-toys-3742-lola-nin-tatil-evi-37513336",
+    "store": "N11",
+    "title": "Fen Toys 3742 Lola' nın Tatil Evi",
+    "discount": 25,
+    "coupon": ""
+  },
   "1382": {
     "target": "https://www.idefix.com/fox-fitness-target-90s-motorlu-masajli-kosu-bandi-p-13973905?vendorId=10908&utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.idefix.com/fox-fitness-target-90s-motorlu-masajli-kosu-bandi-p-13973905?vendorId=10908",
@@ -2389,22 +2397,6 @@
     "store": "N11",
     "title": "Magly Manyetik Yapı Blokları New Year Edition 58 Parça Yılbaşı Özel Seti",
     "discount": 20,
-    "coupon": ""
-  },
-  "1153": {
-    "target": "https://www.pazarama.com/karaca-new-year-yilbasi-grace-kupa-340-ml-p-8683650420873?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.pazarama.com/karaca-new-year-yilbasi-grace-kupa-340-ml-p-8683650420873",
-    "store": "PAZARAMA",
-    "title": "Karaca New Year Yılbaşı Grace Kupa 340 ml",
-    "discount": 10,
-    "coupon": ""
-  },
-  "1147": {
-    "target": "https://www.n11.com/urun/fen-toys-3742-lola-nin-tatil-evi-37513336?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/fen-toys-3742-lola-nin-tatil-evi-37513336",
-    "store": "N11",
-    "title": "Fen Toys 3742 Lola' nın Tatil Evi",
-    "discount": 25,
     "coupon": ""
   }
 }
