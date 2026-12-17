@@ -1,4 +1,28 @@
 {
+  "1382": {
+    "target": "https://www.idefix.com/fox-fitness-target-90s-motorlu-masajli-kosu-bandi-p-13973905?vendorId=10908&utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.idefix.com/fox-fitness-target-90s-motorlu-masajli-kosu-bandi-p-13973905?vendorId=10908",
+    "store": "IDEFIX",
+    "title": "Fox Fitness Target 90S Masajlı Katlanabilir Koşu Bandı",
+    "discount": 29,
+    "coupon": ""
+  },
+  "1381": {
+    "target": "https://www.pttavm.com/marmarabirlik-gold-dogal-salamura-261-290-kb-m-siyah-zeytin-teneke-800-g-p-175111371?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.pttavm.com/marmarabirlik-gold-dogal-salamura-261-290-kb-m-siyah-zeytin-teneke-800-g-p-175111371",
+    "store": "PTTAVM",
+    "title": "Marmara Birlik Xl Gold Salamura Siyah Zeytin 201-230 800 Gr Teneke",
+    "discount": 23,
+    "coupon": ""
+  },
+  "1380": {
+    "target": "https://www.pttavm.com/samsung-galaxy-s22-128gb-siyah-p-2017841905?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.pttavm.com/samsung-galaxy-s22-128gb-siyah-p-2017841905",
+    "store": "PTTAVM",
+    "title": "Samsung Galaxy S22 5G 128 GB 8 GB Ram Siyah",
+    "discount": 48,
+    "coupon": ""
+  },
   "1377": {
     "target": "https://www.pazarama.com/minisan-dp1200-infrared-elektrikli-soba-isitici-ffre4fre4fr4frt4tfg4-p-ffre4fre4fr4frt4tfg4?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.pazarama.com/minisan-dp1200-infrared-elektrikli-soba-isitici-ffre4fre4fr4frt4tfg4-p-ffre4fre4fr4frt4tfg4",
@@ -2375,28 +2399,12 @@
     "discount": 13,
     "coupon": ""
   },
-  "1143": {
-    "target": "https://www.n11.com/urun/fegel-fg-780-sicak-soguk-terapi-6-baslikli-type-c-sarjli-profesyonel-masaj-tabancasi-110238869?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/fegel-fg-780-sicak-soguk-terapi-6-baslikli-type-c-sarjli-profesyonel-masaj-tabancasi-110238869",
-    "store": "N11",
-    "title": "Fegel FG-780 Sıcak-Soğuk Terapi 6 Başlıklı Type-C Şarjlı Profesyonel Masaj Tabancası",
-    "discount": 11,
-    "coupon": ""
-  },
   "1099": {
     "target": "https://www.n11.com/urun/opalescence-cool-mint-beyazlatici-100-ml-florurlu-dis-macunu-2414528?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.n11.com/urun/opalescence-cool-mint-beyazlatici-100-ml-florurlu-dis-macunu-2414528",
     "store": "N11",
     "title": "Opalescence Cool Mint Beyazlatıcı 100 ML Florürlü Diş Macunu",
     "discount": 51,
-    "coupon": ""
-  },
-  "1102": {
-    "target": "https://www.n11.com/urun/arac-bagaj-duzenleyici-canta-organizer-48029794?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/arac-bagaj-duzenleyici-canta-organizer-48029794",
-    "store": "N11",
-    "title": "Araç Bagaj Düzenleyici Çanta Organizer",
-    "discount": 16,
     "coupon": ""
   }
 }
