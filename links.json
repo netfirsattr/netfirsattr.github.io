@@ -1,9 +1,25 @@
 {
+  "1388": {
+    "target": "https://www.hepsiburada.com/huawei-p40-lite-e-cift-sim-4gb-ram-64gb-gece-siyahi-p-HBCV0000EFWYAW?magaza=koçlar%20grup%20ticaret&utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.hepsiburada.com/huawei-p40-lite-e-cift-sim-4gb-ram-64gb-gece-siyahi-p-HBCV0000EFWYAW?magaza=koçlar%20grup%20ticaret",
+    "store": "HEPSIBURADA",
+    "title": "Huawei P40 Lite E 64 GB 4 GB Ram Siyah",
+    "discount": 10,
+    "coupon": ""
+  },
   "1384": {
     "target": "https://www.n11.com/urun/apple-macbook-air-mdhh4tua-m5-16-gb-512-gb-ssd-136-macos-dizustu-bilgisayar-121894418?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.n11.com/urun/apple-macbook-air-mdhh4tua-m5-16-gb-512-gb-ssd-136-macos-dizustu-bilgisayar-121894418",
     "store": "N11",
     "title": "Apple MacBook Air MDHH4TU/A M5 16 GB 512 GB SSD 13.6\" macOS Dizüstü Bilgisayar",
+    "discount": 18,
+    "coupon": ""
+  },
+  "1387": {
+    "target": "https://www.n11.com/urun/epson-lx-350-nokta-vuruslu-yazici-76060?magaza=metinkosebilisim&utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/epson-lx-350-nokta-vuruslu-yazici-76060?magaza=metinkosebilisim",
+    "store": "N11",
+    "title": "Epson LX-350 Nokta Vuruşlu Yazıcı",
     "discount": 18,
     "coupon": ""
   },
@@ -13,6 +29,14 @@
     "store": "N11",
     "title": "Sinbo SSM-9707 350 W Mini Waffle Makinesi",
     "discount": 15,
+    "coupon": ""
+  },
+  "1386": {
+    "target": "https://www.amazon.com.tr/dp/B081QN7Q6N?tag=netfirsattr-21&ascsubtag=__SRC___1386",
+    "raw": "https://www.amazon.com.tr/dp/B081QN7Q6N",
+    "store": "AMAZON",
+    "title": "Kumtel MH-2300 Orbit Dual 2300 W Kule Tipi Infrared Isıtıcı",
+    "discount": 12,
     "coupon": ""
   },
   "1385": {
@@ -2381,22 +2405,6 @@
     "store": "N11",
     "title": "Katoys Kutulu Piyanolu Oyun Halısı",
     "discount": 40,
-    "coupon": ""
-  },
-  "1150": {
-    "target": "https://www.pazarama.com/ewm-2-kablosuz-zemin-temizleme-makinesi-p-4054278975153?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.pazarama.com/ewm-2-kablosuz-zemin-temizleme-makinesi-p-4054278975153",
-    "store": "PAZARAMA",
-    "title": "EWM 2 Kablosuz Zemin Temizleme Makinesi",
-    "discount": 17,
-    "coupon": ""
-  },
-  "1149": {
-    "target": "https://www.pazarama.com/se-3-compact-floor-p-4066529001603?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.pazarama.com/se-3-compact-floor-p-4066529001603",
-    "store": "PAZARAMA",
-    "title": "SE 3 Compact Floor",
-    "discount": 23,
     "coupon": ""
   }
 }
