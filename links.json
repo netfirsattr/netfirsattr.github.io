@@ -15,6 +15,14 @@
     "discount": 15,
     "coupon": ""
   },
+  "1385": {
+    "target": "https://www.trendyol.com/merrell/speed-strike-2-ltr-j038943-hakiki-deri-erkek-spor-ayakkabi-p-967653091?merchantId=629042&utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.trendyol.com/merrell/speed-strike-2-ltr-j038943-hakiki-deri-erkek-spor-ayakkabi-p-967653091?merchantId=629042",
+    "store": "TRENDYOL",
+    "title": "Merrell J038943 Speed Strike 2 Siyah Gore-Tex Erkek Outdoor Ayakkabı",
+    "discount": 10,
+    "coupon": ""
+  },
   "1147": {
     "target": "https://www.n11.com/urun/fen-toys-3742-lola-nin-tatil-evi-37513336?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.n11.com/urun/fen-toys-3742-lola-nin-tatil-evi-37513336",
@@ -2389,14 +2397,6 @@
     "store": "PAZARAMA",
     "title": "SE 3 Compact Floor",
     "discount": 23,
-    "coupon": ""
-  },
-  "1148": {
-    "target": "https://www.n11.com/urun/magly-manyetik-yapi-bloklari-new-year-edition-58-parca-yilbasi-ozel-seti-153948229?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/magly-manyetik-yapi-bloklari-new-year-edition-58-parca-yilbasi-ozel-seti-153948229",
-    "store": "N11",
-    "title": "Magly Manyetik Yapı Blokları New Year Edition 58 Parça Yılbaşı Özel Seti",
-    "discount": 20,
     "coupon": ""
   }
 }
