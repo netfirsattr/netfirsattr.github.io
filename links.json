@@ -7,6 +7,14 @@
     "discount": 20,
     "coupon": ""
   },
+  "1378": {
+    "target": "https://www.n11.com/urun/petkit-pura-max-2-akilli-kedi-tuvaleti-60391988?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/petkit-pura-max-2-akilli-kedi-tuvaleti-60391988",
+    "store": "N11",
+    "title": "Petkit Pura Max 2 Akıllı Kedi Tuvaleti",
+    "discount": 15,
+    "coupon": ""
+  },
   "1376": {
     "target": "https://www.n11.com/urun/ailipu-alp-12-2400-w-induksiyonlu-ocak-43500932?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.n11.com/urun/ailipu-alp-12-2400-w-induksiyonlu-ocak-43500932",
@@ -2389,14 +2397,6 @@
     "store": "N11",
     "title": "Cam Kazıma Bıçağı 3 Lü Set Paslanmaz Çelik, Ergonomik Saplı, Güvenli Temizlik Aracı Diğer",
     "discount": 36,
-    "coupon": ""
-  },
-  "1129": {
-    "target": "https://www.n11.com/urun/clk-home-prime-yonetici-koltugu-ofis-calisma-koltugu-sandalyesi-siyah-116241688?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/clk-home-prime-yonetici-koltugu-ofis-calisma-koltugu-sandalyesi-siyah-116241688",
-    "store": "N11",
-    "title": "Clk Home Prime Yönetici Koltuğu Ofis Çalışma Koltuğu - Sandalyesi Siyah",
-    "discount": 34,
     "coupon": ""
   }
 }
