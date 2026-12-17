@@ -1,5 +1,19 @@
 [
   {
+    "urun_id": "n11_154363579",
+    "baslik": "Parça Manyetik Yapı Blokları Eğitici Mıknatıslı İnşa Oyuncağı",
+    "magaza": "N11",
+    "kategori": "teknoloji",
+    "fiyat": 1149.0,
+    "eski_fiyat": 0.0,
+    "indirim": 60,
+    "url": "https://www.n11.com/urun/72-parca-manyetik-yapi-bloklari-egitici-miknatisli-insa-oyuncagi-154363579",
+    "img_url": "https://n11scdn.akamaized.net/a1/320_480/14/65/79/41/IMG-1166819173424691059.jpg",
+    "son_ts": 1797528274.0388587,
+    "kod": "1094",
+    "kategori_ad": "Teknoloji"
+  },
+  {
     "urun_id": "tg_2bf87a2e9a87",
     "baslik": "Philips EP5547/90 5500 Serisi Tam Otomatik Kahve Makinesi",
     "magaza": "N11",
@@ -375,20 +389,6 @@
     "img_url": "https://n11scdn2-im.akamaized.net/a1/640/20/09/21/84/44/56/86/11/27/49/86/67/01624004745729654692.jpg",
     "son_ts": 1797178662.1806612,
     "kod": "1138",
-    "kategori_ad": "Teknoloji"
-  },
-  {
-    "urun_id": "n11_154363579",
-    "baslik": "Parça Manyetik Yapı Blokları Eğitici Mıknatıslı İnşa Oyuncağı",
-    "magaza": "N11",
-    "kategori": "teknoloji",
-    "fiyat": 1149.0,
-    "eski_fiyat": 0.0,
-    "indirim": 60,
-    "url": "https://www.n11.com/urun/72-parca-manyetik-yapi-bloklari-egitici-miknatisli-insa-oyuncagi-154363579",
-    "img_url": "https://n11scdn.akamaized.net/a1/320_480/14/65/79/41/IMG-1166819173424691059.jpg",
-    "son_ts": 1797174195.021936,
-    "kod": "1094",
     "kategori_ad": "Teknoloji"
   },
   {
