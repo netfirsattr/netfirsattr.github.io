@@ -1,4 +1,20 @@
 {
+  "1398": {
+    "target": "https://www.hepsiburada.com/philips-lumea-9900-serisi-bri950-02-ipl-tuy-alma-skinai-uygulama-vucut-ve-yuz-icin-2-baslik-canta-p-HBCV0000AFO5DX?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.hepsiburada.com/philips-lumea-9900-serisi-bri950-02-ipl-tuy-alma-skinai-uygulama-vucut-ve-yuz-icin-2-baslik-canta-p-HBCV0000AFO5DX",
+    "store": "HEPSIBURADA",
+    "title": "Philips Lumea SenseIQ Series 9900 BRI950/02 IPL Lazer Epilasyon Aleti",
+    "discount": 24,
+    "coupon": ""
+  },
+  "1397": {
+    "target": "https://www.amazon.com.tr/dp/B08J494KHH?tag=netfirsattr-21&ascsubtag=__SRC___1397",
+    "raw": "https://www.amazon.com.tr/dp/B08J494KHH",
+    "store": "AMAZON",
+    "title": "Xiaomi Mi Smart Space Heater S Akıllı Elektrikli Isıtıcı",
+    "discount": 23,
+    "coupon": ""
+  },
   "1395": {
     "target": "https://www.hepsiburada.com/dokum-yuvarlak-tencere-trendy-24-cm-turuncu-p-HBCV0000U1ZM0V?magaza=DEMIRA&utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.hepsiburada.com/dokum-yuvarlak-tencere-trendy-24-cm-turuncu-p-HBCV0000U1ZM0V?magaza=DEMIRA",
@@ -2381,22 +2397,6 @@
     "store": "N11",
     "title": "Casper Nirvana S100.1362-DF00X-G-F i7-13620H 32 GB 1 TB NVMe SSD 16\" FreeDos Dizüstü Bilgisayar",
     "discount": 25,
-    "coupon": ""
-  },
-  "1176": {
-    "target": "https://www.pazarama.com/hizan-petek-bali-15-kg-p-balvefa11?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.pazarama.com/hizan-petek-bali-15-kg-p-balvefa11",
-    "store": "PAZARAMA",
-    "title": "Hizan Petek Balı -  Net 1.25 Kg",
-    "discount": 15,
-    "coupon": ""
-  },
-  "1175": {
-    "target": "https://www.n11.com/urun/70mai-25k-arac-kamerasi-a410-on-kamera-arka-kamera-dahil-degil-super-gece-gorusu-f155-dahili-wi-fi-113183316?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/70mai-25k-arac-kamerasi-a410-on-kamera-arka-kamera-dahil-degil-super-gece-gorusu-f155-dahili-wi-fi-113183316",
-    "store": "N11",
-    "title": "70MAİ 2.5K Araç Kamerası A410 Ön Kamera ( Arka Kamera Dahil Değil ) Süper Gece Görüşü F1.55 Dahili Wi-fi",
-    "discount": 10,
     "coupon": ""
   }
 }
