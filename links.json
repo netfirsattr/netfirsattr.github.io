@@ -1,4 +1,36 @@
 {
+  "1396": {
+    "target": "https://www.amazon.com.tr/dp/B0GSQ62NZ8?tag=netfirsattr-21&ascsubtag=__SRC___1396",
+    "raw": "https://www.amazon.com.tr/dp/B0GSQ62NZ8",
+    "store": "AMAZON",
+    "title": "LG UltraGear 27GX700A 27\" 0.03 ms OLED 280 Hz Oyuncu Monitörü",
+    "discount": 10,
+    "coupon": ""
+  },
+  "1395": {
+    "target": "https://www.hepsiburada.com/dokum-yuvarlak-tencere-trendy-24-cm-turuncu-p-HBCV0000U1ZM0V?magaza=DEMIRA&utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.hepsiburada.com/dokum-yuvarlak-tencere-trendy-24-cm-turuncu-p-HBCV0000U1ZM0V?magaza=DEMIRA",
+    "store": "HEPSIBURADA",
+    "title": "Lava Trendy Turuncu 24 cm Derin Döküm Tencere",
+    "discount": 27,
+    "coupon": ""
+  },
+  "1394": {
+    "target": "https://www.hepsiburada.com/lava-dokum-yuvarlak-tencere-trendy-28-cm-6-71-l-hacim-turuncu-p-HBCV0000KW5TM2?magaza=Ertürk%20Store&utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.hepsiburada.com/lava-dokum-yuvarlak-tencere-trendy-28-cm-6-71-l-hacim-turuncu-p-HBCV0000KW5TM2?magaza=Ertürk%20Store",
+    "store": "HEPSIBURADA",
+    "title": "Lava 28 cm Turuncu Döküm Tencere",
+    "discount": 30,
+    "coupon": ""
+  },
+  "1393": {
+    "target": "https://www.hepsiburada.com/einhell-aku-sarj-cihazi-ce-bc-10-m-mikro-islemci-kontrollu-akilli-sarj-cihazi-cesitli-a-p-HBCV0000KW59YC?magaza=Ertürk%20Store&utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.hepsiburada.com/einhell-aku-sarj-cihazi-ce-bc-10-m-mikro-islemci-kontrollu-akilli-sarj-cihazi-cesitli-a-p-HBCV0000KW59YC?magaza=Ertürk%20Store",
+    "store": "HEPSIBURADA",
+    "title": "Einhell CE-BC 10 M Akü Şarj Cihazı",
+    "discount": 38,
+    "coupon": ""
+  },
   "1392": {
     "target": "https://www.hepsiburada.com/m2-essential-hem-7188-e-tansiyon-aleti-p-HBCV0000U1ZN04?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.hepsiburada.com/m2-essential-hem-7188-e-tansiyon-aleti-p-HBCV0000U1ZN04",
@@ -2367,36 +2399,12 @@
     "discount": 10,
     "coupon": ""
   },
-  "1173": {
-    "target": "https://www.n11.com/urun/intex-full-dura-beam-prestige-downy-sisme-yatak-koyu-yesil-kucuk-cift-kisilik-koyu-yesil-83579459?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/intex-full-dura-beam-prestige-downy-sisme-yatak-koyu-yesil-kucuk-cift-kisilik-koyu-yesil-83579459",
-    "store": "N11",
-    "title": "INTEX Full Dura-Beam Prestige Downy Şişme Yatak-Koyu Yeşil-Küçük Çift Kişilik Koyu Yeşil",
-    "discount": 22,
-    "coupon": ""
-  },
-  "1172": {
-    "target": "https://www.n11.com/urun/ceha-kilitli-4lu-metal-ayakkabilik-fume-kayk-4-ab7979kl-25956078?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/ceha-kilitli-4lu-metal-ayakkabilik-fume-kayk-4-ab7979kl-25956078",
-    "store": "N11",
-    "title": "Ceha Kilitli 4'lü Metal Ayakkabılık Füme - K.AYK-4 /AB7979/KL",
-    "discount": 23,
-    "coupon": ""
-  },
   "1142": {
     "target": "https://www.n11.com/urun/effe-gold-metal-cerceveli-oval-ayakli-boy-aynasi-180-x-70-cm-124856029?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.n11.com/urun/effe-gold-metal-cerceveli-oval-ayakli-boy-aynasi-180-x-70-cm-124856029",
     "store": "N11",
     "title": "Effe Gold Metal Çerçeveli Oval Ayaklı Boy Aynası 180 X 70 Cm",
     "discount": 34,
-    "coupon": ""
-  },
-  "1157": {
-    "target": "https://www.n11.com/urun/bej-dokulu-seramik-bardak-365-ml-no71-79056968?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/bej-dokulu-seramik-bardak-365-ml-no71-79056968",
-    "store": "N11",
-    "title": "Bej Dokulu Seramik Bardak 365 ml No:71",
-    "discount": 11,
     "coupon": ""
   }
 }
