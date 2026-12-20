@@ -1,5 +1,33 @@
 [
   {
+    "urun_id": "n11_99283369",
+    "baslik": "Waldern BSNARAC Araba Bahçe Sulama Şarjlı Yüksek Basınçlı Yıkama Tabancası",
+    "magaza": "N11",
+    "kategori": "teknoloji",
+    "fiyat": 999.0,
+    "eski_fiyat": 0.0,
+    "indirim": 33,
+    "url": "https://www.n11.com/urun/waldern-bsnarac-araba-bahce-sulama-sarjli-yuksek-basincli-yikama-tabancasi-99283369",
+    "img_url": "https://n11scdn.akamaized.net/a1/320_480/11/59/93/78/IMG-7547284432992448621.jpg",
+    "son_ts": 1797765549.180586,
+    "kod": "1096",
+    "kategori_ad": "Teknoloji"
+  },
+  {
+    "urun_id": "n11_2414528",
+    "baslik": "Opalescence Cool Mint Beyazlatıcı 100 ML Florürlü Diş Macunu",
+    "magaza": "N11",
+    "kategori": "market_sarf",
+    "fiyat": 439.0,
+    "eski_fiyat": 0.0,
+    "indirim": 51,
+    "url": "https://www.n11.com/urun/opalescence-cool-mint-beyazlatici-100-ml-florurlu-dis-macunu-2414528",
+    "img_url": "https://n11scdn.akamaized.net/a1/320_480/15/08/62/19/IMG-3645886019573167885.jpg",
+    "son_ts": 1797765497.918308,
+    "kod": "1099",
+    "kategori_ad": "Market & Sarf"
+  },
+  {
     "urun_id": "845862496",
     "baslik": "Magly 3 Boyutlu 72 Parça Manyetik Bloklar",
     "magaza": "HEPSİBURADA",
@@ -138,34 +166,6 @@
     "son_ts": 1797326269.357342,
     "kod": "1043",
     "kategori_ad": "Diğer"
-  },
-  {
-    "urun_id": "n11_99283369",
-    "baslik": "Waldern BSNARAC Araba Bahçe Sulama Şarjlı Yüksek Basınçlı Yıkama Tabancası",
-    "magaza": "N11",
-    "kategori": "teknoloji",
-    "fiyat": 999.0,
-    "eski_fiyat": 0.0,
-    "indirim": 33,
-    "url": "https://www.n11.com/urun/waldern-bsnarac-araba-bahce-sulama-sarjli-yuksek-basincli-yikama-tabancasi-99283369",
-    "img_url": "https://n11scdn.akamaized.net/a1/320_480/11/59/93/78/IMG-7547284432992448621.jpg",
-    "son_ts": 1797326266.8757756,
-    "kod": "1096",
-    "kategori_ad": "Teknoloji"
-  },
-  {
-    "urun_id": "n11_2414528",
-    "baslik": "Opalescence Cool Mint Beyazlatıcı 100 ML Florürlü Diş Macunu",
-    "magaza": "N11",
-    "kategori": "market_sarf",
-    "fiyat": 439.0,
-    "eski_fiyat": 0.0,
-    "indirim": 51,
-    "url": "https://www.n11.com/urun/opalescence-cool-mint-beyazlatici-100-ml-florurlu-dis-macunu-2414528",
-    "img_url": "https://n11scdn.akamaized.net/a1/320_480/15/08/62/19/IMG-3645886019573167885.jpg",
-    "son_ts": 1797326262.8275456,
-    "kod": "1099",
-    "kategori_ad": "Market & Sarf"
   },
   {
     "urun_id": "n11_139522674",
