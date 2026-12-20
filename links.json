@@ -7,6 +7,14 @@
     "discount": 18,
     "coupon": ""
   },
+  "1177": {
+    "target": "https://www.n11.com/urun/casper-nirvana-s1001362-df00x-g-f-i7-13620h-32-gb-1-tb-nvme-ssd-16-freedos-dizustu-bilgisayar-67414179?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/casper-nirvana-s1001362-df00x-g-f-i7-13620h-32-gb-1-tb-nvme-ssd-16-freedos-dizustu-bilgisayar-67414179",
+    "store": "N11",
+    "title": "Casper Nirvana S100.1362-DF00X-G-F i7-13620H 32 GB 1 TB NVMe SSD 16\" FreeDos Dizüstü Bilgisayar",
+    "discount": 25,
+    "coupon": ""
+  },
   "1398": {
     "target": "https://www.hepsiburada.com/philips-lumea-9900-serisi-bri950-02-ipl-tuy-alma-skinai-uygulama-vucut-ve-yuz-icin-2-baslik-canta-p-HBCV0000AFO5DX?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.hepsiburada.com/philips-lumea-9900-serisi-bri950-02-ipl-tuy-alma-skinai-uygulama-vucut-ve-yuz-icin-2-baslik-canta-p-HBCV0000AFO5DX",
@@ -2389,22 +2397,6 @@
     "store": "N11",
     "title": "Tema 6 Kapak 2 Çekmeceli Gardırop Atlantik Çam Beyaz",
     "discount": 20,
-    "coupon": ""
-  },
-  "1178": {
-    "target": "https://www.pazarama.com/organik-portakal-15kg-p-HTY15KG?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.pazarama.com/organik-portakal-15kg-p-HTY15KG",
-    "store": "PAZARAMA",
-    "title": "Hatay Thomson Portakal  (Yemeklik)  10 Kg",
-    "discount": 15,
-    "coupon": ""
-  },
-  "1177": {
-    "target": "https://www.n11.com/urun/casper-nirvana-s1001362-df00x-g-f-i7-13620h-32-gb-1-tb-nvme-ssd-16-freedos-dizustu-bilgisayar-67414179?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/casper-nirvana-s1001362-df00x-g-f-i7-13620h-32-gb-1-tb-nvme-ssd-16-freedos-dizustu-bilgisayar-67414179",
-    "store": "N11",
-    "title": "Casper Nirvana S100.1362-DF00X-G-F i7-13620H 32 GB 1 TB NVMe SSD 16\" FreeDos Dizüstü Bilgisayar",
-    "discount": 25,
     "coupon": ""
   }
 }
