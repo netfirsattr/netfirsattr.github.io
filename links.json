@@ -1,4 +1,20 @@
 {
+  "1415": {
+    "target": "https://www.n11.com/urun/grundig-75-gq-750a-75-ultra-hd-qled-tv-112096937?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/grundig-75-gq-750a-75-ultra-hd-qled-tv-112096937",
+    "store": "N11",
+    "title": "Grundig 75 GQ 750 A 4K Ultra HD 75\" 190 Ekran Uydu Alıcılı Google Smart QLED TV",
+    "discount": 10,
+    "coupon": ""
+  },
+  "1414": {
+    "target": "https://www.hepsiburada.com/tr-adata-500gb-legend-860-m-2-nvme-gen4-ssd-m-2-2280-pcie4-r-w-5000-3000-mb-s-ps5-uyumlu-p-HBCV0000UXTM2D?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.hepsiburada.com/tr-adata-500gb-legend-860-m-2-nvme-gen4-ssd-m-2-2280-pcie4-r-w-5000-3000-mb-s-ps5-uyumlu-p-HBCV0000UXTM2D",
+    "store": "HEPSIBURADA",
+    "title": "Adata Legend 860 SLEG-860-500GCS PCI-Express 4.0 500 GB M.2 SSD",
+    "discount": 65,
+    "coupon": ""
+  },
   "1404": {
     "target": "https://www.hepsiburada.com/kazan-hobi-molfix-3d-bebek-bezi-4-beden-9-16-kg-maxiplus-firsat-paketi-52-adet-p-HBCV0000USIR0Z?magaza=Kazan%20Hobi%20Hediyelik%20Promosyon&utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.hepsiburada.com/kazan-hobi-molfix-3d-bebek-bezi-4-beden-9-16-kg-maxiplus-firsat-paketi-52-adet-p-HBCV0000USIR0Z?magaza=Kazan%20Hobi%20Hediyelik%20Promosyon",
@@ -2380,22 +2396,6 @@
     "raw": "https://www.pazarama.com/hatay-mandalina-10-kg-p-htyagro10kgmandalina",
     "store": "PAZARAMA",
     "title": "Hatay Satsuma Mandalina 10 Kg Dalından Taze Taze",
-    "discount": 15,
-    "coupon": ""
-  },
-  "1204": {
-    "target": "https://www.amazon.com.tr/dp/B0FCKZJCQK?tag=netfirsattr-21&ascsubtag=__SRC___1204",
-    "raw": "https://www.amazon.com.tr/dp/B0FCKZJCQK",
-    "store": "AMAZON TR",
-    "title": "Palit RTX 5070 TI GamingPro-S NE7507T019T2-GB2031U 256 Bit GDDR7 16 GB Ekran Kartı",
-    "discount": 11,
-    "coupon": ""
-  },
-  "1202": {
-    "target": "https://www.pazarama.com/kirma-yesil-zeytin-5-lt-p-Ykzytn5Lt?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.pazarama.com/kirma-yesil-zeytin-5-lt-p-Ykzytn5Lt",
-    "store": "PAZARAMA",
-    "title": "Kırma Yeşil Zeytin 5 lt Pet",
     "discount": 15,
     "coupon": ""
   }
