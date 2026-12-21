@@ -1,10 +1,26 @@
 {
+  "1117": {
+    "target": "https://www.n11.com/urun/munchkin-tiklama-kilitli-uclu-alistirma-bardagi-6-ay-207-ml-mavi-4973650?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/munchkin-tiklama-kilitli-uclu-alistirma-bardagi-6-ay-207-ml-mavi-4973650",
+    "store": "N11",
+    "title": "Munchkin Tıklama Kilitli Uçlu Alıştırma Bardağı 6+ Ay 207 ML Mavi",
+    "discount": 29,
+    "coupon": ""
+  },
   "1404": {
     "target": "https://www.hepsiburada.com/kazan-hobi-molfix-3d-bebek-bezi-4-beden-9-16-kg-maxiplus-firsat-paketi-52-adet-p-HBCV0000USIR0Z?magaza=Kazan%20Hobi%20Hediyelik%20Promosyon&utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.hepsiburada.com/kazan-hobi-molfix-3d-bebek-bezi-4-beden-9-16-kg-maxiplus-firsat-paketi-52-adet-p-HBCV0000USIR0Z?magaza=Kazan%20Hobi%20Hediyelik%20Promosyon",
     "store": "HEPSIBURADA",
     "title": "Molfix No:4+ Maxi Plus 208 Adet Bebek Bezi",
     "discount": 31,
+    "coupon": ""
+  },
+  "1406": {
+    "target": "https://www.n11.com/urun/bosch-easymoka-18v-2-1800-w-kahve-makinesi-130622015?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/bosch-easymoka-18v-2-1800-w-kahve-makinesi-130622015",
+    "store": "N11",
+    "title": "Bosch Easymoka 18V-2 Kahve Makinesi",
+    "discount": 11,
     "coupon": ""
   },
   "1405": {
@@ -2386,17 +2402,9 @@
   "1184": {
     "target": "https://www.hepsiburada.com/purina-proplan-sterilised-somon-3-kg-somonlu-kisirlastirilmis-kedi-mamasi-p-HBCV0000MPWLW8?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.hepsiburada.com/purina-proplan-sterilised-somon-3-kg-somonlu-kisirlastirilmis-kedi-mamasi-p-HBCV0000MPWLW8",
-    "store": "HEPSIBURADA",
+    "store": "HEPSİBURADA",
     "title": "Pro Plan Somonlu 3 kg Kısırlaştırılmış Yetişkin Kedi Maması",
     "discount": 25,
-    "coupon": ""
-  },
-  "1190": {
-    "target": "https://www.amazon.com.tr/dp/B0FFNCN9CX?tag=netfirsattr-21&ascsubtag=__SRC___1190",
-    "raw": "https://www.amazon.com.tr/dp/B0FFNCN9CX",
-    "store": "AMAZON",
-    "title": "Asus ROG Strix OLED XG27ACDMS 27\" 0.03 ms 2K Pivot 280 Hz Oyuncu Monitörü",
-    "discount": 18,
     "coupon": ""
   }
 }
