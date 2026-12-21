@@ -1,9 +1,9 @@
 {
-  "1415": {
-    "target": "https://www.n11.com/urun/grundig-75-gq-750a-75-ultra-hd-qled-tv-112096937?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/grundig-75-gq-750a-75-ultra-hd-qled-tv-112096937",
+  "1416": {
+    "target": "https://www.n11.com/urun/dyson-cyclone-v10-submarine-dikey-sarjli-supurge-117208929?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/dyson-cyclone-v10-submarine-dikey-sarjli-supurge-117208929",
     "store": "N11",
-    "title": "Grundig 75 GQ 750 A 4K Ultra HD 75\" 190 Ekran Uydu Alıcılı Google Smart QLED TV",
+    "title": "Dyson Cyclone V10 Submarine Islak Kuru Şarjlı Dikey Süpürge",
     "discount": 10,
     "coupon": ""
   },
@@ -13,6 +13,14 @@
     "store": "HEPSIBURADA",
     "title": "Adata Legend 860 SLEG-860-500GCS PCI-Express 4.0 500 GB M.2 SSD",
     "discount": 65,
+    "coupon": ""
+  },
+  "1415": {
+    "target": "https://www.n11.com/urun/grundig-75-gq-750a-75-ultra-hd-qled-tv-112096937?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/grundig-75-gq-750a-75-ultra-hd-qled-tv-112096937",
+    "store": "N11",
+    "title": "Grundig 75 GQ 750 A 4K Ultra HD 75\" 190 Ekran Uydu Alıcılı Google Smart QLED TV",
+    "discount": 10,
     "coupon": ""
   },
   "1404": {
@@ -2389,14 +2397,6 @@
     "store": "HEPSIBURADA",
     "title": "TCL 27P3A Pro Gaming Monitörü 27\" 1ms 320Hz Qhd 2k Qd-Mini LED Fps Oyuncu Monitörü (Hdmı+Dp, 1196 Bölge Lokal Karartma, ",
     "discount": 10,
-    "coupon": ""
-  },
-  "1203": {
-    "target": "https://www.pazarama.com/hatay-mandalina-10-kg-p-htyagro10kgmandalina?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.pazarama.com/hatay-mandalina-10-kg-p-htyagro10kgmandalina",
-    "store": "PAZARAMA",
-    "title": "Hatay Satsuma Mandalina 10 Kg Dalından Taze Taze",
-    "discount": 15,
     "coupon": ""
   }
 }
