@@ -1,5 +1,33 @@
 [
   {
+    "urun_id": "n11_4973650",
+    "baslik": "Munchkin Tıklama Kilitli Uçlu Alıştırma Bardağı 6+ Ay 207 ML Mavi",
+    "magaza": "N11",
+    "kategori": "diger",
+    "fiyat": 524.99,
+    "eski_fiyat": 0.0,
+    "indirim": 29,
+    "url": "https://www.n11.com/urun/munchkin-tiklama-kilitli-uclu-alistirma-bardagi-6-ay-207-ml-mavi-4973650",
+    "img_url": "https://n11scdn.akamaized.net/a1/320_480/13/64/48/31/IMG-6575284718487863319.jpg",
+    "son_ts": 1797844059.0283995,
+    "kod": "1117",
+    "kategori_ad": "Diğer"
+  },
+  {
+    "urun_id": "n11_37513336",
+    "baslik": "Fen Toys 3742 Lola' nın Tatil Evi",
+    "magaza": "N11",
+    "kategori": "diger",
+    "fiyat": 1269.0,
+    "eski_fiyat": 0.0,
+    "indirim": 25,
+    "url": "https://www.n11.com/urun/fen-toys-3742-lola-nin-tatil-evi-37513336",
+    "img_url": "https://n11scdn.akamaized.net/a1/320_480/10/26/93/21/IMG-6450442733134254186.jpg",
+    "son_ts": 1797844042.8581376,
+    "kod": "1147",
+    "kategori_ad": "Diğer"
+  },
+  {
     "urun_id": "1715584325",
     "baslik": "Shark PowerDetect Speed Clean&Empty Auto Empty Şarjlı Dikey Süpürge",
     "magaza": "TRENDYOL",
@@ -12,20 +40,6 @@
     "son_ts": 1797830053.1878817,
     "kod": "1200",
     "kategori_ad": "Teknoloji"
-  },
-  {
-    "urun_id": "n11_4973650",
-    "baslik": "Munchkin Tıklama Kilitli Uçlu Alıştırma Bardağı 6+ Ay 207 ML Mavi",
-    "magaza": "N11",
-    "kategori": "diger",
-    "fiyat": 524.99,
-    "eski_fiyat": 0.0,
-    "indirim": 29,
-    "url": "https://www.n11.com/urun/munchkin-tiklama-kilitli-uclu-alistirma-bardagi-6-ay-207-ml-mavi-4973650",
-    "img_url": "https://n11scdn.akamaized.net/a1/320_480/13/64/48/31/IMG-6575284718487863319.jpg",
-    "son_ts": 1797829770.547811,
-    "kod": "1117",
-    "kategori_ad": "Diğer"
   },
   {
     "urun_id": "n11_99283369",
@@ -404,20 +418,6 @@
     "son_ts": 1797183363.3108742,
     "kod": "1141",
     "kategori_ad": "Teknoloji"
-  },
-  {
-    "urun_id": "n11_37513336",
-    "baslik": "Fen Toys 3742 Lola' nın Tatil Evi",
-    "magaza": "N11",
-    "kategori": "diger",
-    "fiyat": 1269.0,
-    "eski_fiyat": 0.0,
-    "indirim": 25,
-    "url": "https://www.n11.com/urun/fen-toys-3742-lola-nin-tatil-evi-37513336",
-    "img_url": "https://n11scdn.akamaized.net/a1/320_480/10/26/93/21/IMG-6450442733134254186.jpg",
-    "son_ts": 1797182360.0218956,
-    "kod": "1147",
-    "kategori_ad": "Diğer"
   },
   {
     "urun_id": "tg_a15e9109264e",
