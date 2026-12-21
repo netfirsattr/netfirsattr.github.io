@@ -7,6 +7,22 @@
     "discount": 31,
     "coupon": ""
   },
+  "1411": {
+    "target": "https://www.n11.com/urun/fissler-vitaquick-elemental-6-litre-duduklu-tencere-siyah-126432446?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/fissler-vitaquick-elemental-6-litre-duduklu-tencere-siyah-126432446",
+    "store": "N11",
+    "title": "Fissler Vitaquick Elemental 6 Litre Düdüklü Tencere Siyah",
+    "discount": 17,
+    "coupon": ""
+  },
+  "1183": {
+    "target": "https://www.hepsiburada.com/shark-powerdetect-clean-empty-pet-baslikli-sarjli-dikey-supurge-p-HBCV00007K2P2B?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.hepsiburada.com/shark-powerdetect-clean-empty-pet-baslikli-sarjli-dikey-supurge-p-HBCV00007K2P2B",
+    "store": "HEPSİBURADA",
+    "title": "Shark Powerdetect Clean&Empty Şarjlı Dikey Süpürge",
+    "discount": 27,
+    "coupon": ""
+  },
   "1410": {
     "target": "https://www.n11.com/urun/iffalcon-50u65a-pro-50-127-ekran-uydu-alicili-4k-ultra-hd-qled-google-tv-138618201?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.n11.com/urun/iffalcon-50u65a-pro-50-127-ekran-uydu-alicili-4k-ultra-hd-qled-google-tv-138618201",
@@ -2380,22 +2396,6 @@
     "raw": "https://www.n11.com/urun/hi-level-elite-hlv-ssd30elt256g-25-256-gb-sata-3-ssd-1224518",
     "store": "N11",
     "title": "Hi-Level Elite HLV-SSD30ELT/256G 2.5\" 256 GB SATA 3 SSD",
-    "discount": 27,
-    "coupon": ""
-  },
-  "1198": {
-    "target": "https://www.hepsiburada.com/tcl-32x3a-gaming-monitoru-31-5-4k-oled-0-03ms-240hz-dual-mode-uhd-cercevesiz-profesyonel-oyuncu-monitoru-hdmi-dp-dp-2-1-bang-olufsen-audio-freesync-premium-pro-g-sync-compatible-p-HBCV0000GGBKI9?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.hepsiburada.com/tcl-32x3a-gaming-monitoru-31-5-4k-oled-0-03ms-240hz-dual-mode-uhd-cercevesiz-profesyonel-oyuncu-monitoru-hdmi-dp-dp-2-1-bang-olufsen-audio-freesync-premium-pro-g-sync-compatible-p-HBCV0000GGBKI9",
-    "store": "HEPSIBURADA",
-    "title": "TCL 32X3A Gaming Monitörü 31.5\" 4K OLED+ 0.03ms 240Hz Dual-Mode UHD Çerçevesiz Profesyonel Oyuncu Monitörü (HDMI+DP, DP ",
-    "discount": 0,
-    "coupon": ""
-  },
-  "1183": {
-    "target": "https://www.hepsiburada.com/shark-powerdetect-clean-empty-pet-baslikli-sarjli-dikey-supurge-p-HBCV00007K2P2B?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.hepsiburada.com/shark-powerdetect-clean-empty-pet-baslikli-sarjli-dikey-supurge-p-HBCV00007K2P2B",
-    "store": "HEPSIBURADA",
-    "title": "Shark Powerdetect Clean&Empty Şarjlı Dikey Süpürge",
     "discount": 27,
     "coupon": ""
   }
