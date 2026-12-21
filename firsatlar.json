@@ -1,5 +1,19 @@
 [
   {
+    "urun_id": "n11_37513336",
+    "baslik": "Fen Toys 3742 Lola' nın Tatil Evi",
+    "magaza": "N11",
+    "kategori": "diger",
+    "fiyat": 1269.0,
+    "eski_fiyat": 0.0,
+    "indirim": 25,
+    "url": "https://www.n11.com/urun/fen-toys-3742-lola-nin-tatil-evi-37513336",
+    "img_url": "https://n11scdn.akamaized.net/a1/320_480/10/26/93/21/IMG-6450442733134254186.jpg",
+    "son_ts": 1797865965.8877175,
+    "kod": "1147",
+    "kategori_ad": "Diğer"
+  },
+  {
     "urun_id": "n11_4973650",
     "baslik": "Munchkin Tıklama Kilitli Uçlu Alıştırma Bardağı 6+ Ay 207 ML Mavi",
     "magaza": "N11",
@@ -11,20 +25,6 @@
     "img_url": "https://n11scdn.akamaized.net/a1/320_480/13/64/48/31/IMG-6575284718487863319.jpg",
     "son_ts": 1797844059.0283995,
     "kod": "1117",
-    "kategori_ad": "Diğer"
-  },
-  {
-    "urun_id": "n11_37513336",
-    "baslik": "Fen Toys 3742 Lola' nın Tatil Evi",
-    "magaza": "N11",
-    "kategori": "diger",
-    "fiyat": 1269.0,
-    "eski_fiyat": 0.0,
-    "indirim": 25,
-    "url": "https://www.n11.com/urun/fen-toys-3742-lola-nin-tatil-evi-37513336",
-    "img_url": "https://n11scdn.akamaized.net/a1/320_480/10/26/93/21/IMG-6450442733134254186.jpg",
-    "son_ts": 1797844042.8581376,
-    "kod": "1147",
     "kategori_ad": "Diğer"
   },
   {
