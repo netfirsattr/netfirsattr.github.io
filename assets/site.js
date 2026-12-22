@@ -181,6 +181,7 @@
             </div>
             <div class="card-actions">
               <a class="btn btn-primary" href="${dealHref(d)}" target="_blank" rel="sponsored noopener">Fırsata Git ↗</a>
+              ${d.sayfa ? `<a class="btn btn-sec" href="/firsat/${encodeURIComponent(d.sayfa)}/">Fiyat Geçmişi</a>` : ''}
               <button class="btn btn-sec" type="button" data-open="${esc(id)}">Detay</button>
             </div>
           </div>
