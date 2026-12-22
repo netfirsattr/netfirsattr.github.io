@@ -1,4 +1,12 @@
 {
+  "1418": {
+    "target": "https://www.hepsiburada.com/toshiba-gr-rt624we-pmt-01-cift-kapili-no-frost-buzdolabi-p-HBCV0000ILXSC5?magaza=Hepsiburada&utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.hepsiburada.com/toshiba-gr-rt624we-pmt-01-cift-kapili-no-frost-buzdolabi-p-HBCV0000ILXSC5?magaza=Hepsiburada",
+    "store": "HEPSIBURADA",
+    "title": "Toshiba GR-RT624WE-PMT(01) Buzdolabı",
+    "discount": 31,
+    "coupon": ""
+  },
   "1404": {
     "target": "https://www.hepsiburada.com/kazan-hobi-molfix-3d-bebek-bezi-4-beden-9-16-kg-maxiplus-firsat-paketi-52-adet-p-HBCV0000USIR0Z?magaza=Kazan%20Hobi%20Hediyelik%20Promosyon&utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.hepsiburada.com/kazan-hobi-molfix-3d-bebek-bezi-4-beden-9-16-kg-maxiplus-firsat-paketi-52-adet-p-HBCV0000USIR0Z?magaza=Kazan%20Hobi%20Hediyelik%20Promosyon",
@@ -2389,14 +2397,6 @@
     "store": "AMAZON",
     "title": "Adidas Terrex Rockadia Erkek Outdoor Ayakkabı",
     "discount": 18,
-    "coupon": ""
-  },
-  "1205": {
-    "target": "https://www.amazon.com.tr/dp/B073WY1XVL?tag=netfirsattr-21&ascsubtag=__SRC___1205",
-    "raw": "https://www.amazon.com.tr/dp/B073WY1XVL",
-    "store": "AMAZON",
-    "title": "Bissell Proheat 2X Revolution 800 W Halı ve Koltuk Yıkama Makinesi",
-    "discount": 22,
     "coupon": ""
   }
 }
