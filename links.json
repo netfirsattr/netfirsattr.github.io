@@ -1,4 +1,68 @@
 {
+  "1424": {
+    "target": "https://www.amazon.com.tr/dp/B0BT2546S9?tag=netfirsattr-21&ascsubtag=__SRC___1424",
+    "raw": "https://www.amazon.com.tr/dp/B0BT2546S9",
+    "store": "AMAZON",
+    "title": "Patriot Viper Venom 32 GB (2x16) 6400 MHz CL32 PVV532G640C32K DDR5 Ram",
+    "discount": 52,
+    "coupon": ""
+  },
+  "1422": {
+    "target": "https://www.n11.com/urun/daikin-mc30y-hava-temizleme-cihazi-42429358?magaza=surecbilisim&utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/daikin-mc30y-hava-temizleme-cihazi-42429358?magaza=surecbilisim",
+    "store": "N11",
+    "title": "Daikin MC30Y Hava Temizleme Cihazı",
+    "discount": 24,
+    "coupon": ""
+  },
+  "1423": {
+    "target": "https://www.n11.com/urun/daikin-mc30y-hava-temizleme-cihazi-42429358?magaza=surecbilisim&utm_source=ig&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/daikin-mc30y-hava-temizleme-cihazi-42429358?magaza=surecbilisim&utm_source=ig&utm_medium=otonom&utm_campaign=netfirsat",
+    "store": "N11",
+    "title": "",
+    "discount": 0,
+    "coupon": ""
+  },
+  "1421": {
+    "target": "https://www.hepsiburada.com/henkel-pas-sokucu-400-ml-wd-40-p-HRWD40?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.hepsiburada.com/henkel-pas-sokucu-400-ml-wd-40-p-HRWD40",
+    "store": "HEPSIBURADA",
+    "title": "WD-40 Yağlayıcı ve Pas Sökücü 400 ml",
+    "discount": 13,
+    "coupon": ""
+  },
+  "1419": {
+    "target": "https://www.hepsiburada.com/belirtilmemis-sylvanian-families-fil-ikizler-p-HBCV0000UZBDDF?magaza=toyigoo&utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.hepsiburada.com/belirtilmemis-sylvanian-families-fil-ikizler-p-HBCV0000UZBDDF?magaza=toyigoo",
+    "store": "HEPSIBURADA",
+    "title": "Sylvanian Families 5774 Fil İkizler",
+    "discount": 28,
+    "coupon": ""
+  },
+  "1048": {
+    "target": "https://www.n11.com/urun/taris-kuzey-ege-bolgesi-naturel-sizma-zeytinyagi-teneke-5-l-900820?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/taris-kuzey-ege-bolgesi-naturel-sizma-zeytinyagi-teneke-5-l-900820",
+    "store": "N11",
+    "title": "Tariş Kuzey Ege Natürel Sızma Zeytinyağı 5 lt",
+    "discount": 15,
+    "coupon": ""
+  },
+  "1420": {
+    "target": "https://www.amazon.com.tr/dp/B0C5JVS8VG?tag=netfirsattr-21&ascsubtag=__SRC___1420",
+    "raw": "https://www.amazon.com.tr/dp/B0C5JVS8VG",
+    "store": "AMAZON",
+    "title": "Gigabyte RTX 4060 TI Eagle OC GV-N406TEAGLE OC-8GD 128 Bit GDDR6 8 GB Ekran Kartı",
+    "discount": 50,
+    "coupon": ""
+  },
+  "1107": {
+    "target": "https://www.n11.com/urun/auhma-amg6-yuksek-tork-motor-6-kademeli-derin-doku-masaj-tabancasi-siyah-72073387?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/auhma-amg6-yuksek-tork-motor-6-kademeli-derin-doku-masaj-tabancasi-siyah-72073387",
+    "store": "N11",
+    "title": "Auhma AMG6 Yüksek Tork Motor 6 Kademeli Derin Doku Masaj Tabancası - Siyah",
+    "discount": 27,
+    "coupon": ""
+  },
   "1404": {
     "target": "https://www.hepsiburada.com/kazan-hobi-molfix-3d-bebek-bezi-4-beden-9-16-kg-maxiplus-firsat-paketi-52-adet-p-HBCV0000USIR0Z?magaza=Kazan%20Hobi%20Hediyelik%20Promosyon&utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.hepsiburada.com/kazan-hobi-molfix-3d-bebek-bezi-4-beden-9-16-kg-maxiplus-firsat-paketi-52-adet-p-HBCV0000USIR0Z?magaza=Kazan%20Hobi%20Hediyelik%20Promosyon",
@@ -101,14 +165,6 @@
     "store": "N11",
     "title": "iFFALCON 50U65A Pro 4K Ultra HD 50\" 127 Ekran Uydu Alıcılı Google Smart QLED TV",
     "discount": 12,
-    "coupon": ""
-  },
-  "1048": {
-    "target": "https://www.n11.com/urun/taris-kuzey-ege-bolgesi-naturel-sizma-zeytinyagi-teneke-5-l-900820?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/taris-kuzey-ege-bolgesi-naturel-sizma-zeytinyagi-teneke-5-l-900820",
-    "store": "N11",
-    "title": "Tariş Kuzey Ege Natürel Sızma Zeytinyağı 5 lt",
-    "discount": 28,
     "coupon": ""
   },
   "1117": {
@@ -2341,62 +2397,6 @@
     "store": "HEPSIBURADA",
     "title": "TCL 25G64 Gaming Monitörü 25\" 1ms 300Hz Fhd Qd-Mini LED Fps Oyuncu Monitörü (Freesync Premium) (TCL Türkiye Garantili)",
     "discount": 10,
-    "coupon": ""
-  },
-  "1211": {
-    "target": "https://www.hepsiburada.com/kioxia-128gb-exceria-g3-micro-sdxc-u1-v30-a2-4k-160-50-mb-sn-hafiza-karti-lmex3l128gg2-p-HBCV0000C6I53C?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.hepsiburada.com/kioxia-128gb-exceria-g3-micro-sdxc-u1-v30-a2-4k-160-50-mb-sn-hafiza-karti-lmex3l128gg2-p-HBCV0000C6I53C",
-    "store": "HEPSIBURADA",
-    "title": "Kioxia Exceria G3 LMEX3L128GG2 Class 10 UHS-I U3 A2 V30 128 GB Micro SD Kart",
-    "discount": 12,
-    "coupon": ""
-  },
-  "1212": {
-    "target": "https://www.n11.com/urun/continental-wintercontact-ts-870-20560r16-92t-kis-lastigi-2026-117855290?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/continental-wintercontact-ts-870-20560r16-92t-kis-lastigi-2026-117855290",
-    "store": "N11",
-    "title": "Continental WinterContact TS 870 205/60 R16 92T Kış Lastiği - 2026",
-    "discount": 8,
-    "coupon": ""
-  },
-  "1208": {
-    "target": "https://www.n11.com/urun/milestone-17570r13-82t-carmile-winter-kis-lastigi-2026-117350578?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/milestone-17570r13-82t-carmile-winter-kis-lastigi-2026-117350578",
-    "store": "N11",
-    "title": "Milestone CarMile Winter 175/70 R13 82T Kış Lastiği",
-    "discount": 8,
-    "coupon": ""
-  },
-  "1209": {
-    "target": "https://www.hepsiburada.com/kiwi-kht-8407-2000-w-quartz-isitici-ic-mekan-kullanimi-icin-metal-tasinabilir-beyaz-tasarim-p-HBCV0000AUXYIO?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.hepsiburada.com/kiwi-kht-8407-2000-w-quartz-isitici-ic-mekan-kullanimi-icin-metal-tasinabilir-beyaz-tasarim-p-HBCV0000AUXYIO",
-    "store": "HEPSIBURADA",
-    "title": "Kiwi KHT-8407 Quartz Isıtıcı",
-    "discount": 4,
-    "coupon": ""
-  },
-  "1207": {
-    "target": "https://www.amazon.com.tr/dp/B07W6JN5BK?tag=netfirsattr-21&ascsubtag=__SRC___1207",
-    "raw": "https://www.amazon.com.tr/dp/B07W6JN5BK",
-    "store": "AMAZON",
-    "title": "Logitech MX Keys S Türkçe Q Kablosuz Klavye",
-    "discount": 15,
-    "coupon": ""
-  },
-  "1107": {
-    "target": "https://www.n11.com/urun/auhma-amg6-yuksek-tork-motor-6-kademeli-derin-doku-masaj-tabancasi-siyah-72073387?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/auhma-amg6-yuksek-tork-motor-6-kademeli-derin-doku-masaj-tabancasi-siyah-72073387",
-    "store": "N11",
-    "title": "Auhma AMG6 Yüksek Tork Motor 6 Kademeli Derin Doku Masaj Tabancası - Siyah",
-    "discount": 27,
-    "coupon": ""
-  },
-  "1206": {
-    "target": "https://www.amazon.com.tr/dp/B0HQV593W6?tag=netfirsattr-21&ascsubtag=__SRC___1206",
-    "raw": "https://www.amazon.com.tr/dp/B0HQV593W6",
-    "store": "AMAZON",
-    "title": "Adidas Terrex Rockadia Erkek Outdoor Ayakkabı",
-    "discount": 18,
     "coupon": ""
   }
 }

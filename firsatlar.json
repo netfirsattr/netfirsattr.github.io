@@ -1,5 +1,19 @@
 [
   {
+    "urun_id": "102784455",
+    "baslik": "Gigabyte RTX 4060 TI Eagle OC GV-N406TEAGLE OC-8GD 128 Bit GDDR6 8 GB Ekran Kartı",
+    "magaza": "AMAZON TR",
+    "kategori": "diger",
+    "fiyat": 34896.49,
+    "eski_fiyat": 0.0,
+    "indirim": 50,
+    "url": "https://www.amazon.com.tr/dp/B0C5JVS8VG",
+    "img_url": "https://cdn.akakce.com/x/gigabyte/gigabyte-rtx-4060-ti-eagle-oc-gv-n406teagle-oc-8gd-128-bit-gddr6-8-gb.jpg",
+    "son_ts": 1797943194.9734194,
+    "kod": "1420",
+    "kategori_ad": "Diğer"
+  },
+  {
     "urun_id": "sc1131",
     "baslik": "Toshiba GR-RT624WE-PMT(01) Buzdolabı",
     "magaza": "HEPSİBURADA",
@@ -810,19 +824,5 @@
     "son_ts": 1796848477.1553397,
     "kod": "1005",
     "kategori_ad": "Teknoloji"
-  },
-  {
-    "urun_id": "amz_B0DFHKSLLP",
-    "baslik": "L'OR Advent Takvimi 2026 Nespresso Uyumlu Alüminyum Kapsül Kahve 24 Adet",
-    "magaza": "AMAZON",
-    "kategori": "mutfak_kahve",
-    "fiyat": 399.9,
-    "eski_fiyat": 0.0,
-    "indirim": 32,
-    "url": "https://www.amazon.com.tr/dp/B0DFHKSLLP",
-    "img_url": "https://m.media-amazon.com/images/I/71K+YpFkvpL._AC_SL500_.jpg?aicid=discounts-widgets-horizonte",
-    "son_ts": 1796821442.575266,
-    "kod": "1001",
-    "kategori_ad": "Mutfak & Kahve"
   }
 ]
