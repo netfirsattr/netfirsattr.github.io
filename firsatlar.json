@@ -1,5 +1,47 @@
 [
   {
+    "urun_id": "n11_139522674",
+    "baslik": "VFİT V-Fit Flat Koşu Bandı 34 x 79 CM Minimal Yürüyüş Bandı Uzaktan Kumandalı & Eğimli",
+    "magaza": "N11",
+    "kategori": "diger",
+    "fiyat": 3799.0,
+    "eski_fiyat": 0.0,
+    "indirim": 62,
+    "url": "https://www.n11.com/urun/vfit-v-fit-flat-kosu-bandi-34-x-79-cm-minimal-yuruyus-bandi-uzaktan-kumandali-egimli-139522674",
+    "img_url": "https://n11scdn.akamaized.net/a1/320_480/15/06/54/43/IMG-8654193761259246956.jpg",
+    "son_ts": 1798045452.543856,
+    "kod": "1137",
+    "kategori_ad": "Diğer"
+  },
+  {
+    "urun_id": "n11_2414528",
+    "baslik": "Opalescence Cool Mint Beyazlatıcı 100 ML Florürlü Diş Macunu",
+    "magaza": "N11",
+    "kategori": "market_sarf",
+    "fiyat": 499.0,
+    "eski_fiyat": 0.0,
+    "indirim": 44,
+    "url": "https://www.n11.com/urun/opalescence-cool-mint-beyazlatici-100-ml-florurlu-dis-macunu-2414528",
+    "img_url": "https://n11scdn.akamaized.net/a1/320_480/15/08/62/19/IMG-3645886019573167885.jpg",
+    "son_ts": 1798044743.071703,
+    "kod": "1099",
+    "kategori_ad": "Market & Sarf"
+  },
+  {
+    "urun_id": "n11_99283369",
+    "baslik": "Waldern BSNARAC Araba Bahçe Sulama Şarjlı Yüksek Basınçlı Yıkama Tabancası",
+    "magaza": "N11",
+    "kategori": "teknoloji",
+    "fiyat": 999.0,
+    "eski_fiyat": 0.0,
+    "indirim": 33,
+    "url": "https://www.n11.com/urun/waldern-bsnarac-araba-bahce-sulama-sarjli-yuksek-basincli-yikama-tabancasi-99283369",
+    "img_url": "https://n11scdn.akamaized.net/a1/320_480/11/59/93/78/IMG-7547284432992448621.jpg",
+    "son_ts": 1798044708.3268108,
+    "kod": "1096",
+    "kategori_ad": "Teknoloji"
+  },
+  {
     "urun_id": "1781935309",
     "baslik": "Xiaomi Mi Air Purifier 4 Pro Akıllı Hava Temizleyici",
     "magaza": "HEPSİBURADA",
@@ -96,34 +138,6 @@
     "son_ts": 1797830053.1878817,
     "kod": "1200",
     "kategori_ad": "Teknoloji"
-  },
-  {
-    "urun_id": "n11_99283369",
-    "baslik": "Waldern BSNARAC Araba Bahçe Sulama Şarjlı Yüksek Basınçlı Yıkama Tabancası",
-    "magaza": "N11",
-    "kategori": "teknoloji",
-    "fiyat": 999.0,
-    "eski_fiyat": 0.0,
-    "indirim": 33,
-    "url": "https://www.n11.com/urun/waldern-bsnarac-araba-bahce-sulama-sarjli-yuksek-basincli-yikama-tabancasi-99283369",
-    "img_url": "https://n11scdn.akamaized.net/a1/320_480/11/59/93/78/IMG-7547284432992448621.jpg",
-    "son_ts": 1797765549.180586,
-    "kod": "1096",
-    "kategori_ad": "Teknoloji"
-  },
-  {
-    "urun_id": "n11_2414528",
-    "baslik": "Opalescence Cool Mint Beyazlatıcı 100 ML Florürlü Diş Macunu",
-    "magaza": "N11",
-    "kategori": "market_sarf",
-    "fiyat": 439.0,
-    "eski_fiyat": 0.0,
-    "indirim": 51,
-    "url": "https://www.n11.com/urun/opalescence-cool-mint-beyazlatici-100-ml-florurlu-dis-macunu-2414528",
-    "img_url": "https://n11scdn.akamaized.net/a1/320_480/15/08/62/19/IMG-3645886019573167885.jpg",
-    "son_ts": 1797765497.918308,
-    "kod": "1099",
-    "kategori_ad": "Market & Sarf"
   },
   {
     "urun_id": "845862496",
@@ -263,20 +277,6 @@
     "img_url": "https://cdn.dsmcdn.com/ty2006/prod/QC_ENRICHMENT/20261104/02/06142c39-55b8-36e2-8e2d-493493cb4758/1_org_zoom.jpg",
     "son_ts": 1797326269.357342,
     "kod": "1043",
-    "kategori_ad": "Diğer"
-  },
-  {
-    "urun_id": "n11_139522674",
-    "baslik": "VFİT V-Fit Flat Koşu Bandı 34 x 79 CM Minimal Yürüyüş Bandı Uzaktan Kumandalı & Eğimli",
-    "magaza": "N11",
-    "kategori": "diger",
-    "fiyat": 3799.0,
-    "eski_fiyat": 0.0,
-    "indirim": 62,
-    "url": "https://www.n11.com/urun/vfit-v-fit-flat-kosu-bandi-34-x-79-cm-minimal-yuruyus-bandi-uzaktan-kumandali-egimli-139522674",
-    "img_url": "https://n11scdn.akamaized.net/a1/320_480/15/06/54/43/IMG-8654193761259246956.jpg",
-    "son_ts": 1797326259.2417877,
-    "kod": "1137",
     "kategori_ad": "Diğer"
   },
   {

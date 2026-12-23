@@ -7,6 +7,14 @@
     "discount": 31,
     "coupon": ""
   },
+  "1430": {
+    "target": "https://www.n11.com/urun/bestway-ultra-queen-2-kisilik-sisme-yatak-191x137x22cm-671gz-gri-98253051?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/bestway-ultra-queen-2-kisilik-sisme-yatak-191x137x22cm-671gz-gri-98253051",
+    "store": "N11",
+    "title": "Bestway Ultra Queen 2 Kişilik Şişme Yatak 191x137x22cm 671gz Gri",
+    "discount": 20,
+    "coupon": ""
+  },
   "1419": {
     "target": "https://www.hepsiburada.com/belirtilmemis-sylvanian-families-fil-ikizler-p-HBCV0000UZBDDF?magaza=toyigoo&utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.hepsiburada.com/belirtilmemis-sylvanian-families-fil-ikizler-p-HBCV0000UZBDDF?magaza=toyigoo",
@@ -2389,14 +2397,6 @@
     "store": "PAZARAMA",
     "title": "VC 7 Signature Line Elektrikli Dik Süpürge",
     "discount": 27,
-    "coupon": ""
-  },
-  "1214": {
-    "target": "https://www.pazarama.com/hepyerinden-kusburnu-marmelati-p-8682476842418?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.pazarama.com/hepyerinden-kusburnu-marmelati-p-8682476842418",
-    "store": "PAZARAMA",
-    "title": "HEPYERİNDEN KUŞBURNU MARMELATI",
-    "discount": 15,
     "coupon": ""
   }
 }
