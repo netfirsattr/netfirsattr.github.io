@@ -1,5 +1,33 @@
 [
   {
+    "urun_id": "1781935309",
+    "baslik": "Xiaomi Mi Air Purifier 4 Pro Akıllı Hava Temizleyici",
+    "magaza": "HEPSİBURADA",
+    "kategori": "ev_yasam",
+    "fiyat": 10500.0,
+    "eski_fiyat": 0.0,
+    "indirim": 26,
+    "url": "https://www.hepsiburada.com/xiaomi-mi-air-purifier-4-lite-akilli-hava-temizleyici-beyaz-renk-sessiz-calisma-ve-otomatik-mod-ozellikleri-p-HBV00000GH8HX",
+    "img_url": "https://cdn.akakce.com/x/xiaomi/xiaomi-mi-air-purifier-4-pro-akilli.jpg",
+    "son_ts": 1798032695.506135,
+    "kod": "1426",
+    "kategori_ad": "Ev & Yaşam"
+  },
+  {
+    "urun_id": "265902499",
+    "baslik": "Patriot Viper Venom 32 GB (2x16) 6400 MHz CL32 PVV532G640C32K DDR5 Ram",
+    "magaza": "AMAZON TR",
+    "kategori": "diger",
+    "fiyat": 33999.0,
+    "eski_fiyat": 0.0,
+    "indirim": 52,
+    "url": "https://www.amazon.com.tr/dp/B0BT2546S9",
+    "img_url": "https://cdn.akakce.com/x/patriot/patriot-viper-venom-32-gb-2x16-ddr5-6400-mhz-cl32-pvv532g640c32k.jpg",
+    "son_ts": 1798031075.4932396,
+    "kod": "1424",
+    "kategori_ad": "Diğer"
+  },
+  {
     "urun_id": "102784455",
     "baslik": "Gigabyte RTX 4060 TI Eagle OC GV-N406TEAGLE OC-8GD 128 Bit GDDR6 8 GB Ekran Kartı",
     "magaza": "AMAZON TR",
@@ -810,19 +838,5 @@
     "son_ts": 1796848481.094301,
     "kod": "1006",
     "kategori_ad": "Market & Sarf"
-  },
-  {
-    "urun_id": "100743809",
-    "baslik": "Bebevo VM903 Bebek Monitörü",
-    "magaza": "PAZARAMA",
-    "kategori": "teknoloji",
-    "fiyat": 3839.0,
-    "eski_fiyat": 0.0,
-    "indirim": 44,
-    "url": "https://www.pazarama.com/bebevo-vm903-bebek-monitoru-beyaz-p-8680998059925",
-    "img_url": "https://cdn.akakce.com/bebevo/bebevo-vm903-bebek-monitoru-x.jpg",
-    "son_ts": 1796848477.1553397,
-    "kod": "1005",
-    "kategori_ad": "Teknoloji"
   }
 ]
