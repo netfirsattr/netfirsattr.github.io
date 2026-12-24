@@ -1,19 +1,5 @@
 [
   {
-    "urun_id": "n11_139522674",
-    "baslik": "VFİT V-Fit Flat Koşu Bandı 34 x 79 CM Minimal Yürüyüş Bandı Uzaktan Kumandalı & Eğimli",
-    "magaza": "N11",
-    "kategori": "diger",
-    "fiyat": 3799.0,
-    "eski_fiyat": 0.0,
-    "indirim": 62,
-    "url": "https://www.n11.com/urun/vfit-v-fit-flat-kosu-bandi-34-x-79-cm-minimal-yuruyus-bandi-uzaktan-kumandali-egimli-139522674",
-    "img_url": "https://n11scdn.akamaized.net/a1/320_480/15/06/54/43/IMG-8654193761259246956.jpg",
-    "son_ts": 1798045452.543856,
-    "kod": "1137",
-    "kategori_ad": "Diğer"
-  },
-  {
     "urun_id": "n11_2414528",
     "baslik": "Opalescence Cool Mint Beyazlatıcı 100 ML Florürlü Diş Macunu",
     "magaza": "N11",
@@ -23,7 +9,7 @@
     "indirim": 44,
     "url": "https://www.n11.com/urun/opalescence-cool-mint-beyazlatici-100-ml-florurlu-dis-macunu-2414528",
     "img_url": "https://n11scdn.akamaized.net/a1/320_480/15/08/62/19/IMG-3645886019573167885.jpg",
-    "son_ts": 1798044743.071703,
+    "son_ts": 1798068065.0639327,
     "kod": "1099",
     "kategori_ad": "Market & Sarf"
   },
@@ -37,9 +23,51 @@
     "indirim": 33,
     "url": "https://www.n11.com/urun/waldern-bsnarac-araba-bahce-sulama-sarjli-yuksek-basincli-yikama-tabancasi-99283369",
     "img_url": "https://n11scdn.akamaized.net/a1/320_480/11/59/93/78/IMG-7547284432992448621.jpg",
-    "son_ts": 1798044708.3268108,
+    "son_ts": 1798068033.0586402,
     "kod": "1096",
     "kategori_ad": "Teknoloji"
+  },
+  {
+    "urun_id": "n11_154363579",
+    "baslik": "Parça Manyetik Yapı Blokları Eğitici Mıknatıslı İnşa Oyuncağı",
+    "magaza": "N11",
+    "kategori": "teknoloji",
+    "fiyat": 1149.0,
+    "eski_fiyat": 0.0,
+    "indirim": 60,
+    "url": "https://www.n11.com/urun/72-parca-manyetik-yapi-bloklari-egitici-miknatisli-insa-oyuncagi-154363579",
+    "img_url": "https://n11scdn.akamaized.net/a1/320_480/14/65/79/41/IMG-1166819173424691059.jpg",
+    "son_ts": 1798068007.2647712,
+    "kod": "1094",
+    "kategori_ad": "Teknoloji"
+  },
+  {
+    "urun_id": "pzr_8682313364523",
+    "baslik": "Chakra Solıd 3'lü Havlu Seti 50x90 Cm Beyaz",
+    "magaza": "PAZARAMA",
+    "kategori": "diger",
+    "fiyat": 1499.5,
+    "eski_fiyat": 0.0,
+    "indirim": 50,
+    "url": "https://www.pazarama.com/chakra-solid-3lu-havlu-seti-50x90-cm-beyaz-p-8682313364523",
+    "img_url": "https://img.pzrmcdn.com/mnresize/452/448/asset/8682313364523/images/chakrasold3lhavluseti50x90cmbeyaz-1.png",
+    "son_ts": 1798060214.2550728,
+    "kod": "1432",
+    "kategori_ad": "Diğer"
+  },
+  {
+    "urun_id": "n11_139522674",
+    "baslik": "VFİT V-Fit Flat Koşu Bandı 34 x 79 CM Minimal Yürüyüş Bandı Uzaktan Kumandalı & Eğimli",
+    "magaza": "N11",
+    "kategori": "diger",
+    "fiyat": 3799.0,
+    "eski_fiyat": 0.0,
+    "indirim": 62,
+    "url": "https://www.n11.com/urun/vfit-v-fit-flat-kosu-bandi-34-x-79-cm-minimal-yuruyus-bandi-uzaktan-kumandali-egimli-139522674",
+    "img_url": "https://n11scdn.akamaized.net/a1/320_480/15/06/54/43/IMG-8654193761259246956.jpg",
+    "son_ts": 1798045452.543856,
+    "kod": "1137",
+    "kategori_ad": "Diğer"
   },
   {
     "urun_id": "1781935309",
@@ -166,20 +194,6 @@
     "son_ts": 1797656605.092169,
     "kod": "1376",
     "kategori_ad": "Diğer"
-  },
-  {
-    "urun_id": "n11_154363579",
-    "baslik": "Parça Manyetik Yapı Blokları Eğitici Mıknatıslı İnşa Oyuncağı",
-    "magaza": "N11",
-    "kategori": "teknoloji",
-    "fiyat": 1149.0,
-    "eski_fiyat": 0.0,
-    "indirim": 60,
-    "url": "https://www.n11.com/urun/72-parca-manyetik-yapi-bloklari-egitici-miknatisli-insa-oyuncagi-154363579",
-    "img_url": "https://n11scdn.akamaized.net/a1/320_480/14/65/79/41/IMG-1166819173424691059.jpg",
-    "son_ts": 1797528274.0388587,
-    "kod": "1094",
-    "kategori_ad": "Teknoloji"
   },
   {
     "urun_id": "tg_2bf87a2e9a87",
@@ -796,47 +810,5 @@
     "son_ts": 1796875440.7820888,
     "kod": "1022",
     "kategori_ad": "Diğer"
-  },
-  {
-    "urun_id": "925262493",
-    "baslik": "Inno3D RTX 5080 X3 N50803-16D7-176068N 256 Bit GDDR7 16 GB Ekran Kartı",
-    "magaza": "TRENDYOL",
-    "kategori": "diger",
-    "fiyat": 124499.0,
-    "eski_fiyat": 0.0,
-    "indirim": 33,
-    "url": "https://www.trendyol.com/inno3d/nvidia-geforce-rtx5080-x3-n50803-16d7-176068n-16-gb-gddr7-256-bit-ekran-karti-p-896321626",
-    "img_url": "https://cdn.akakce.com/x/inno3d/inno3d-rtx-5080-x3-n50803-16d7-176068n-256-bit-gddr7-16-gb.jpg",
-    "son_ts": 1796853895.6343038,
-    "kod": "1015",
-    "kategori_ad": "Diğer"
-  },
-  {
-    "urun_id": "1575470295",
-    "baslik": "Kiwi KTM-2919 Dijital 2200 W Cam Çay Makinesi",
-    "magaza": "TEKNOSA",
-    "kategori": "mutfak_kahve",
-    "fiyat": 1299.0,
-    "eski_fiyat": 0.0,
-    "indirim": 25,
-    "url": "https://www.teknosa.com/kiwi-ktm-2919-cay-makinesi-p-100000062678",
-    "img_url": "https://cdn.akakce.com/x/kiwi/kiwi-ktm-2919-dijital-2200-w-cam.jpg",
-    "son_ts": 1796852148.5856702,
-    "kod": "1014",
-    "kategori_ad": "Mutfak & Kahve"
-  },
-  {
-    "urun_id": "908526939",
-    "baslik": "Haustier CB001 Akıllı Otomatik Kedi Tuvaleti",
-    "magaza": "HEPSİBURADA",
-    "kategori": "market_sarf",
-    "fiyat": 15990.0,
-    "eski_fiyat": 0.0,
-    "indirim": 50,
-    "url": "https://www.hepsiburada.com/haustier-cb001-akilli-otomatik-kedi-tuvaleti-app-ile-kontrol-75lt-ic-hazne-7lt-cop-haznesi-p-HBCV00007IRHLL",
-    "img_url": "https://cdn.akakce.com/x/haustier/haustier-cb001-akilli-otomatik.jpg",
-    "son_ts": 1796848481.094301,
-    "kod": "1006",
-    "kategori_ad": "Market & Sarf"
   }
 ]

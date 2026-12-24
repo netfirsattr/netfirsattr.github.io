@@ -1,4 +1,20 @@
 {
+  "1102": {
+    "target": "https://www.n11.com/urun/arac-bagaj-duzenleyici-canta-organizer-48029794?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/arac-bagaj-duzenleyici-canta-organizer-48029794",
+    "store": "N11",
+    "title": "Araç Bagaj Düzenleyici Çanta Organizer",
+    "discount": 24,
+    "coupon": ""
+  },
+  "1158": {
+    "target": "https://www.n11.com/urun/samsung-galaxy-a07s-4-gb-128-gb-samsung-turkiye-garantili-146535639?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/samsung-galaxy-a07s-4-gb-128-gb-samsung-turkiye-garantili-146535639",
+    "store": "N11",
+    "title": "Samsung Galaxy A07s 4 GB 128 GB (Samsung Türkiye Garantili)",
+    "discount": 21,
+    "coupon": ""
+  },
   "1404": {
     "target": "https://www.hepsiburada.com/kazan-hobi-molfix-3d-bebek-bezi-4-beden-9-16-kg-maxiplus-firsat-paketi-52-adet-p-HBCV0000USIR0Z?magaza=Kazan%20Hobi%20Hediyelik%20Promosyon&utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.hepsiburada.com/kazan-hobi-molfix-3d-bebek-bezi-4-beden-9-16-kg-maxiplus-firsat-paketi-52-adet-p-HBCV0000USIR0Z?magaza=Kazan%20Hobi%20Hediyelik%20Promosyon",
@@ -7,12 +23,12 @@
     "discount": 31,
     "coupon": ""
   },
-  "1430": {
-    "target": "https://www.n11.com/urun/bestway-ultra-queen-2-kisilik-sisme-yatak-191x137x22cm-671gz-gri-98253051?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/bestway-ultra-queen-2-kisilik-sisme-yatak-191x137x22cm-671gz-gri-98253051",
-    "store": "N11",
-    "title": "Bestway Ultra Queen 2 Kişilik Şişme Yatak 191x137x22cm 671gz Gri",
-    "discount": 20,
+  "1429": {
+    "target": "https://www.hepsiburada.com/aklow-akyoleticaret-sylvanian-families-ikili-puset-4533-p-HBCV0000JZ5K33?magaza=akyoleticaret&utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.hepsiburada.com/aklow-akyoleticaret-sylvanian-families-ikili-puset-4533-p-HBCV0000JZ5K33?magaza=akyoleticaret",
+    "store": "HEPSIBURADA",
+    "title": "Sylvanian Families 4533 İkili Puset Figür",
+    "discount": 30,
     "coupon": ""
   },
   "1419": {
@@ -23,12 +39,28 @@
     "discount": 28,
     "coupon": ""
   },
-  "1429": {
-    "target": "https://www.hepsiburada.com/aklow-akyoleticaret-sylvanian-families-ikili-puset-4533-p-HBCV0000JZ5K33?magaza=akyoleticaret&utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.hepsiburada.com/aklow-akyoleticaret-sylvanian-families-ikili-puset-4533-p-HBCV0000JZ5K33?magaza=akyoleticaret",
-    "store": "HEPSIBURADA",
-    "title": "Sylvanian Families 4533 İkili Puset Figür",
-    "discount": 30,
+  "1432": {
+    "target": "https://www.pazarama.com/chakra-solid-3lu-havlu-seti-50x90-cm-beyaz-p-8682313364523?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.pazarama.com/chakra-solid-3lu-havlu-seti-50x90-cm-beyaz-p-8682313364523",
+    "store": "PAZARAMA",
+    "title": "Chakra Solıd 3'lü Havlu Seti 50x90 Cm Beyaz",
+    "discount": 50,
+    "coupon": ""
+  },
+  "1431": {
+    "target": "https://www.n11.com/urun/tcl-75c6k-4k-uhd-qd-miniled-75-google-tv-91634162?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/tcl-75c6k-4k-uhd-qd-miniled-75-google-tv-91634162",
+    "store": "N11",
+    "title": "TCL 75C6K Premium 4K Ultra HD 75\" 190 Ekran Uydu Alıcılı Google Smart Mini LED TV",
+    "discount": 14,
+    "coupon": ""
+  },
+  "1430": {
+    "target": "https://www.n11.com/urun/bestway-ultra-queen-2-kisilik-sisme-yatak-191x137x22cm-671gz-gri-98253051?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/bestway-ultra-queen-2-kisilik-sisme-yatak-191x137x22cm-671gz-gri-98253051",
+    "store": "N11",
+    "title": "Bestway Ultra Queen 2 Kişilik Şişme Yatak 191x137x22cm 671gz Gri",
+    "discount": 20,
     "coupon": ""
   },
   "1428": {
@@ -885,14 +917,6 @@
     "store": "N11",
     "title": "Samsung Galaxy A57 8 GB 256 GB (Samsung Türkiye Garantili)",
     "discount": 32,
-    "coupon": ""
-  },
-  "1158": {
-    "target": "https://www.n11.com/urun/samsung-galaxy-a07s-4-gb-128-gb-samsung-turkiye-garantili-146535639?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/samsung-galaxy-a07s-4-gb-128-gb-samsung-turkiye-garantili-146535639",
-    "store": "N11",
-    "title": "Samsung Galaxy A07s 4 GB 128 GB (Samsung Türkiye Garantili)",
-    "discount": 25,
     "coupon": ""
   },
   "1371": {
@@ -2373,30 +2397,6 @@
     "store": "HEPSIBURADA",
     "title": "Lumberjack Shell HI Su Geçirmez Erkek Outdoor Bot",
     "discount": 19,
-    "coupon": ""
-  },
-  "1160": {
-    "target": "https://www.hepsiburada.com/tcl-27c2a-pro-gaming-monitoru-27-1ms-160hz-dual-mode-uhd-4k-qd-mini-led-profesyonel-oyuncu-monitoru-hdmi-dp-2304-bolge-lokal-karartma-xdr-2000-nits-freesync-premium-pro-g-sync-compatible-p-HBCV0000GGBKIB?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.hepsiburada.com/tcl-27c2a-pro-gaming-monitoru-27-1ms-160hz-dual-mode-uhd-4k-qd-mini-led-profesyonel-oyuncu-monitoru-hdmi-dp-2304-bolge-lokal-karartma-xdr-2000-nits-freesync-premium-pro-g-sync-compatible-p-HBCV0000GGBKIB",
-    "store": "HEPSIBURADA",
-    "title": "TCL 27C2A Pro Gaming Monitörü 27\" 1ms 160Hz Dual-Mode UHD 4K Qd-Mini LED Profesyonel Oyuncu Monitörü (Hdmı+Dp, 2304 Bölg",
-    "discount": 0,
-    "coupon": ""
-  },
-  "1165": {
-    "target": "https://www.hepsiburada.com/lenovo-loq-amd-ryzen-7-250-16gb-512gb-ssd-rtx5050-freedos-15-3-tasinabilir-bilgisayar-83tn0097tr-p-HBCV0000IBEBJF?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.hepsiburada.com/lenovo-loq-amd-ryzen-7-250-16gb-512gb-ssd-rtx5050-freedos-15-3-tasinabilir-bilgisayar-83tn0097tr-p-HBCV0000IBEBJF",
-    "store": "HEPSIBURADA",
-    "title": "Lenovo LOQ AMD Ryzen 7 250 16GB 512GB SSD RTX5050 Freedos 15.3\" Taşınabilir Bilgisayar 83TN0097TR",
-    "discount": 0,
-    "coupon": ""
-  },
-  "1131": {
-    "target": "https://www.pazarama.com/vc-7-signature-line-elektrikli-dik-supurge-p-4066529038159?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.pazarama.com/vc-7-signature-line-elektrikli-dik-supurge-p-4066529038159",
-    "store": "PAZARAMA",
-    "title": "VC 7 Signature Line Elektrikli Dik Süpürge",
-    "discount": 27,
     "coupon": ""
   }
 }
