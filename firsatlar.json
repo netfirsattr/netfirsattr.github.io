@@ -1,5 +1,47 @@
 [
   {
+    "urun_id": "n11_155119768",
+    "baslik": "Katoys Kutulu Piyanolu Oyun Halısı",
+    "magaza": "N11",
+    "kategori": "teknoloji",
+    "fiyat": 649.0,
+    "eski_fiyat": 0.0,
+    "indirim": 35,
+    "url": "https://www.n11.com/urun/katoys-kutulu-piyanolu-oyun-halisi-155119768",
+    "img_url": "https://n11scdn.akamaized.net/a1/320_480/14/75/70/16/IMG-4409536211350574974.jpg",
+    "son_ts": 1798131856.3360808,
+    "kod": "1141",
+    "kategori_ad": "Teknoloji"
+  },
+  {
+    "urun_id": "n11_2414528",
+    "baslik": "Opalescence Cool Mint Beyazlatıcı 100 ML Florürlü Diş Macunu",
+    "magaza": "N11",
+    "kategori": "market_sarf",
+    "fiyat": 499.0,
+    "eski_fiyat": 0.0,
+    "indirim": 44,
+    "url": "https://www.n11.com/urun/opalescence-cool-mint-beyazlatici-100-ml-florurlu-dis-macunu-2414528",
+    "img_url": "https://n11scdn.akamaized.net/a1/320_480/15/08/62/19/IMG-3645886019573167885.jpg",
+    "son_ts": 1798129113.4455597,
+    "kod": "1099",
+    "kategori_ad": "Market & Sarf"
+  },
+  {
+    "urun_id": "pzr_8682313364523",
+    "baslik": "Chakra Solıd 3'lü Havlu Seti 50x90 Cm Beyaz",
+    "magaza": "PAZARAMA",
+    "kategori": "diger",
+    "fiyat": 1499.5,
+    "eski_fiyat": 0.0,
+    "indirim": 50,
+    "url": "https://www.pazarama.com/chakra-solid-3lu-havlu-seti-50x90-cm-beyaz-p-8682313364523",
+    "img_url": "https://img.pzrmcdn.com/mnresize/452/448/asset/8682313364523/images/chakrasold3lhavluseti50x90cmbeyaz-1.png",
+    "son_ts": 1798128478.2255337,
+    "kod": "1432",
+    "kategori_ad": "Diğer"
+  },
+  {
     "urun_id": "n11_99283369",
     "baslik": "Waldern BSNARAC Araba Bahçe Sulama Şarjlı Yüksek Basınçlı Yıkama Tabancası",
     "magaza": "N11",
@@ -14,20 +56,6 @@
     "kategori_ad": "Teknoloji"
   },
   {
-    "urun_id": "n11_2414528",
-    "baslik": "Opalescence Cool Mint Beyazlatıcı 100 ML Florürlü Diş Macunu",
-    "magaza": "N11",
-    "kategori": "market_sarf",
-    "fiyat": 499.0,
-    "eski_fiyat": 0.0,
-    "indirim": 44,
-    "url": "https://www.n11.com/urun/opalescence-cool-mint-beyazlatici-100-ml-florurlu-dis-macunu-2414528",
-    "img_url": "https://n11scdn.akamaized.net/a1/320_480/15/08/62/19/IMG-3645886019573167885.jpg",
-    "son_ts": 1798090466.578356,
-    "kod": "1099",
-    "kategori_ad": "Market & Sarf"
-  },
-  {
     "urun_id": "n11_139522674",
     "baslik": "VFİT V-Fit Flat Koşu Bandı 34 x 79 CM Minimal Yürüyüş Bandı Uzaktan Kumandalı & Eğimli",
     "magaza": "N11",
@@ -39,20 +67,6 @@
     "img_url": "https://n11scdn.akamaized.net/a1/320_480/15/06/54/43/IMG-8654193761259246956.jpg",
     "son_ts": 1798089518.981781,
     "kod": "1137",
-    "kategori_ad": "Diğer"
-  },
-  {
-    "urun_id": "pzr_8682313364523",
-    "baslik": "Chakra Solıd 3'lü Havlu Seti 50x90 Cm Beyaz",
-    "magaza": "PAZARAMA",
-    "kategori": "diger",
-    "fiyat": 1499.5,
-    "eski_fiyat": 0.0,
-    "indirim": 50,
-    "url": "https://www.pazarama.com/chakra-solid-3lu-havlu-seti-50x90-cm-beyaz-p-8682313364523",
-    "img_url": "https://img.pzrmcdn.com/mnresize/452/448/asset/8682313364523/images/chakrasold3lhavluseti50x90cmbeyaz-1.png",
-    "son_ts": 1798088765.81516,
-    "kod": "1432",
     "kategori_ad": "Diğer"
   },
   {
