@@ -1,5 +1,33 @@
 [
   {
+    "urun_id": "n11_139522674",
+    "baslik": "VFİT V-Fit Flat Koşu Bandı 34 x 79 CM Minimal Yürüyüş Bandı Uzaktan Kumandalı & Eğimli",
+    "magaza": "N11",
+    "kategori": "diger",
+    "fiyat": 3799.0,
+    "eski_fiyat": 0.0,
+    "indirim": 62,
+    "url": "https://www.n11.com/urun/vfit-v-fit-flat-kosu-bandi-34-x-79-cm-minimal-yuruyus-bandi-uzaktan-kumandali-egimli-139522674",
+    "img_url": "https://n11scdn.akamaized.net/a1/320_480/15/06/54/43/IMG-8654193761259246956.jpg",
+    "son_ts": 1798089518.981781,
+    "kod": "1137",
+    "kategori_ad": "Diğer"
+  },
+  {
+    "urun_id": "pzr_8682313364523",
+    "baslik": "Chakra Solıd 3'lü Havlu Seti 50x90 Cm Beyaz",
+    "magaza": "PAZARAMA",
+    "kategori": "diger",
+    "fiyat": 1499.5,
+    "eski_fiyat": 0.0,
+    "indirim": 50,
+    "url": "https://www.pazarama.com/chakra-solid-3lu-havlu-seti-50x90-cm-beyaz-p-8682313364523",
+    "img_url": "https://img.pzrmcdn.com/mnresize/452/448/asset/8682313364523/images/chakrasold3lhavluseti50x90cmbeyaz-1.png",
+    "son_ts": 1798088765.81516,
+    "kod": "1432",
+    "kategori_ad": "Diğer"
+  },
+  {
     "urun_id": "n11_2414528",
     "baslik": "Opalescence Cool Mint Beyazlatıcı 100 ML Florürlü Diş Macunu",
     "magaza": "N11",
@@ -40,34 +68,6 @@
     "son_ts": 1798068007.2647712,
     "kod": "1094",
     "kategori_ad": "Teknoloji"
-  },
-  {
-    "urun_id": "pzr_8682313364523",
-    "baslik": "Chakra Solıd 3'lü Havlu Seti 50x90 Cm Beyaz",
-    "magaza": "PAZARAMA",
-    "kategori": "diger",
-    "fiyat": 1499.5,
-    "eski_fiyat": 0.0,
-    "indirim": 50,
-    "url": "https://www.pazarama.com/chakra-solid-3lu-havlu-seti-50x90-cm-beyaz-p-8682313364523",
-    "img_url": "https://img.pzrmcdn.com/mnresize/452/448/asset/8682313364523/images/chakrasold3lhavluseti50x90cmbeyaz-1.png",
-    "son_ts": 1798060214.2550728,
-    "kod": "1432",
-    "kategori_ad": "Diğer"
-  },
-  {
-    "urun_id": "n11_139522674",
-    "baslik": "VFİT V-Fit Flat Koşu Bandı 34 x 79 CM Minimal Yürüyüş Bandı Uzaktan Kumandalı & Eğimli",
-    "magaza": "N11",
-    "kategori": "diger",
-    "fiyat": 3799.0,
-    "eski_fiyat": 0.0,
-    "indirim": 62,
-    "url": "https://www.n11.com/urun/vfit-v-fit-flat-kosu-bandi-34-x-79-cm-minimal-yuruyus-bandi-uzaktan-kumandali-egimli-139522674",
-    "img_url": "https://n11scdn.akamaized.net/a1/320_480/15/06/54/43/IMG-8654193761259246956.jpg",
-    "son_ts": 1798045452.543856,
-    "kod": "1137",
-    "kategori_ad": "Diğer"
   },
   {
     "urun_id": "1781935309",
@@ -277,20 +277,6 @@
     "img_url": "https://cdn.dsmcdn.com/ty2014/prod/QC_ENRICHMENT/20261110/14/09249fe1-f3b2-32ed-b76a-da3e2036419c/1_org_zoom.jpg",
     "son_ts": 1797326271.6763582,
     "kod": "1044",
-    "kategori_ad": "Diğer"
-  },
-  {
-    "urun_id": "ty_d8950ca2be2c",
-    "baslik": "The Touch By Seda Altın Fresh Floral Reed Diffuser - Çubuklu Oda Kokusu 110 ML",
-    "magaza": "TRENDYOL",
-    "kategori": "diger",
-    "fiyat": 299.0,
-    "eski_fiyat": 0.0,
-    "indirim": 31,
-    "url": "https://www.trendyol.com/the-touch-by-seda-altin/fresh-floral-reed-diffuser-cubuklu-oda-kokusu-110-ml-p-1221322336",
-    "img_url": "https://cdn.dsmcdn.com/ty2006/prod/QC_ENRICHMENT/20261104/02/06142c39-55b8-36e2-8e2d-493493cb4758/1_org_zoom.jpg",
-    "son_ts": 1797326269.357342,
-    "kod": "1043",
     "kategori_ad": "Diğer"
   },
   {
@@ -782,19 +768,5 @@
     "son_ts": 1796891641.1282012,
     "kod": "1049",
     "kategori_ad": "Mutfak & Kahve"
-  },
-  {
-    "urun_id": "517445233",
-    "baslik": "TP-Link Archer VX1800V 4 Port 1800 Mbps VDSL2 Modem",
-    "magaza": "TEKNOSA",
-    "kategori": "diger",
-    "fiyat": 2399.0,
-    "eski_fiyat": 0.0,
-    "indirim": 33,
-    "url": "https://www.teknosa.com/tp-link-archer-vx1800v-ax1800-cift-bantli-wifi-6-vdsladsl-modem-router-p-125349503",
-    "img_url": "https://cdn.akakce.com/x/tp-link/tp-link-archer-vx1800v-dual-bant-4-port-wifi-6-adsl2-vdsl-modem-ax1800.jpg",
-    "son_ts": 1796875581.3718433,
-    "kod": "1036",
-    "kategori_ad": "Diğer"
   }
 ]

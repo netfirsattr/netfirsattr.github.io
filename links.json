@@ -7,6 +7,14 @@
     "discount": 21,
     "coupon": ""
   },
+  "1433": {
+    "target": "https://www.n11.com/urun/reidan-yeni-nesil-92-120-cm-barfiks-cubugu-sungerli-ayarlanabilir-barfiks-49556972?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/reidan-yeni-nesil-92-120-cm-barfiks-cubugu-sungerli-ayarlanabilir-barfiks-49556972",
+    "store": "N11",
+    "title": "Reidan Yeni Nesil 92-120 CM Barfiks Çubuğu Süngerli Ayarlanabilir Barfiks",
+    "discount": 11,
+    "coupon": ""
+  },
   "1419": {
     "target": "https://www.hepsiburada.com/belirtilmemis-sylvanian-families-fil-ikizler-p-HBCV0000UZBDDF?magaza=toyigoo&utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.hepsiburada.com/belirtilmemis-sylvanian-families-fil-ikizler-p-HBCV0000UZBDDF?magaza=toyigoo",
@@ -2389,14 +2397,6 @@
     "store": "PAZARAMA",
     "title": "PİKAN CEVİZİ",
     "discount": 15,
-    "coupon": ""
-  },
-  "1215": {
-    "target": "https://www.hepsiburada.com/lumberjack-shell-hi-krk-5pr-siyah-erkek-outdoor-bot-p-HBCV0000AER2MU?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.hepsiburada.com/lumberjack-shell-hi-krk-5pr-siyah-erkek-outdoor-bot-p-HBCV0000AER2MU",
-    "store": "HEPSIBURADA",
-    "title": "Lumberjack Shell HI Su Geçirmez Erkek Outdoor Bot",
-    "discount": 19,
     "coupon": ""
   }
 }
