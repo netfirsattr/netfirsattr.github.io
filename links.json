@@ -1,12 +1,4 @@
 {
-  "1442": {
-    "target": "https://www.hepsiburada.com/philips-5000-serisi-blender-seti-800w-speedtrigger-teknolojisi-1-7-lt-hr2695-01-p-HBCV00006LC62W?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.hepsiburada.com/philips-5000-serisi-blender-seti-800w-speedtrigger-teknolojisi-1-7-lt-hr2695-01-p-HBCV00006LC62W",
-    "store": "HEPSIBURADA",
-    "title": "Philips 5000 Serisi HR2695/01 1200 W Blender Seti",
-    "discount": 25,
-    "coupon": ""
-  },
   "1158": {
     "target": "https://www.n11.com/urun/samsung-galaxy-a07s-4-gb-128-gb-samsung-turkiye-garantili-146535639?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.n11.com/urun/samsung-galaxy-a07s-4-gb-128-gb-samsung-turkiye-garantili-146535639",
@@ -15,12 +7,52 @@
     "discount": 21,
     "coupon": ""
   },
+  "1445": {
+    "target": "https://www.hepsiburada.com/philips-lumea-9000-bri958-00-ipl-lazer-epilasyon-aleti-gri-renkli-kablosuz-kullanim-ozelligi-p-HBCV0000GTY2E2?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.hepsiburada.com/philips-lumea-9000-bri958-00-ipl-lazer-epilasyon-aleti-gri-renkli-kablosuz-kullanim-ozelligi-p-HBCV0000GTY2E2",
+    "store": "HEPSIBURADA",
+    "title": "Philips Lumea 9000 BRI958/00 IPL Lazer Epilasyon Aleti",
+    "discount": 26,
+    "coupon": ""
+  },
+  "1446": {
+    "target": "https://www.hepsiburada.com/samsung-85qn80h-85-216-ekran-uydu-alicili-4k-ultra-hd-tizen-qled-tv-p-HBCV0000EXC7IJ?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.hepsiburada.com/samsung-85qn80h-85-216-ekran-uydu-alicili-4k-ultra-hd-tizen-qled-tv-p-HBCV0000EXC7IJ",
+    "store": "HEPSIBURADA",
+    "title": "Samsung 85QN80H 4K Ultra HD 85\" 216 Ekran Uydu Alıcılı Smart Neo QLED TV",
+    "discount": 41,
+    "coupon": ""
+  },
+  "1444": {
+    "target": "https://www.hepsiburada.com/fnirsi-swm-20-akilli-nokta-pil-punta-makinesi-renkli-ekranli-tasinabilir-18650-pil-kaynak-cihazi-p-HBCV0000DNRYZI?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.hepsiburada.com/fnirsi-swm-20-akilli-nokta-pil-punta-makinesi-renkli-ekranli-tasinabilir-18650-pil-kaynak-cihazi-p-HBCV0000DNRYZI",
+    "store": "HEPSIBURADA",
+    "title": "Fnirsi SWM-20 Taşınabilir Nokta Pil Punta Makinesi",
+    "discount": 26,
+    "coupon": ""
+  },
   "1419": {
     "target": "https://www.hepsiburada.com/belirtilmemis-sylvanian-families-fil-ikizler-p-HBCV0000UZBDDF?magaza=toyigoo&utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.hepsiburada.com/belirtilmemis-sylvanian-families-fil-ikizler-p-HBCV0000UZBDDF?magaza=toyigoo",
     "store": "HEPSIBURADA",
     "title": "Sylvanian Families 5774 Fil İkizler",
     "discount": 28,
+    "coupon": ""
+  },
+  "1443": {
+    "target": "https://www.n11.com/urun/fissler-vitaquick-premium-6-lt-duduklu-tencere-49767390?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/fissler-vitaquick-premium-6-lt-duduklu-tencere-49767390",
+    "store": "N11",
+    "title": "Fissler Vitaquick Premium 6 lt Düdüklü Tencere",
+    "discount": 16,
+    "coupon": ""
+  },
+  "1442": {
+    "target": "https://www.hepsiburada.com/philips-5000-serisi-blender-seti-800w-speedtrigger-teknolojisi-1-7-lt-hr2695-01-p-HBCV00006LC62W?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.hepsiburada.com/philips-5000-serisi-blender-seti-800w-speedtrigger-teknolojisi-1-7-lt-hr2695-01-p-HBCV00006LC62W",
+    "store": "HEPSIBURADA",
+    "title": "Philips 5000 Serisi HR2695/01 1200 W Blender Seti",
+    "discount": 25,
     "coupon": ""
   },
   "1440": {
@@ -2365,38 +2397,6 @@
     "store": "PAZARAMA",
     "title": "Karaca New Year Yılbaşı Forstar Pipetli Çelik Termos 1200 ml",
     "discount": 24,
-    "coupon": ""
-  },
-  "1093": {
-    "target": "https://www.trendyol.com/momordica/coconut-mix-250-ml-p-974364895?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.trendyol.com/momordica/coconut-mix-250-ml-p-974364895",
-    "store": "TRENDYOL",
-    "title": "MOMORDİCA Coconut Mix - 250 ml",
-    "discount": 1,
-    "coupon": ""
-  },
-  "1223": {
-    "target": "https://www.pazarama.com/karaca-starnews-kupa-yilbasi-seramik-410ml-8683650490289-p-8683650490289?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.pazarama.com/karaca-starnews-kupa-yilbasi-seramik-410ml-8683650490289-p-8683650490289",
-    "store": "PAZARAMA",
-    "title": "Karaca New Year Yılbaşı Starnews Kupa 410 ml",
-    "discount": 13,
-    "coupon": ""
-  },
-  "1224": {
-    "target": "https://www.pazarama.com/karaca-post-card-kupa-seti-2-kisilik-porselen-230ml-8683650490418-p-8683650490418?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.pazarama.com/karaca-post-card-kupa-seti-2-kisilik-porselen-230ml-8683650490418-p-8683650490418",
-    "store": "PAZARAMA",
-    "title": "Karaca New Year Post Card 2 Kişilik Kupa Seti 230 ml",
-    "discount": 13,
-    "coupon": ""
-  },
-  "1221": {
-    "target": "https://www.pazarama.com/new-year-yilbasi-kirmizi-cizgili-330-ml-kupa-p-8683650152569?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.pazarama.com/new-year-yilbasi-kirmizi-cizgili-330-ml-kupa-p-8683650152569",
-    "store": "PAZARAMA",
-    "title": "Karaca New Year Yılbaşı Kırmızı Çizgili 330 ml Kupa",
-    "discount": 13,
     "coupon": ""
   }
 }

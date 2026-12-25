@@ -1,19 +1,5 @@
 [
   {
-    "urun_id": "sc1278",
-    "baslik": "Tecno Spark 30C 256 GB 8 GB Ram Beyaz",
-    "magaza": "N11",
-    "kategori": "diger",
-    "fiyat": 12999.0,
-    "eski_fiyat": 0.0,
-    "indirim": 27,
-    "url": "https://www.n11.com/urun/tecno-spark-30c-8-gb-256-gb-tecno-turkiye-garantili-66125787?magaza=marmarastoretr&renk=beyaz&dahili-hafiza=256-gb",
-    "img_url": "https://cdn.cimri.io/image/1000x1000/tecno-spark-30c-256-gb-8-gb-ram-beyaz_936583831.jpg",
-    "son_ts": 1798178649.63654,
-    "kod": "1440",
-    "kategori_ad": "Diğer"
-  },
-  {
     "urun_id": "pzr_8682313364523",
     "baslik": "Chakra Solıd 3'lü Havlu Seti 50x90 Cm Beyaz",
     "magaza": "PAZARAMA",
@@ -23,7 +9,7 @@
     "indirim": 50,
     "url": "https://www.pazarama.com/chakra-solid-3lu-havlu-seti-50x90-cm-beyaz-p-8682313364523",
     "img_url": "https://img.pzrmcdn.com/mnresize/452/448/asset/8682313364523/images/chakrasold3lhavluseti50x90cmbeyaz-1.png",
-    "son_ts": 1798175365.523154,
+    "son_ts": 1798197693.1823997,
     "kod": "1432",
     "kategori_ad": "Diğer"
   },
@@ -37,7 +23,7 @@
     "indirim": 44,
     "url": "https://www.n11.com/urun/opalescence-cool-mint-beyazlatici-100-ml-florurlu-dis-macunu-2414528",
     "img_url": "https://n11scdn.akamaized.net/a1/320_480/15/08/62/19/IMG-3645886019573167885.jpg",
-    "son_ts": 1798174095.158511,
+    "son_ts": 1798196836.3842506,
     "kod": "1099",
     "kategori_ad": "Market & Sarf"
   },
@@ -51,9 +37,37 @@
     "indirim": 33,
     "url": "https://www.n11.com/urun/waldern-bsnarac-araba-bahce-sulama-sarjli-yuksek-basincli-yikama-tabancasi-99283369",
     "img_url": "https://n11scdn.akamaized.net/a1/320_480/11/59/93/78/IMG-7547284432992448621.jpg",
-    "son_ts": 1798174078.2430313,
+    "son_ts": 1798196759.6867719,
     "kod": "1096",
     "kategori_ad": "Teknoloji"
+  },
+  {
+    "urun_id": "694868088",
+    "baslik": "Philips 5000 Serisi HR2695/01 1200 W Blender Seti",
+    "magaza": "HEPSİBURADA",
+    "kategori": "mutfak_kahve",
+    "fiyat": 2662.65,
+    "eski_fiyat": 0.0,
+    "indirim": 25,
+    "url": "https://www.hepsiburada.com/philips-5000-serisi-blender-seti-800w-speedtrigger-teknolojisi-1-7-lt-hr2695-01-p-HBCV00006LC62W",
+    "img_url": "https://cdn.akakce.com/x/philips/philips-5000-serisi-hr2695-01-1200-w-seti.jpg",
+    "son_ts": 1798195746.515914,
+    "kod": "1442",
+    "kategori_ad": "Mutfak & Kahve"
+  },
+  {
+    "urun_id": "sc1278",
+    "baslik": "Tecno Spark 30C 256 GB 8 GB Ram Beyaz",
+    "magaza": "N11",
+    "kategori": "diger",
+    "fiyat": 12999.0,
+    "eski_fiyat": 0.0,
+    "indirim": 27,
+    "url": "https://www.n11.com/urun/tecno-spark-30c-8-gb-256-gb-tecno-turkiye-garantili-66125787?magaza=marmarastoretr&renk=beyaz&dahili-hafiza=256-gb",
+    "img_url": "https://cdn.cimri.io/image/1000x1000/tecno-spark-30c-256-gb-8-gb-ram-beyaz_936583831.jpg",
+    "son_ts": 1798178649.63654,
+    "kod": "1440",
+    "kategori_ad": "Diğer"
   },
   {
     "urun_id": "n11_155119768",
