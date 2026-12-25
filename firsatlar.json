@@ -1,19 +1,5 @@
 [
   {
-    "urun_id": "pzr_8682313364523",
-    "baslik": "Chakra Solıd 3'lü Havlu Seti 50x90 Cm Beyaz",
-    "magaza": "PAZARAMA",
-    "kategori": "diger",
-    "fiyat": 1499.5,
-    "eski_fiyat": 0.0,
-    "indirim": 50,
-    "url": "https://www.pazarama.com/chakra-solid-3lu-havlu-seti-50x90-cm-beyaz-p-8682313364523",
-    "img_url": "https://img.pzrmcdn.com/mnresize/452/448/asset/8682313364523/images/chakrasold3lhavluseti50x90cmbeyaz-1.png",
-    "son_ts": 1798219458.4058356,
-    "kod": "1432",
-    "kategori_ad": "Diğer"
-  },
-  {
     "urun_id": "n11_2414528",
     "baslik": "Opalescence Cool Mint Beyazlatıcı 100 ML Florürlü Diş Macunu",
     "magaza": "N11",
@@ -23,7 +9,7 @@
     "indirim": 44,
     "url": "https://www.n11.com/urun/opalescence-cool-mint-beyazlatici-100-ml-florurlu-dis-macunu-2414528",
     "img_url": "https://n11scdn.akamaized.net/a1/320_480/15/08/62/19/IMG-3645886019573167885.jpg",
-    "son_ts": 1798219282.9008014,
+    "son_ts": 1798241653.5825496,
     "kod": "1099",
     "kategori_ad": "Market & Sarf"
   },
@@ -37,9 +23,23 @@
     "indirim": 33,
     "url": "https://www.n11.com/urun/waldern-bsnarac-araba-bahce-sulama-sarjli-yuksek-basincli-yikama-tabancasi-99283369",
     "img_url": "https://n11scdn.akamaized.net/a1/320_480/11/59/93/78/IMG-7547284432992448621.jpg",
-    "son_ts": 1798219266.3244767,
+    "son_ts": 1798241628.993089,
     "kod": "1096",
     "kategori_ad": "Teknoloji"
+  },
+  {
+    "urun_id": "pzr_8682313364523",
+    "baslik": "Chakra Solıd 3'lü Havlu Seti 50x90 Cm Beyaz",
+    "magaza": "PAZARAMA",
+    "kategori": "diger",
+    "fiyat": 1499.5,
+    "eski_fiyat": 0.0,
+    "indirim": 50,
+    "url": "https://www.pazarama.com/chakra-solid-3lu-havlu-seti-50x90-cm-beyaz-p-8682313364523",
+    "img_url": "https://img.pzrmcdn.com/mnresize/452/448/asset/8682313364523/images/chakrasold3lhavluseti50x90cmbeyaz-1.png",
+    "son_ts": 1798219458.4058356,
+    "kod": "1432",
+    "kategori_ad": "Diğer"
   },
   {
     "urun_id": "556653641",
@@ -126,20 +126,6 @@
     "son_ts": 1798089518.981781,
     "kod": "1137",
     "kategori_ad": "Diğer"
-  },
-  {
-    "urun_id": "n11_154363579",
-    "baslik": "Parça Manyetik Yapı Blokları Eğitici Mıknatıslı İnşa Oyuncağı",
-    "magaza": "N11",
-    "kategori": "teknoloji",
-    "fiyat": 1149.0,
-    "eski_fiyat": 0.0,
-    "indirim": 60,
-    "url": "https://www.n11.com/urun/72-parca-manyetik-yapi-bloklari-egitici-miknatisli-insa-oyuncagi-154363579",
-    "img_url": "https://n11scdn.akamaized.net/a1/320_480/14/65/79/41/IMG-1166819173424691059.jpg",
-    "son_ts": 1798068007.2647712,
-    "kod": "1094",
-    "kategori_ad": "Teknoloji"
   },
   {
     "urun_id": "n11_4973650",
