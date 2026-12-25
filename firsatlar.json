@@ -1,5 +1,34 @@
 [
   {
+    "urun_id": "1461096490",
+    "baslik": "Fnirsi SWM-20 Taşınabilir Nokta Pil Punta Makinesi",
+    "magaza": "HEPSİBURADA",
+    "kategori": "diger",
+    "fiyat": 4600.0,
+    "eski_fiyat": 0.0,
+    "indirim": 26,
+    "url": "https://www.hepsiburada.com/fnirsi-swm-20-akilli-nokta-pil-punta-makinesi-renkli-ekranli-tasinabilir-18650-pil-kaynak-cihazi-p-HBCV0000DNRYZI",
+    "img_url": "https://cdn.akakce.com/x/fnirsi/fnirsi-swm-20-tasinabilir-nokta-pil.jpg",
+    "son_ts": 1798203025.1112437,
+    "kod": "1444",
+    "kategori_ad": "Diğer"
+  },
+  {
+    "urun_id": "556653641",
+    "baslik": "Philips Lumea 9000 BRI958/00 IPL Lazer Epilasyon Aleti",
+    "magaza": "HEPSİBURADA",
+    "kategori": "diger",
+    "fiyat": 7592.54,
+    "eski_fiyat": 0.0,
+    "indirim": 26,
+    "url": "https://www.hepsiburada.com/philips-lumea-9000-bri958-00-ipl-lazer-epilasyon-aleti-gri-renkli-kablosuz-kullanim-ozelligi-p-HBCV0000GTY2E2",
+    "img_url": "https://cdn.akakce.com/x/philips/philips-lumea-ipl-9000-bri958-00-ipl-lazer.jpg",
+    "son_ts": 1798199478.453148,
+    "kod": "1445",
+    "kategori_ad": "Diğer",
+    "sayfa": "philips-lumea-9000-bri958-00-ipl-lazer-epilasyon"
+  },
+  {
     "urun_id": "pzr_8682313364523",
     "baslik": "Chakra Solıd 3'lü Havlu Seti 50x90 Cm Beyaz",
     "magaza": "PAZARAMA",
@@ -53,7 +82,8 @@
     "img_url": "https://cdn.akakce.com/x/philips/philips-5000-serisi-hr2695-01-1200-w-seti.jpg",
     "son_ts": 1798195746.515914,
     "kod": "1442",
-    "kategori_ad": "Mutfak & Kahve"
+    "kategori_ad": "Mutfak & Kahve",
+    "sayfa": "philips-5000-serisi-hr2695-01-1200-w-blender"
   },
   {
     "urun_id": "sc1278",

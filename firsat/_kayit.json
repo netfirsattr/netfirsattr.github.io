@@ -1,1 +1,62 @@
-{}
+{
+ "556653641": {
+  "slug": "philips-lumea-9000-bri958-00-ipl-lazer-epilasyon",
+  "ilk": "2026-12-25",
+  "akakce": true,
+  "son": {
+   "urun_id": "556653641",
+   "baslik": "Philips Lumea 9000 BRI958/00 IPL Lazer Epilasyon Aleti",
+   "magaza": "HEPSİBURADA",
+   "kategori": "diger",
+   "fiyat": 7592.54,
+   "eski_fiyat": 0.0,
+   "indirim": 26,
+   "url": "https://www.hepsiburada.com/philips-lumea-9000-bri958-00-ipl-lazer-epilasyon-aleti-gri-renkli-kablosuz-kullanim-ozelligi-p-HBCV0000GTY2E2",
+   "img_url": "https://cdn.akakce.com/x/philips/philips-lumea-ipl-9000-bri958-00-ipl-lazer.jpg",
+   "son_ts": 1798199478.453148,
+   "kod": "1445",
+   "kategori_ad": "Diğer"
+  },
+  "analiz": {
+   "gun": 0.575632840635048,
+   "kapsam": 1,
+   "min30": 7592.54,
+   "min90": 7592.54,
+   "medyan90": 7592.54,
+   "gercek_indirim": 0
+  },
+  "bitti": false,
+  "imza": "7592.54|https://cdn.akakce.com/x/philips/philips-lumea-ipl-9000-bri958-00-ipl-lazer.jpg|7592.54",
+  "lastmod": "2026-12-25"
+ },
+ "694868088": {
+  "slug": "philips-5000-serisi-hr2695-01-1200-w-blender",
+  "ilk": "2026-12-25",
+  "akakce": true,
+  "son": {
+   "urun_id": "694868088",
+   "baslik": "Philips 5000 Serisi HR2695/01 1200 W Blender Seti",
+   "magaza": "HEPSİBURADA",
+   "kategori": "mutfak_kahve",
+   "fiyat": 2662.65,
+   "eski_fiyat": 0.0,
+   "indirim": 25,
+   "url": "https://www.hepsiburada.com/philips-5000-serisi-blender-seti-800w-speedtrigger-teknolojisi-1-7-lt-hr2695-01-p-HBCV00006LC62W",
+   "img_url": "https://cdn.akakce.com/x/philips/philips-5000-serisi-hr2695-01-1200-w-seti.jpg",
+   "son_ts": 1798195746.515914,
+   "kod": "1442",
+   "kategori_ad": "Mutfak & Kahve"
+  },
+  "analiz": {
+   "gun": 0.08668952657944626,
+   "kapsam": 1,
+   "min30": 2499.0,
+   "min90": 2499.0,
+   "medyan90": 2580.825,
+   "gercek_indirim": -3
+  },
+  "bitti": false,
+  "imza": "2662.65|https://cdn.akakce.com/x/philips/philips-5000-serisi-hr2695-01-1200-w-seti.jpg|2499.0",
+  "lastmod": "2026-12-25"
+ }
+}
