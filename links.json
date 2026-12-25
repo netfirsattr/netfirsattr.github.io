@@ -1,4 +1,12 @@
 {
+  "1435": {
+    "target": "https://www.n11.com/urun/lg-lg-oled77g64lw-4k-ultra-hd-77-195-ekran-uydu-alicili-webos-smart-oled-evo-tv-132465481?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/lg-lg-oled77g64lw-4k-ultra-hd-77-195-ekran-uydu-alicili-webos-smart-oled-evo-tv-132465481",
+    "store": "N11",
+    "title": "LG OLED77G64LW 4K Ultra HD 77\" 195 Ekran Uydu Alıcılı webOS Smart OLED Evo TV",
+    "discount": 12,
+    "coupon": ""
+  },
   "1158": {
     "target": "https://www.n11.com/urun/samsung-galaxy-a07s-4-gb-128-gb-samsung-turkiye-garantili-146535639?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.n11.com/urun/samsung-galaxy-a07s-4-gb-128-gb-samsung-turkiye-garantili-146535639",
@@ -15,12 +23,12 @@
     "discount": 28,
     "coupon": ""
   },
-  "1435": {
-    "target": "https://www.n11.com/urun/lg-lg-oled77g64lw-4k-ultra-hd-77-195-ekran-uydu-alicili-webos-smart-oled-evo-tv-132465481?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/lg-lg-oled77g64lw-4k-ultra-hd-77-195-ekran-uydu-alicili-webos-smart-oled-evo-tv-132465481",
-    "store": "N11",
-    "title": "LG OLED77G64LW 4K Ultra HD 77\" 195 Ekran Uydu Alıcılı webOS Smart OLED Evo TV",
-    "discount": 12,
+  "1437": {
+    "target": "https://www.trendyol.com/tcl/75q7d-pro-75-inc-4k-uhd-uydu-alicili-google-sqd-miniled-tv-p-1142677066?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.trendyol.com/tcl/75q7d-pro-75-inc-4k-uhd-uydu-alicili-google-sqd-miniled-tv-p-1142677066",
+    "store": "TRENDYOL",
+    "title": "TCL 75Q7D Pro 4K Ultra HD 75\" 190 Ekran Uydu Alıcılı Google Smart SQD Mini LED TV",
+    "discount": 13,
     "coupon": ""
   },
   "1436": {
@@ -2389,14 +2397,6 @@
     "store": "HEPSIBURADA",
     "title": "Asus Vivobook 15 X1504VA-BQ5919W Intel Core 5 120U 16GB 512GB SSD Windows 11 Home 15.6\" Taşınabilir Bilgisayar",
     "discount": 12,
-    "coupon": ""
-  },
-  "1220": {
-    "target": "https://www.pazarama.com/aydin-yoresi-memecik-cinsi-sofralik-tatlandirilmis-cizik-zeytin-3-kg-p-cvz033?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.pazarama.com/aydin-yoresi-memecik-cinsi-sofralik-tatlandirilmis-cizik-zeytin-3-kg-p-cvz033",
-    "store": "PAZARAMA",
-    "title": "Aydın Yöresi Memecik Cinsi Sofralık Tatlandırılmış Çizik Zeytin 3 Kg (150-170) Kalibre",
-    "discount": 15,
     "coupon": ""
   }
 }
