@@ -1,5 +1,33 @@
 [
   {
+    "urun_id": "sc1278",
+    "baslik": "Tecno Spark 30C 256 GB 8 GB Ram Beyaz",
+    "magaza": "N11",
+    "kategori": "diger",
+    "fiyat": 12999.0,
+    "eski_fiyat": 0.0,
+    "indirim": 27,
+    "url": "https://www.n11.com/urun/tecno-spark-30c-8-gb-256-gb-tecno-turkiye-garantili-66125787?magaza=marmarastoretr&renk=beyaz&dahili-hafiza=256-gb",
+    "img_url": "https://cdn.cimri.io/image/1000x1000/tecno-spark-30c-256-gb-8-gb-ram-beyaz_936583831.jpg",
+    "son_ts": 1798178649.63654,
+    "kod": "1440",
+    "kategori_ad": "Diğer"
+  },
+  {
+    "urun_id": "pzr_8682313364523",
+    "baslik": "Chakra Solıd 3'lü Havlu Seti 50x90 Cm Beyaz",
+    "magaza": "PAZARAMA",
+    "kategori": "diger",
+    "fiyat": 1499.5,
+    "eski_fiyat": 0.0,
+    "indirim": 50,
+    "url": "https://www.pazarama.com/chakra-solid-3lu-havlu-seti-50x90-cm-beyaz-p-8682313364523",
+    "img_url": "https://img.pzrmcdn.com/mnresize/452/448/asset/8682313364523/images/chakrasold3lhavluseti50x90cmbeyaz-1.png",
+    "son_ts": 1798175365.523154,
+    "kod": "1432",
+    "kategori_ad": "Diğer"
+  },
+  {
     "urun_id": "n11_2414528",
     "baslik": "Opalescence Cool Mint Beyazlatıcı 100 ML Florürlü Diş Macunu",
     "magaza": "N11",
@@ -40,20 +68,6 @@
     "son_ts": 1798153488.1436126,
     "kod": "1141",
     "kategori_ad": "Teknoloji"
-  },
-  {
-    "urun_id": "pzr_8682313364523",
-    "baslik": "Chakra Solıd 3'lü Havlu Seti 50x90 Cm Beyaz",
-    "magaza": "PAZARAMA",
-    "kategori": "diger",
-    "fiyat": 1499.5,
-    "eski_fiyat": 0.0,
-    "indirim": 50,
-    "url": "https://www.pazarama.com/chakra-solid-3lu-havlu-seti-50x90-cm-beyaz-p-8682313364523",
-    "img_url": "https://img.pzrmcdn.com/mnresize/452/448/asset/8682313364523/images/chakrasold3lhavluseti50x90cmbeyaz-1.png",
-    "son_ts": 1798128478.2255337,
-    "kod": "1432",
-    "kategori_ad": "Diğer"
   },
   {
     "urun_id": "n11_139522674",
