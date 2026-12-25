@@ -15,6 +15,14 @@
     "discount": 34,
     "coupon": ""
   },
+  "1447": {
+    "target": "https://www.hepsiburada.com/mega-avm-360-oynar-baslikli-sicak-soguk-su-girisli-mutfak-bataryasi-p-HBCV00001ULFD8?magaza=Çelik%20Yapı%20Market&utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.hepsiburada.com/mega-avm-360-oynar-baslikli-sicak-soguk-su-girisli-mutfak-bataryasi-p-HBCV00001ULFD8?magaza=Çelik%20Yapı%20Market",
+    "store": "HEPSIBURADA",
+    "title": "E.C.A Niobe 102118098 Krom Eviye Bataryası",
+    "discount": 36,
+    "coupon": ""
+  },
   "1419": {
     "target": "https://www.hepsiburada.com/belirtilmemis-sylvanian-families-fil-ikizler-p-HBCV0000UZBDDF?magaza=toyigoo&utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.hepsiburada.com/belirtilmemis-sylvanian-families-fil-ikizler-p-HBCV0000UZBDDF?magaza=toyigoo",
@@ -23,19 +31,19 @@
     "discount": 28,
     "coupon": ""
   },
-  "1444": {
-    "target": "https://www.hepsiburada.com/fnirsi-swm-20-akilli-nokta-pil-punta-makinesi-renkli-ekranli-tasinabilir-18650-pil-kaynak-cihazi-p-HBCV0000DNRYZI?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.hepsiburada.com/fnirsi-swm-20-akilli-nokta-pil-punta-makinesi-renkli-ekranli-tasinabilir-18650-pil-kaynak-cihazi-p-HBCV0000DNRYZI",
-    "store": "HEPSIBURADA",
-    "title": "Fnirsi SWM-20 Taşınabilir Nokta Pil Punta Makinesi",
-    "discount": 26,
-    "coupon": ""
-  },
   "1445": {
     "target": "https://www.hepsiburada.com/philips-lumea-9000-bri958-00-ipl-lazer-epilasyon-aleti-gri-renkli-kablosuz-kullanim-ozelligi-p-HBCV0000GTY2E2?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.hepsiburada.com/philips-lumea-9000-bri958-00-ipl-lazer-epilasyon-aleti-gri-renkli-kablosuz-kullanim-ozelligi-p-HBCV0000GTY2E2",
     "store": "HEPSIBURADA",
     "title": "Philips Lumea 9000 BRI958/00 IPL Lazer Epilasyon Aleti",
+    "discount": 26,
+    "coupon": ""
+  },
+  "1444": {
+    "target": "https://www.hepsiburada.com/fnirsi-swm-20-akilli-nokta-pil-punta-makinesi-renkli-ekranli-tasinabilir-18650-pil-kaynak-cihazi-p-HBCV0000DNRYZI?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.hepsiburada.com/fnirsi-swm-20-akilli-nokta-pil-punta-makinesi-renkli-ekranli-tasinabilir-18650-pil-kaynak-cihazi-p-HBCV0000DNRYZI",
+    "store": "HEPSIBURADA",
+    "title": "Fnirsi SWM-20 Taşınabilir Nokta Pil Punta Makinesi",
     "discount": 26,
     "coupon": ""
   },
@@ -2389,14 +2397,6 @@
     "store": "N11",
     "title": "Light Home 3x3 Metre 300 Led Usb Perde Led Kumandalı 8 Modlu Dekoratif Peri Işığı Gün Işığı Gün ışığı",
     "discount": 46,
-    "coupon": ""
-  },
-  "1125": {
-    "target": "https://www.pazarama.com/karaca-forstar-pipetli-celik-termos-1200-ml-p-8683650423386?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.pazarama.com/karaca-forstar-pipetli-celik-termos-1200-ml-p-8683650423386",
-    "store": "PAZARAMA",
-    "title": "Karaca New Year Yılbaşı Forstar Pipetli Çelik Termos 1200 ml",
-    "discount": 24,
     "coupon": ""
   }
 }
