@@ -15,6 +15,30 @@
     "discount": 36,
     "coupon": ""
   },
+  "1173": {
+    "target": "https://www.n11.com/urun/intex-full-dura-beam-prestige-downy-sisme-yatak-koyu-yesil-kucuk-cift-kisilik-koyu-yesil-83579459?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/intex-full-dura-beam-prestige-downy-sisme-yatak-koyu-yesil-kucuk-cift-kisilik-koyu-yesil-83579459",
+    "store": "N11",
+    "title": "INTEX Full Dura-Beam Prestige Downy Şişme Yatak-Koyu Yeşil-Küçük Çift Kişilik Koyu Yeşil",
+    "discount": 50,
+    "coupon": ""
+  },
+  "1448": {
+    "target": "https://www.n11.com/urun/samsung-galaxy-a37-8-gb-256-gb-akilli-telefon-samsung-turkiye-garantili-123382261?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/samsung-galaxy-a37-8-gb-256-gb-akilli-telefon-samsung-turkiye-garantili-123382261",
+    "store": "N11",
+    "title": "Samsung Galaxy A37 8 GB 256 GB Akıllı Telefon (Samsung Türkiye Garantili)",
+    "discount": 23,
+    "coupon": ""
+  },
+  "1449": {
+    "target": "https://www.n11.com/urun/samsung-galaxy-a37-8-gb-256-gb-akilli-telefon-samsung-turkiye-garantili-123382261?utm_source=ig&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/samsung-galaxy-a37-8-gb-256-gb-akilli-telefon-samsung-turkiye-garantili-123382261?utm_source=ig&utm_medium=otonom&utm_campaign=netfirsat",
+    "store": "N11",
+    "title": "",
+    "discount": 0,
+    "coupon": ""
+  },
   "1082": {
     "target": "https://www.hepsiburada.com/hp-victus-intel-core-i5-13420h-16gb-512gb-ssd-rtx4050-windows-11-home-15-6-tasinabilir-bilgisayar-b7tg7ea-p-HBCV00008YPL3K?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.hepsiburada.com/hp-victus-intel-core-i5-13420h-16gb-512gb-ssd-rtx4050-windows-11-home-15-6-tasinabilir-bilgisayar-b7tg7ea-p-HBCV00008YPL3K",
@@ -2373,30 +2397,6 @@
     "store": "PAZARAMA",
     "title": "Karaca New Year Yılbaşı Candy Bow 2 Kişilik Kahve Fincan Takımı 90 ml",
     "discount": 16,
-    "coupon": ""
-  },
-  "1167": {
-    "target": "https://www.pazarama.com/karaca-kupa-porselen-470ml-yilbasi-pelus-dog-8683650490333-p-8683650490333?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.pazarama.com/karaca-kupa-porselen-470ml-yilbasi-pelus-dog-8683650490333-p-8683650490333",
-    "store": "PAZARAMA",
-    "title": "Karaca New Year Yılbaşı Fluffy Dog Peluş Oyuncak Hediyeli Kupa Seti 470 ml",
-    "discount": 10,
-    "coupon": ""
-  },
-  "1229": {
-    "target": "https://www.n11.com/urun/genius-store-oversize-tam-fermuarli-kuzu-sweatshirt-ici-polarli-sherpa-kumas-sweatshirt-siyah-55452137?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/genius-store-oversize-tam-fermuarli-kuzu-sweatshirt-ici-polarli-sherpa-kumas-sweatshirt-siyah-55452137",
-    "store": "N11",
-    "title": "Genius Store Oversize Tam Fermuarlı Kuzu Sweatshirt İçi Polarlı Sherpa Kumaş Sweatshirt Siyah",
-    "discount": 15,
-    "coupon": ""
-  },
-  "1227": {
-    "target": "https://www.n11.com/urun/light-home-3x3-metre-300-led-usb-perde-led-kumandali-8-modlu-dekoratif-peri-isigi-gun-isigi-gun-isigi-132189250?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/light-home-3x3-metre-300-led-usb-perde-led-kumandali-8-modlu-dekoratif-peri-isigi-gun-isigi-gun-isigi-132189250",
-    "store": "N11",
-    "title": "Light Home 3x3 Metre 300 Led Usb Perde Led Kumandalı 8 Modlu Dekoratif Peri Işığı Gün Işığı Gün ışığı",
-    "discount": 46,
     "coupon": ""
   }
 }

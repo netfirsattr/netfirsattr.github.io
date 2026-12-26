@@ -9,7 +9,7 @@
     "indirim": 44,
     "url": "https://www.n11.com/urun/opalescence-cool-mint-beyazlatici-100-ml-florurlu-dis-macunu-2414528",
     "img_url": "https://n11scdn.akamaized.net/a1/320_480/15/08/62/19/IMG-3645886019573167885.jpg",
-    "son_ts": 1798241653.5825496,
+    "son_ts": 1798264151.5287898,
     "kod": "1099",
     "kategori_ad": "Market & Sarf"
   },
@@ -23,8 +23,36 @@
     "indirim": 33,
     "url": "https://www.n11.com/urun/waldern-bsnarac-araba-bahce-sulama-sarjli-yuksek-basincli-yikama-tabancasi-99283369",
     "img_url": "https://n11scdn.akamaized.net/a1/320_480/11/59/93/78/IMG-7547284432992448621.jpg",
-    "son_ts": 1798241628.993089,
+    "son_ts": 1798264138.2187877,
     "kod": "1096",
+    "kategori_ad": "Teknoloji"
+  },
+  {
+    "urun_id": "n11_83579459",
+    "baslik": "INTEX Full Dura-Beam Prestige Downy Şişme Yatak-Koyu Yeşil-Küçük Çift Kişilik Koyu Yeşil",
+    "magaza": "N11",
+    "kategori": "diger",
+    "fiyat": 1299.0,
+    "eski_fiyat": 0.0,
+    "indirim": 50,
+    "url": "https://www.n11.com/urun/intex-full-dura-beam-prestige-downy-sisme-yatak-koyu-yesil-kucuk-cift-kisilik-koyu-yesil-83579459",
+    "img_url": "https://n11scdn.akamaized.net/a1/320_480/11/57/84/43/IMG-1531560085827275461.jpg",
+    "son_ts": 1798262497.8585744,
+    "kod": "1173",
+    "kategori_ad": "Diğer"
+  },
+  {
+    "urun_id": "n11_154363579",
+    "baslik": "Parça Manyetik Yapı Blokları Eğitici Mıknatıslı İnşa Oyuncağı",
+    "magaza": "N11",
+    "kategori": "teknoloji",
+    "fiyat": 1149.0,
+    "eski_fiyat": 0.0,
+    "indirim": 60,
+    "url": "https://www.n11.com/urun/72-parca-manyetik-yapi-bloklari-egitici-miknatisli-insa-oyuncagi-154363579",
+    "img_url": "https://n11scdn.akamaized.net/a1/320_480/14/65/79/41/IMG-1166819173424691059.jpg",
+    "son_ts": 1798262448.6818058,
+    "kod": "1094",
     "kategori_ad": "Teknoloji"
   },
   {
@@ -112,20 +140,6 @@
     "son_ts": 1798153488.1436126,
     "kod": "1141",
     "kategori_ad": "Teknoloji"
-  },
-  {
-    "urun_id": "n11_139522674",
-    "baslik": "VFİT V-Fit Flat Koşu Bandı 34 x 79 CM Minimal Yürüyüş Bandı Uzaktan Kumandalı & Eğimli",
-    "magaza": "N11",
-    "kategori": "diger",
-    "fiyat": 3799.0,
-    "eski_fiyat": 0.0,
-    "indirim": 62,
-    "url": "https://www.n11.com/urun/vfit-v-fit-flat-kosu-bandi-34-x-79-cm-minimal-yuruyus-bandi-uzaktan-kumandali-egimli-139522674",
-    "img_url": "https://n11scdn.akamaized.net/a1/320_480/15/06/54/43/IMG-8654193761259246956.jpg",
-    "son_ts": 1798089518.981781,
-    "kod": "1137",
-    "kategori_ad": "Diğer"
   },
   {
     "urun_id": "n11_4973650",
