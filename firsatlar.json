@@ -1,5 +1,33 @@
 [
   {
+    "urun_id": "n11_123382026",
+    "baslik": "Samsung Galaxy A57 8 GB 256 GB (Samsung Türkiye Garantili)",
+    "magaza": "N11",
+    "kategori": "diger",
+    "fiyat": 31299.0,
+    "eski_fiyat": 0.0,
+    "indirim": 32,
+    "url": "https://www.n11.com/urun/samsung-galaxy-a57-8-gb-256-gb-samsung-turkiye-garantili-123382026",
+    "img_url": "https://n11scdn.akamaized.net/a1/320_480/08/97/55/29/IMG-7652719178984299910.png",
+    "son_ts": 1798328083.286778,
+    "kod": "1159",
+    "kategori_ad": "Diğer"
+  },
+  {
+    "urun_id": "n11_139522674",
+    "baslik": "VFİT V-Fit Flat Koşu Bandı 34 x 79 CM Minimal Yürüyüş Bandı Uzaktan Kumandalı & Eğimli",
+    "magaza": "N11",
+    "kategori": "diger",
+    "fiyat": 3799.0,
+    "eski_fiyat": 0.0,
+    "indirim": 62,
+    "url": "https://www.n11.com/urun/vfit-v-fit-flat-kosu-bandi-34-x-79-cm-minimal-yuruyus-bandi-uzaktan-kumandali-egimli-139522674",
+    "img_url": "https://n11scdn.akamaized.net/a1/320_480/15/06/54/43/IMG-8654193761259246956.jpg",
+    "son_ts": 1798328005.397908,
+    "kod": "1137",
+    "kategori_ad": "Diğer"
+  },
+  {
     "urun_id": "n11_2414528",
     "baslik": "Opalescence Cool Mint Beyazlatıcı 100 ML Florürlü Diş Macunu",
     "magaza": "N11",
@@ -26,34 +54,6 @@
     "son_ts": 1798309068.203274,
     "kod": "1096",
     "kategori_ad": "Teknoloji"
-  },
-  {
-    "urun_id": "n11_123382026",
-    "baslik": "Samsung Galaxy A57 8 GB 256 GB (Samsung Türkiye Garantili)",
-    "magaza": "N11",
-    "kategori": "diger",
-    "fiyat": 31299.0,
-    "eski_fiyat": 0.0,
-    "indirim": 32,
-    "url": "https://www.n11.com/urun/samsung-galaxy-a57-8-gb-256-gb-samsung-turkiye-garantili-123382026",
-    "img_url": "https://n11scdn.akamaized.net/a1/320_480/08/97/55/29/IMG-7652719178984299910.png",
-    "son_ts": 1798305945.4800122,
-    "kod": "1159",
-    "kategori_ad": "Diğer"
-  },
-  {
-    "urun_id": "n11_139522674",
-    "baslik": "VFİT V-Fit Flat Koşu Bandı 34 x 79 CM Minimal Yürüyüş Bandı Uzaktan Kumandalı & Eğimli",
-    "magaza": "N11",
-    "kategori": "diger",
-    "fiyat": 3799.0,
-    "eski_fiyat": 0.0,
-    "indirim": 62,
-    "url": "https://www.n11.com/urun/vfit-v-fit-flat-kosu-bandi-34-x-79-cm-minimal-yuruyus-bandi-uzaktan-kumandali-egimli-139522674",
-    "img_url": "https://n11scdn.akamaized.net/a1/320_480/15/06/54/43/IMG-8654193761259246956.jpg",
-    "son_ts": 1798305854.7871761,
-    "kod": "1137",
-    "kategori_ad": "Diğer"
   },
   {
     "urun_id": "n11_83579459",
@@ -154,19 +154,5 @@
     "son_ts": 1798178649.63654,
     "kod": "1440",
     "kategori_ad": "Diğer"
-  },
-  {
-    "urun_id": "n11_155119768",
-    "baslik": "Katoys Kutulu Piyanolu Oyun Halısı",
-    "magaza": "N11",
-    "kategori": "teknoloji",
-    "fiyat": 649.0,
-    "eski_fiyat": 0.0,
-    "indirim": 35,
-    "url": "https://www.n11.com/urun/katoys-kutulu-piyanolu-oyun-halisi-155119768",
-    "img_url": "https://n11scdn.akamaized.net/a1/320_480/14/75/70/16/IMG-4409536211350574974.jpg",
-    "son_ts": 1798153488.1436126,
-    "kod": "1141",
-    "kategori_ad": "Teknoloji"
   }
 ]
