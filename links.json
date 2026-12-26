@@ -7,14 +7,6 @@
     "discount": 21,
     "coupon": ""
   },
-  "1419": {
-    "target": "https://www.hepsiburada.com/belirtilmemis-sylvanian-families-fil-ikizler-p-HBCV0000UZBDDF?magaza=toyigoo&utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.hepsiburada.com/belirtilmemis-sylvanian-families-fil-ikizler-p-HBCV0000UZBDDF?magaza=toyigoo",
-    "store": "HEPSIBURADA",
-    "title": "Sylvanian Families 5774 Fil İkizler",
-    "discount": 28,
-    "coupon": ""
-  },
   "1447": {
     "target": "https://www.hepsiburada.com/mega-avm-360-oynar-baslikli-sicak-soguk-su-girisli-mutfak-bataryasi-p-HBCV00001ULFD8?magaza=Çelik%20Yapı%20Market&utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.hepsiburada.com/mega-avm-360-oynar-baslikli-sicak-soguk-su-girisli-mutfak-bataryasi-p-HBCV00001ULFD8?magaza=Çelik%20Yapı%20Market",
@@ -29,6 +21,14 @@
     "store": "HEPSIBURADA",
     "title": "HP Victus Intel Core i5 13420H 16GB 512GB SSD RTX4050 Windows 11 Home 15,6\" Taşınabilir Bilgisayar B7TG7EA",
     "discount": 34,
+    "coupon": ""
+  },
+  "1419": {
+    "target": "https://www.hepsiburada.com/belirtilmemis-sylvanian-families-fil-ikizler-p-HBCV0000UZBDDF?magaza=toyigoo&utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.hepsiburada.com/belirtilmemis-sylvanian-families-fil-ikizler-p-HBCV0000UZBDDF?magaza=toyigoo",
+    "store": "HEPSIBURADA",
+    "title": "Sylvanian Families 5774 Fil İkizler",
+    "discount": 28,
     "coupon": ""
   },
   "1445": {
