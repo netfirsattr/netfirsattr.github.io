@@ -1,5 +1,33 @@
 [
   {
+    "urun_id": "n11_2414528",
+    "baslik": "Opalescence Cool Mint Beyazlatıcı 100 ML Florürlü Diş Macunu",
+    "magaza": "N11",
+    "kategori": "market_sarf",
+    "fiyat": 499.0,
+    "eski_fiyat": 0.0,
+    "indirim": 44,
+    "url": "https://www.n11.com/urun/opalescence-cool-mint-beyazlatici-100-ml-florurlu-dis-macunu-2414528",
+    "img_url": "https://n11scdn.akamaized.net/a1/320_480/15/08/62/19/IMG-3645886019573167885.jpg",
+    "son_ts": 1798309075.1636925,
+    "kod": "1099",
+    "kategori_ad": "Market & Sarf"
+  },
+  {
+    "urun_id": "n11_99283369",
+    "baslik": "Waldern BSNARAC Araba Bahçe Sulama Şarjlı Yüksek Basınçlı Yıkama Tabancası",
+    "magaza": "N11",
+    "kategori": "teknoloji",
+    "fiyat": 999.0,
+    "eski_fiyat": 0.0,
+    "indirim": 33,
+    "url": "https://www.n11.com/urun/waldern-bsnarac-araba-bahce-sulama-sarjli-yuksek-basincli-yikama-tabancasi-99283369",
+    "img_url": "https://n11scdn.akamaized.net/a1/320_480/11/59/93/78/IMG-7547284432992448621.jpg",
+    "son_ts": 1798309068.203274,
+    "kod": "1096",
+    "kategori_ad": "Teknoloji"
+  },
+  {
     "urun_id": "n11_123382026",
     "baslik": "Samsung Galaxy A57 8 GB 256 GB (Samsung Türkiye Garantili)",
     "magaza": "N11",
@@ -26,34 +54,6 @@
     "son_ts": 1798305854.7871761,
     "kod": "1137",
     "kategori_ad": "Diğer"
-  },
-  {
-    "urun_id": "n11_2414528",
-    "baslik": "Opalescence Cool Mint Beyazlatıcı 100 ML Florürlü Diş Macunu",
-    "magaza": "N11",
-    "kategori": "market_sarf",
-    "fiyat": 499.0,
-    "eski_fiyat": 0.0,
-    "indirim": 44,
-    "url": "https://www.n11.com/urun/opalescence-cool-mint-beyazlatici-100-ml-florurlu-dis-macunu-2414528",
-    "img_url": "https://n11scdn.akamaized.net/a1/320_480/15/08/62/19/IMG-3645886019573167885.jpg",
-    "son_ts": 1798286576.5320868,
-    "kod": "1099",
-    "kategori_ad": "Market & Sarf"
-  },
-  {
-    "urun_id": "n11_99283369",
-    "baslik": "Waldern BSNARAC Araba Bahçe Sulama Şarjlı Yüksek Basınçlı Yıkama Tabancası",
-    "magaza": "N11",
-    "kategori": "teknoloji",
-    "fiyat": 999.0,
-    "eski_fiyat": 0.0,
-    "indirim": 33,
-    "url": "https://www.n11.com/urun/waldern-bsnarac-araba-bahce-sulama-sarjli-yuksek-basincli-yikama-tabancasi-99283369",
-    "img_url": "https://n11scdn.akamaized.net/a1/320_480/11/59/93/78/IMG-7547284432992448621.jpg",
-    "son_ts": 1798286572.6913009,
-    "kod": "1096",
-    "kategori_ad": "Teknoloji"
   },
   {
     "urun_id": "n11_83579459",
@@ -168,19 +168,5 @@
     "son_ts": 1798153488.1436126,
     "kod": "1141",
     "kategori_ad": "Teknoloji"
-  },
-  {
-    "urun_id": "n11_4973650",
-    "baslik": "Munchkin Tıklama Kilitli Uçlu Alıştırma Bardağı 6+ Ay 207 ML Mavi",
-    "magaza": "N11",
-    "kategori": "diger",
-    "fiyat": 524.99,
-    "eski_fiyat": 0.0,
-    "indirim": 29,
-    "url": "https://www.n11.com/urun/munchkin-tiklama-kilitli-uclu-alistirma-bardagi-6-ay-207-ml-mavi-4973650",
-    "img_url": "https://n11scdn.akamaized.net/a1/320_480/13/64/48/31/IMG-6575284718487863319.jpg",
-    "son_ts": 1798135295.8437266,
-    "kod": "1117",
-    "kategori_ad": "Diğer"
   }
 ]
