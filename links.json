@@ -1,4 +1,12 @@
 {
+  "1158": {
+    "target": "https://www.n11.com/urun/samsung-galaxy-a07s-4-gb-128-gb-samsung-turkiye-garantili-146535639?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/samsung-galaxy-a07s-4-gb-128-gb-samsung-turkiye-garantili-146535639",
+    "store": "N11",
+    "title": "Samsung Galaxy A07s 4 GB 128 GB (Samsung Türkiye Garantili)",
+    "discount": 22,
+    "coupon": ""
+  },
   "1159": {
     "target": "https://www.n11.com/urun/samsung-galaxy-a57-8-gb-256-gb-samsung-turkiye-garantili-123382026?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.n11.com/urun/samsung-galaxy-a57-8-gb-256-gb-samsung-turkiye-garantili-123382026",
@@ -7,20 +15,20 @@
     "discount": 32,
     "coupon": ""
   },
-  "1158": {
-    "target": "https://www.n11.com/urun/samsung-galaxy-a07s-4-gb-128-gb-samsung-turkiye-garantili-146535639?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/samsung-galaxy-a07s-4-gb-128-gb-samsung-turkiye-garantili-146535639",
-    "store": "N11",
-    "title": "Samsung Galaxy A07s 4 GB 128 GB (Samsung Türkiye Garantili)",
-    "discount": 21,
-    "coupon": ""
-  },
   "1082": {
     "target": "https://www.hepsiburada.com/hp-victus-intel-core-i5-13420h-16gb-512gb-ssd-rtx4050-windows-11-home-15-6-tasinabilir-bilgisayar-b7tg7ea-p-HBCV00008YPL3K?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.hepsiburada.com/hp-victus-intel-core-i5-13420h-16gb-512gb-ssd-rtx4050-windows-11-home-15-6-tasinabilir-bilgisayar-b7tg7ea-p-HBCV00008YPL3K",
     "store": "HEPSIBURADA",
     "title": "HP Victus Intel Core i5 13420H 16GB 512GB SSD RTX4050 Windows 11 Home 15,6\" Taşınabilir Bilgisayar B7TG7EA",
-    "discount": 34,
+    "discount": 33,
+    "coupon": ""
+  },
+  "1419": {
+    "target": "https://www.hepsiburada.com/belirtilmemis-sylvanian-families-fil-ikizler-p-HBCV0000UZBDDF?magaza=toyigoo&utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.hepsiburada.com/belirtilmemis-sylvanian-families-fil-ikizler-p-HBCV0000UZBDDF?magaza=toyigoo",
+    "store": "HEPSIBURADA",
+    "title": "Sylvanian Families 5774 Fil İkizler",
+    "discount": 28,
     "coupon": ""
   },
   "1447": {
@@ -31,12 +39,12 @@
     "discount": 36,
     "coupon": ""
   },
-  "1419": {
-    "target": "https://www.hepsiburada.com/belirtilmemis-sylvanian-families-fil-ikizler-p-HBCV0000UZBDDF?magaza=toyigoo&utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.hepsiburada.com/belirtilmemis-sylvanian-families-fil-ikizler-p-HBCV0000UZBDDF?magaza=toyigoo",
-    "store": "HEPSIBURADA",
-    "title": "Sylvanian Families 5774 Fil İkizler",
-    "discount": 28,
+  "1450": {
+    "target": "https://www.n11.com/urun/tchibo-professional-espresso-cekirdek-kahve-1-kg-848357?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/tchibo-professional-espresso-cekirdek-kahve-1-kg-848357",
+    "store": "N11",
+    "title": "Tchibo Professional Espresso Çekirdek Kahve 1 kg",
+    "discount": 10,
     "coupon": ""
   },
   "1173": {
@@ -2389,14 +2397,6 @@
     "store": "PAZARAMA",
     "title": "Karaca New Year Yılbaşı Carousel Pembe Kupa 450 ml",
     "discount": 30,
-    "coupon": ""
-  },
-  "1116": {
-    "target": "https://www.pazarama.com/karaca-new-year-yilbasi-candy-bow-kahve-fincan-takimi-2-kisilik-90ml-seramik-8683650490142-p-8683650490142?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.pazarama.com/karaca-new-year-yilbasi-candy-bow-kahve-fincan-takimi-2-kisilik-90ml-seramik-8683650490142-p-8683650490142",
-    "store": "PAZARAMA",
-    "title": "Karaca New Year Yılbaşı Candy Bow 2 Kişilik Kahve Fincan Takımı 90 ml",
-    "discount": 16,
     "coupon": ""
   }
 }
