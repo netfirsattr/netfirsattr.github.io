@@ -1,5 +1,19 @@
 [
   {
+    "urun_id": "n11_123382026",
+    "baslik": "Samsung Galaxy A57 8 GB 256 GB (Samsung Türkiye Garantili)",
+    "magaza": "N11",
+    "kategori": "diger",
+    "fiyat": 31299.0,
+    "eski_fiyat": 0.0,
+    "indirim": 32,
+    "url": "https://www.n11.com/urun/samsung-galaxy-a57-8-gb-256-gb-samsung-turkiye-garantili-123382026",
+    "img_url": "https://n11scdn.akamaized.net/a1/320_480/08/97/55/29/IMG-7652719178984299910.png",
+    "son_ts": 1798379278.266145,
+    "kod": "1159",
+    "kategori_ad": "Diğer"
+  },
+  {
     "urun_id": "n11_2414528",
     "baslik": "Opalescence Cool Mint Beyazlatıcı 100 ML Florürlü Diş Macunu",
     "magaza": "N11",
@@ -39,20 +53,6 @@
     "img_url": "https://n11scdn.akamaized.net/a1/320_480/10/26/93/21/IMG-6450442733134254186.jpg",
     "son_ts": 1798370397.1296246,
     "kod": "1147",
-    "kategori_ad": "Diğer"
-  },
-  {
-    "urun_id": "n11_123382026",
-    "baslik": "Samsung Galaxy A57 8 GB 256 GB (Samsung Türkiye Garantili)",
-    "magaza": "N11",
-    "kategori": "diger",
-    "fiyat": 31299.0,
-    "eski_fiyat": 0.0,
-    "indirim": 32,
-    "url": "https://www.n11.com/urun/samsung-galaxy-a57-8-gb-256-gb-samsung-turkiye-garantili-123382026",
-    "img_url": "https://n11scdn.akamaized.net/a1/320_480/08/97/55/29/IMG-7652719178984299910.png",
-    "son_ts": 1798328083.286778,
-    "kod": "1159",
     "kategori_ad": "Diğer"
   },
   {
@@ -110,20 +110,5 @@
     "son_ts": 1798219458.4058356,
     "kod": "1432",
     "kategori_ad": "Diğer"
-  },
-  {
-    "urun_id": "556653641",
-    "baslik": "Philips Lumea 9000 BRI958/00 IPL Lazer Epilasyon Aleti",
-    "magaza": "HEPSİBURADA",
-    "kategori": "diger",
-    "fiyat": 7592.54,
-    "eski_fiyat": 0.0,
-    "indirim": 26,
-    "url": "https://www.hepsiburada.com/philips-lumea-9000-bri958-00-ipl-lazer-epilasyon-aleti-gri-renkli-kablosuz-kullanim-ozelligi-p-HBCV0000GTY2E2",
-    "img_url": "https://cdn.akakce.com/x/philips/philips-lumea-ipl-9000-bri958-00-ipl-lazer.jpg",
-    "son_ts": 1798207626.3429475,
-    "kod": "1445",
-    "kategori_ad": "Diğer",
-    "sayfa": "philips-lumea-9000-bri958-00-ipl-lazer-epilasyon"
   }
 ]

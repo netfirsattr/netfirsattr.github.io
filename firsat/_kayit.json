@@ -18,16 +18,16 @@
    "kategori_ad": "Diğer"
   },
   "analiz": {
-   "gun": 2.6044425268278077,
+   "gun": 2.615089459085354,
    "kapsam": 2,
    "min30": 7592.54,
    "min90": 7592.54,
    "medyan90": 7592.54,
    "gercek_indirim": 0
   },
-  "bitti": false,
+  "bitti": true,
   "imza": "7592.54|https://cdn.akakce.com/x/philips/philips-lumea-ipl-9000-bri958-00-ipl-lazer.jpg|7592.54",
-  "lastmod": "2026-12-25"
+  "lastmod": "2026-12-27"
  },
  "694868088": {
   "slug": "philips-5000-serisi-hr2695-01-1200-w-blender",
