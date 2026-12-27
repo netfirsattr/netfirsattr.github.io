@@ -18,7 +18,7 @@
    "kategori_ad": "Diğer"
   },
   "analiz": {
-   "gun": 2.4495075310877077,
+   "gun": 2.510661138842503,
    "kapsam": 2,
    "min30": 7592.54,
    "min90": 7592.54,
@@ -48,15 +48,15 @@
    "kategori_ad": "Mutfak & Kahve"
   },
   "analiz": {
-   "gun": 1.9605642170321058,
-   "kapsam": 1,
+   "gun": 2.001459650480085,
+   "kapsam": 2,
    "min30": 2499.0,
    "min90": 2499.0,
    "medyan90": 3579.0,
    "gercek_indirim": 26
   },
-  "bitti": false,
+  "bitti": true,
   "imza": "2662.65|https://cdn.akakce.com/x/philips/philips-5000-serisi-hr2695-01-1200-w-seti.jpg|2499.0",
-  "lastmod": "2026-12-25"
+  "lastmod": "2026-12-27"
  }
 }
