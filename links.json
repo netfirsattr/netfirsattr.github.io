@@ -31,6 +31,14 @@
     "discount": 33,
     "coupon": ""
   },
+  "1453": {
+    "target": "https://www.amazon.com.tr/dp/B09Y2D71VK?tag=netfirsattr-21&ascsubtag=__SRC___1453",
+    "raw": "https://www.amazon.com.tr/dp/B09Y2D71VK",
+    "store": "AMAZON",
+    "title": "Molfix 4 Numara Maxi 100'lü Bebek Bezi",
+    "discount": 21,
+    "coupon": ""
+  },
   "1159": {
     "target": "https://www.n11.com/urun/samsung-galaxy-a57-8-gb-256-gb-samsung-turkiye-garantili-123382026?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.n11.com/urun/samsung-galaxy-a57-8-gb-256-gb-samsung-turkiye-garantili-123382026",
@@ -2389,14 +2397,6 @@
     "store": "PAZARAMA",
     "title": "Karaca New Year Yılbaşı Çam Ağacı 13 Parça Renkli Kurabiye Kalıbı",
     "discount": 30,
-    "coupon": ""
-  },
-  "1168": {
-    "target": "https://www.pazarama.com/karaca-new-year-yilbasi-carousel-kirmizi-kupa-450-ml-p-8683650490111?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.pazarama.com/karaca-new-year-yilbasi-carousel-kirmizi-kupa-450-ml-p-8683650490111",
-    "store": "PAZARAMA",
-    "title": "Karaca New Year Yılbaşı Carousel Kırmızı Kupa 450 ml",
-    "discount": 28,
     "coupon": ""
   }
 }
