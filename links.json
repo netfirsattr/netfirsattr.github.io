@@ -1,18 +1,18 @@
 {
-  "1082": {
-    "target": "https://www.hepsiburada.com/hp-victus-intel-core-i5-13420h-16gb-512gb-ssd-rtx4050-windows-11-home-15-6-tasinabilir-bilgisayar-b7tg7ea-p-HBCV00008YPL3K?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.hepsiburada.com/hp-victus-intel-core-i5-13420h-16gb-512gb-ssd-rtx4050-windows-11-home-15-6-tasinabilir-bilgisayar-b7tg7ea-p-HBCV00008YPL3K",
-    "store": "HEPSIBURADA",
-    "title": "HP Victus Intel Core i5 13420H 16GB 512GB SSD RTX4050 Windows 11 Home 15,6\" Taşınabilir Bilgisayar B7TG7EA",
-    "discount": 34,
-    "coupon": ""
-  },
   "1158": {
     "target": "https://www.n11.com/urun/samsung-galaxy-a07s-4-gb-128-gb-samsung-turkiye-garantili-146535639?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.n11.com/urun/samsung-galaxy-a07s-4-gb-128-gb-samsung-turkiye-garantili-146535639",
     "store": "N11",
     "title": "Samsung Galaxy A07s 4 GB 128 GB (Samsung Türkiye Garantili)",
     "discount": 22,
+    "coupon": ""
+  },
+  "1094": {
+    "target": "https://www.n11.com/urun/72-parca-manyetik-yapi-bloklari-egitici-miknatisli-insa-oyuncagi-154363579?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/72-parca-manyetik-yapi-bloklari-egitici-miknatisli-insa-oyuncagi-154363579",
+    "store": "N11",
+    "title": "Parça Manyetik Yapı Blokları Eğitici Mıknatıslı İnşa Oyuncağı",
+    "discount": 60,
     "coupon": ""
   },
   "1447": {
@@ -23,12 +23,36 @@
     "discount": 36,
     "coupon": ""
   },
-  "1094": {
-    "target": "https://www.n11.com/urun/72-parca-manyetik-yapi-bloklari-egitici-miknatisli-insa-oyuncagi-154363579?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/72-parca-manyetik-yapi-bloklari-egitici-miknatisli-insa-oyuncagi-154363579",
+  "1458": {
+    "target": "https://www.n11.com/urun/philips-2200-serisi-ep222010-tam-otomatik-espresso-makinesi-1282942?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/philips-2200-serisi-ep222010-tam-otomatik-espresso-makinesi-1282942",
     "store": "N11",
-    "title": "Parça Manyetik Yapı Blokları Eğitici Mıknatıslı İnşa Oyuncağı",
-    "discount": 60,
+    "title": "Philips 2200 Serisi EP2220/10 Tam Otomatik Espresso Makinesi",
+    "discount": 23,
+    "coupon": ""
+  },
+  "1082": {
+    "target": "https://www.hepsiburada.com/hp-victus-intel-core-i5-13420h-16gb-512gb-ssd-rtx4050-windows-11-home-15-6-tasinabilir-bilgisayar-b7tg7ea-p-HBCV00008YPL3K?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.hepsiburada.com/hp-victus-intel-core-i5-13420h-16gb-512gb-ssd-rtx4050-windows-11-home-15-6-tasinabilir-bilgisayar-b7tg7ea-p-HBCV00008YPL3K",
+    "store": "HEPSIBURADA",
+    "title": "HP Victus Intel Core i5 13420H 16GB 512GB SSD RTX4050 Windows 11 Home 15,6\" Taşınabilir Bilgisayar B7TG7EA",
+    "discount": 34,
+    "coupon": ""
+  },
+  "1456": {
+    "target": "https://www.n11.com/urun/lego-77242-speed-champions-ferrari-sf-24-f1-yaris-arabasi-275-parca-67948136?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/lego-77242-speed-champions-ferrari-sf-24-f1-yaris-arabasi-275-parca-67948136",
+    "store": "N11",
+    "title": "LEGO® 77242 Speed Champions Ferrari SF-24 F1® Yarış Arabası (275 Parça)",
+    "discount": 30,
+    "coupon": ""
+  },
+  "1457": {
+    "target": "https://www.n11.com/urun/lego-77242-speed-champions-ferrari-sf-24-f1-yaris-arabasi-275-parca-67948136?utm_source=ig&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/lego-77242-speed-champions-ferrari-sf-24-f1-yaris-arabasi-275-parca-67948136?utm_source=ig&utm_medium=otonom&utm_campaign=netfirsat",
+    "store": "N11",
+    "title": "",
+    "discount": 0,
     "coupon": ""
   },
   "1137": {
@@ -2373,30 +2397,6 @@
     "store": "N11",
     "title": "Grundig VCP 3920 G Dik Süpürge",
     "discount": 25,
-    "coupon": ""
-  },
-  "1226": {
-    "target": "https://www.n11.com/urun/neeko-nexus-rgb-stick-led-lambader-full-renk-full-rgb-uzaktan-kumandali-aydinlatma-sistemi-dimlenebilir-31920465?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/neeko-nexus-rgb-stick-led-lambader-full-renk-full-rgb-uzaktan-kumandali-aydinlatma-sistemi-dimlenebilir-31920465",
-    "store": "N11",
-    "title": "Neeko Nexus Rgb Stıck Led Lambader Full Renk Full Rgb Uzaktan Kumandalı Aydınlatma Sistemi Dimlenebilir",
-    "discount": 27,
-    "coupon": ""
-  },
-  "1225": {
-    "target": "https://www.n11.com/urun/don-dolas-ordek-oyunu-3-ordekli-isikli-muzikli-merdivenden-cikip-kaydiraktan-kayan-egitici-oyuncak-27454131?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/don-dolas-ordek-oyunu-3-ordekli-isikli-muzikli-merdivenden-cikip-kaydiraktan-kayan-egitici-oyuncak-27454131",
-    "store": "N11",
-    "title": "Dön Dolaş Ördek Oyunu 3 Ördekli Işıklı Müzikli Merdivenden Çıkıp Kaydıraktan Kayan Eğitici Oyuncak",
-    "discount": 35,
-    "coupon": ""
-  },
-  "1161": {
-    "target": "https://www.hepsiburada.com/tcl-25g54-ofis-ve-calisma-monitoru-24-5-144hz-fhd-mini-led-ips-panel-ev-okul-ve-is-ekrani-hdmi-vga-84-bolge-450-nits-tcl-turkiye-garantili-p-HBCV0000GGBKIL?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.hepsiburada.com/tcl-25g54-ofis-ve-calisma-monitoru-24-5-144hz-fhd-mini-led-ips-panel-ev-okul-ve-is-ekrani-hdmi-vga-84-bolge-450-nits-tcl-turkiye-garantili-p-HBCV0000GGBKIL",
-    "store": "HEPSIBURADA",
-    "title": "TCL 25G54 Ofis ve Çalışma Monitörü 24.5\" 144Hz Fhd Mini LED IPS Panel Ev, Okul ve Iş Ekranı (Hdmı+Vga, 84 Bölge, 450 Nit",
-    "discount": 10,
     "coupon": ""
   }
 }
