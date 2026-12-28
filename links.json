@@ -15,6 +15,14 @@
     "discount": 34,
     "coupon": ""
   },
+  "1128": {
+    "target": "https://www.n11.com/urun/hi-level-elite-hlv-ssd30elt256g-25-256-gb-sata-3-ssd-1224518?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/hi-level-elite-hlv-ssd30elt256g-25-256-gb-sata-3-ssd-1224518",
+    "store": "N11",
+    "title": "Hi-Level Elite HLV-SSD30ELT/256G 2.5\" 256 GB SATA 3 SSD",
+    "discount": 17,
+    "coupon": ""
+  },
   "1447": {
     "target": "https://www.hepsiburada.com/mega-avm-360-oynar-baslikli-sicak-soguk-su-girisli-mutfak-bataryasi-p-HBCV00001ULFD8?magaza=Çelik%20Yapı%20Market&utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.hepsiburada.com/mega-avm-360-oynar-baslikli-sicak-soguk-su-girisli-mutfak-bataryasi-p-HBCV00001ULFD8?magaza=Çelik%20Yapı%20Market",
@@ -23,20 +31,28 @@
     "discount": 36,
     "coupon": ""
   },
-  "1137": {
-    "target": "https://www.n11.com/urun/vfit-v-fit-flat-kosu-bandi-34-x-79-cm-minimal-yuruyus-bandi-uzaktan-kumandali-egimli-139522674?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/vfit-v-fit-flat-kosu-bandi-34-x-79-cm-minimal-yuruyus-bandi-uzaktan-kumandali-egimli-139522674",
-    "store": "N11",
-    "title": "VFİT V-Fit Flat Koşu Bandı 34 x 79 CM Minimal Yürüyüş Bandı Uzaktan Kumandalı & Eğimli",
-    "discount": 62,
-    "coupon": ""
-  },
   "1094": {
     "target": "https://www.n11.com/urun/72-parca-manyetik-yapi-bloklari-egitici-miknatisli-insa-oyuncagi-154363579?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.n11.com/urun/72-parca-manyetik-yapi-bloklari-egitici-miknatisli-insa-oyuncagi-154363579",
     "store": "N11",
     "title": "Parça Manyetik Yapı Blokları Eğitici Mıknatıslı İnşa Oyuncağı",
     "discount": 60,
+    "coupon": ""
+  },
+  "1089": {
+    "target": "https://www.amazon.com.tr/dp/B0HR615LFB?tag=netfirsattr-21&ascsubtag=__SRC___1089",
+    "raw": "https://www.amazon.com.tr/dp/B0HR615LFB",
+    "store": "AMAZON",
+    "title": "Dyson V12s Detect Slim Submarine™ kablosuz dikey süpürge + Fluffy Optic Başlık",
+    "discount": 10,
+    "coupon": ""
+  },
+  "1137": {
+    "target": "https://www.n11.com/urun/vfit-v-fit-flat-kosu-bandi-34-x-79-cm-minimal-yuruyus-bandi-uzaktan-kumandali-egimli-139522674?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/vfit-v-fit-flat-kosu-bandi-34-x-79-cm-minimal-yuruyus-bandi-uzaktan-kumandali-egimli-139522674",
+    "store": "N11",
+    "title": "VFİT V-Fit Flat Koşu Bandı 34 x 79 CM Minimal Yürüyüş Bandı Uzaktan Kumandalı & Eğimli",
+    "discount": 62,
     "coupon": ""
   },
   "1459": {
@@ -477,14 +493,6 @@
     "store": "N11",
     "title": "Dijitsu DBD555 Gri Buzdolabı",
     "discount": 24,
-    "coupon": ""
-  },
-  "1128": {
-    "target": "https://www.n11.com/urun/hi-level-elite-hlv-ssd30elt256g-25-256-gb-sata-3-ssd-1224518?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/hi-level-elite-hlv-ssd30elt256g-25-256-gb-sata-3-ssd-1224518",
-    "store": "N11",
-    "title": "Hi-Level Elite HLV-SSD30ELT/256G 2.5\" 256 GB SATA 3 SSD",
-    "discount": 27,
     "coupon": ""
   },
   "1411": {
@@ -2388,14 +2396,6 @@
     "raw": "https://www.hepsiburada.com/philips-65oled760-65-165-ekran-uydu-alicili-4k-ultra-hd-smart-ambilight-oled-tv-p-HBCV0000IT2R3S",
     "store": "HEPSİBURADA",
     "title": "Philips 65OLED760 4K Ultra HD 65\" 165 Ekran Uydu Alıcılı Smart Ambilight OLED TV",
-    "discount": 11,
-    "coupon": ""
-  },
-  "1231": {
-    "target": "https://www.trendyol.com/iffalcon/55u75a-55-inc-akilli-tv-4k-qled-google-tv-144hz-yenileme-hizi-2026-model-p-1083670630?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.trendyol.com/iffalcon/55u75a-55-inc-akilli-tv-4k-qled-google-tv-144hz-yenileme-hizi-2026-model-p-1083670630",
-    "store": "TRENDYOL",
-    "title": "iFFALCON 55U75A 4K Ultra HD 55\" 140 Ekran Uydu Alıcılı Google Smart QLED TV",
     "discount": 11,
     "coupon": ""
   }
