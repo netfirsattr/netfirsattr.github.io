@@ -58,35 +58,5 @@
   "bitti": true,
   "imza": "2662.65|https://cdn.akakce.com/x/philips/philips-5000-serisi-hr2695-01-1200-w-seti.jpg|2499.0",
   "lastmod": "2026-12-27"
- },
- "3578140": {
-  "slug": "wd-40-yaglayici-ve-pas-sokucu-400-ml",
-  "ilk": "2026-12-29",
-  "akakce": true,
-  "son": {
-   "urun_id": "3578140",
-   "baslik": "WD-40 Yağlayıcı ve Pas Sökücü 400 ml",
-   "magaza": "HEPSİBURADA",
-   "kategori": "diger",
-   "fiyat": 260.0,
-   "eski_fiyat": 0.0,
-   "indirim": 30,
-   "url": "https://www.hepsiburada.com/henkel-pas-sokucu-400-ml-wd-40-p-HRWD40",
-   "img_url": "https://cdn.akakce.com/x/wd-40/wd-40-yaglayici-ve-pas-sokucu-400-ml.jpg",
-   "son_ts": 1798527962.3996794,
-   "kod": "1421",
-   "kategori_ad": "Diğer"
-  },
-  "analiz": {
-   "gun": 6.784194399079791,
-   "kapsam": 6,
-   "min30": 260.0,
-   "min90": 260.0,
-   "medyan90": 319.0,
-   "gercek_indirim": 18
-  },
-  "bitti": false,
-  "imza": "260.0|https://cdn.akakce.com/x/wd-40/wd-40-yaglayici-ve-pas-sokucu-400-ml.jpg|260.0",
-  "lastmod": "2026-12-29"
  }
 }

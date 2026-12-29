@@ -23,14 +23,6 @@
     "discount": 17,
     "coupon": ""
   },
-  "1465": {
-    "target": "https://www.n11.com/urun/iffalcon-55u65a-pro-4k-ultra-hd-55-140-ekran-uydu-alicili-google-smart-qled-tv-153656062?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/iffalcon-55u65a-pro-4k-ultra-hd-55-140-ekran-uydu-alicili-google-smart-qled-tv-153656062",
-    "store": "N11",
-    "title": "iFFALCON 55U65A Pro 4K Ultra HD 55\" 140 Ekran Uydu Alıcılı Google Smart QLED TV",
-    "discount": 67,
-    "coupon": ""
-  },
   "1447": {
     "target": "https://www.hepsiburada.com/mega-avm-360-oynar-baslikli-sicak-soguk-su-girisli-mutfak-bataryasi-p-HBCV00001ULFD8?magaza=Çelik%20Yapı%20Market&utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.hepsiburada.com/mega-avm-360-oynar-baslikli-sicak-soguk-su-girisli-mutfak-bataryasi-p-HBCV00001ULFD8?magaza=Çelik%20Yapı%20Market",
@@ -45,6 +37,22 @@
     "store": "N11",
     "title": "VFİT V-Fit Flat Koşu Bandı 34 x 79 CM Minimal Yürüyüş Bandı Uzaktan Kumandalı & Eğimli",
     "discount": 62,
+    "coupon": ""
+  },
+  "1466": {
+    "target": "https://www.n11.com/urun/iffalcon-55u65a-pro-4k-ultra-hd-55-140-ekran-uydu-alicili-google-smart-qled-tv-153656062?utm_source=ig&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/iffalcon-55u65a-pro-4k-ultra-hd-55-140-ekran-uydu-alicili-google-smart-qled-tv-153656062?utm_source=ig&utm_medium=otonom&utm_campaign=netfirsat",
+    "store": "N11",
+    "title": "",
+    "discount": 0,
+    "coupon": ""
+  },
+  "1465": {
+    "target": "https://www.n11.com/urun/iffalcon-55u65a-pro-4k-ultra-hd-55-140-ekran-uydu-alicili-google-smart-qled-tv-153656062?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/iffalcon-55u65a-pro-4k-ultra-hd-55-140-ekran-uydu-alicili-google-smart-qled-tv-153656062",
+    "store": "N11",
+    "title": "iFFALCON 55U65A Pro 4K Ultra HD 55\" 140 Ekran Uydu Alıcılı Google Smart QLED TV",
+    "discount": 67,
     "coupon": ""
   },
   "1421": {
@@ -2389,14 +2397,6 @@
     "store": "TRENDYOL",
     "title": "KUMTEL 2000 W 3 Kademeli Sıcak-Soğuk Üflemeli Elektrikli Fanlı Isıtıcı Bej LX-6331",
     "discount": 21,
-    "coupon": ""
-  },
-  "1240": {
-    "target": "https://www.n11.com/urun/kristal-naturel-sizma-zeytinyagi-dolgun-guclu-lezzet-5-litre-teneke-38493878?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/kristal-naturel-sizma-zeytinyagi-dolgun-guclu-lezzet-5-litre-teneke-38493878",
-    "store": "N11",
-    "title": "Kristal Natürel Sızma Zeytinyağı Dolgun Güçlü Lezzet 5 Litre Teneke",
-    "discount": 80,
     "coupon": ""
   }
 }
