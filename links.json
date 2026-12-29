@@ -1,12 +1,4 @@
 {
-  "1158": {
-    "target": "https://www.n11.com/urun/samsung-galaxy-a07s-4-gb-128-gb-samsung-turkiye-garantili-146535639?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/samsung-galaxy-a07s-4-gb-128-gb-samsung-turkiye-garantili-146535639",
-    "store": "N11",
-    "title": "Samsung Galaxy A07s 4 GB 128 GB (Samsung Türkiye Garantili)",
-    "discount": 22,
-    "coupon": ""
-  },
   "1082": {
     "target": "https://www.hepsiburada.com/hp-victus-intel-core-i5-13420h-16gb-512gb-ssd-rtx4050-windows-11-home-15-6-tasinabilir-bilgisayar-b7tg7ea-p-HBCV00008YPL3K?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.hepsiburada.com/hp-victus-intel-core-i5-13420h-16gb-512gb-ssd-rtx4050-windows-11-home-15-6-tasinabilir-bilgisayar-b7tg7ea-p-HBCV00008YPL3K",
@@ -21,6 +13,14 @@
     "store": "N11",
     "title": "Hi-Level Elite HLV-SSD30ELT/256G 2.5\" 256 GB SATA 3 SSD",
     "discount": 17,
+    "coupon": ""
+  },
+  "1158": {
+    "target": "https://www.n11.com/urun/samsung-galaxy-a07s-4-gb-128-gb-samsung-turkiye-garantili-146535639?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/samsung-galaxy-a07s-4-gb-128-gb-samsung-turkiye-garantili-146535639",
+    "store": "N11",
+    "title": "Samsung Galaxy A07s 4 GB 128 GB (Samsung Türkiye Garantili)",
+    "discount": 22,
     "coupon": ""
   },
   "1137": {
