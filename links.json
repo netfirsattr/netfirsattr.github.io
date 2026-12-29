@@ -1,4 +1,20 @@
 {
+  "1141": {
+    "target": "https://www.n11.com/urun/katoys-kutulu-piyanolu-oyun-halisi-155119768?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/katoys-kutulu-piyanolu-oyun-halisi-155119768",
+    "store": "N11",
+    "title": "Katoys Kutulu Piyanolu Oyun Halısı",
+    "discount": 35,
+    "coupon": ""
+  },
+  "1467": {
+    "target": "https://www.n11.com/urun/general-ceres-300s-rf-kablosuz-oda-termostati-20913951?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/general-ceres-300s-rf-kablosuz-oda-termostati-20913951",
+    "store": "N11",
+    "title": "General Ceres 300S RF Kablosuz Oda Termostatı",
+    "discount": 26,
+    "coupon": ""
+  },
   "1447": {
     "target": "https://www.hepsiburada.com/mega-avm-360-oynar-baslikli-sicak-soguk-su-girisli-mutfak-bataryasi-p-HBCV00001ULFD8?magaza=Çelik%20Yapı%20Market&utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.hepsiburada.com/mega-avm-360-oynar-baslikli-sicak-soguk-su-girisli-mutfak-bataryasi-p-HBCV00001ULFD8?magaza=Çelik%20Yapı%20Market",
@@ -869,14 +885,6 @@
     "store": "AMAZON",
     "title": "Kumtel MH-2300 Orbit Dual 2300 W Kule Tipi Infrared Isıtıcı",
     "discount": 12,
-    "coupon": ""
-  },
-  "1141": {
-    "target": "https://www.n11.com/urun/katoys-kutulu-piyanolu-oyun-halisi-155119768?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.n11.com/urun/katoys-kutulu-piyanolu-oyun-halisi-155119768",
-    "store": "N11",
-    "title": "Katoys Kutulu Piyanolu Oyun Halısı",
-    "discount": 40,
     "coupon": ""
   },
   "1385": {
@@ -2389,14 +2397,6 @@
     "store": "HEPSIBURADA",
     "title": "Canon PG-46 / CL-56 Renkli ve Siyah Kartuş Yüksek Baskı Kalitesi Uyumlu Pixma E404 E414 E464 E484",
     "discount": 67,
-    "coupon": ""
-  },
-  "1241": {
-    "target": "https://www.trendyol.com/kumtel/2000-w-3-kademeli-sicak-soguk-uflemeli-elektrikli-fanli-isitici-bej-lx-6331-p-3001714?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.trendyol.com/kumtel/2000-w-3-kademeli-sicak-soguk-uflemeli-elektrikli-fanli-isitici-bej-lx-6331-p-3001714",
-    "store": "TRENDYOL",
-    "title": "KUMTEL 2000 W 3 Kademeli Sıcak-Soğuk Üflemeli Elektrikli Fanlı Isıtıcı Bej LX-6331",
-    "discount": 21,
     "coupon": ""
   }
 }
