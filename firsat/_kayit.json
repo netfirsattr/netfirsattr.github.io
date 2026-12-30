@@ -58,5 +58,35 @@
   "bitti": true,
   "imza": "2662.65|https://cdn.akakce.com/x/philips/philips-5000-serisi-hr2695-01-1200-w-seti.jpg|2499.0",
   "lastmod": "2026-12-27"
+ },
+ "107655020": {
+  "slug": "next-kanky-hd-mini-uydu-alicisi",
+  "ilk": "2026-12-30",
+  "akakce": true,
+  "son": {
+   "urun_id": "107655020",
+   "baslik": "Next Kanky HD Mini Uydu Alıcısı",
+   "magaza": "N11",
+   "kategori": "diger",
+   "fiyat": 1143.12,
+   "eski_fiyat": 0.0,
+   "indirim": 49,
+   "url": "https://www.n11.com/urun/next-kanky-hd-mini-uydu-alicisi-3464561",
+   "img_url": "https://cdn.akakce.com/x/next/next-kanky-hd-mini.jpg",
+   "son_ts": 1798642570.490273,
+   "kod": "1468",
+   "kategori_ad": "Diğer"
+  },
+  "analiz": {
+   "gun": 0.2123865860838581,
+   "kapsam": 1,
+   "min30": 1143.12,
+   "min90": 1143.12,
+   "medyan90": 1143.12,
+   "gercek_indirim": 0
+  },
+  "bitti": false,
+  "imza": "1143.12|https://cdn.akakce.com/x/next/next-kanky-hd-mini.jpg|1143.12",
+  "lastmod": "2026-12-30"
  }
 }
