@@ -1,20 +1,4 @@
 {
-  "1164": {
-    "target": "https://www.hepsiburada.com/asus-vivobook-15-x1504va-bq5919w-intel-core-5-120u-16gb-512gb-ssd-windows-11-home-15-6-tasinabilir-bilgisayar-p-HBCV0000HKMMHX?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.hepsiburada.com/asus-vivobook-15-x1504va-bq5919w-intel-core-5-120u-16gb-512gb-ssd-windows-11-home-15-6-tasinabilir-bilgisayar-p-HBCV0000HKMMHX",
-    "store": "HEPSIBURADA",
-    "title": "Asus Vivobook 15 X1504VA-BQ5919W Intel Core 5 120U 16GB 512GB SSD Windows 11 Home 15.6\" Taşınabilir Bilgisayar",
-    "discount": 14,
-    "coupon": ""
-  },
-  "1447": {
-    "target": "https://www.hepsiburada.com/mega-avm-360-oynar-baslikli-sicak-soguk-su-girisli-mutfak-bataryasi-p-HBCV00001ULFD8?magaza=Çelik%20Yapı%20Market&utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.hepsiburada.com/mega-avm-360-oynar-baslikli-sicak-soguk-su-girisli-mutfak-bataryasi-p-HBCV00001ULFD8?magaza=Çelik%20Yapı%20Market",
-    "store": "HEPSIBURADA",
-    "title": "E.C.A Niobe 102118098 Krom Eviye Bataryası",
-    "discount": 36,
-    "coupon": ""
-  },
   "1458": {
     "target": "https://www.n11.com/urun/philips-2200-serisi-ep222010-tam-otomatik-espresso-makinesi-1282942?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
     "raw": "https://www.n11.com/urun/philips-2200-serisi-ep222010-tam-otomatik-espresso-makinesi-1282942",
@@ -44,6 +28,38 @@
     "raw": "https://www.n11.com/urun/bestway-single-tek-kisilik-sisme-yatak-185x76x22cm-671gy-gri-98253000",
     "store": "N11",
     "title": "Bestway Single Tek Kişilik Şişme Yatak 185x76x22cm 671gy Gri",
+    "discount": 0,
+    "coupon": ""
+  },
+  "1164": {
+    "target": "https://www.hepsiburada.com/asus-vivobook-15-x1504va-bq5919w-intel-core-5-120u-16gb-512gb-ssd-windows-11-home-15-6-tasinabilir-bilgisayar-p-HBCV0000HKMMHX?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.hepsiburada.com/asus-vivobook-15-x1504va-bq5919w-intel-core-5-120u-16gb-512gb-ssd-windows-11-home-15-6-tasinabilir-bilgisayar-p-HBCV0000HKMMHX",
+    "store": "HEPSIBURADA",
+    "title": "Asus Vivobook 15 X1504VA-BQ5919W Intel Core 5 120U 16GB 512GB SSD Windows 11 Home 15.6\" Taşınabilir Bilgisayar",
+    "discount": 14,
+    "coupon": ""
+  },
+  "1447": {
+    "target": "https://www.hepsiburada.com/mega-avm-360-oynar-baslikli-sicak-soguk-su-girisli-mutfak-bataryasi-p-HBCV00001ULFD8?magaza=Çelik%20Yapı%20Market&utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.hepsiburada.com/mega-avm-360-oynar-baslikli-sicak-soguk-su-girisli-mutfak-bataryasi-p-HBCV00001ULFD8?magaza=Çelik%20Yapı%20Market",
+    "store": "HEPSIBURADA",
+    "title": "E.C.A Niobe 102118098 Krom Eviye Bataryası",
+    "discount": 36,
+    "coupon": ""
+  },
+  "1472": {
+    "target": "https://www.n11.com/urun/stihl-ms-360-361-uyumlu-motorlu-testere-zinciri-koseli-36-dis-38-6816892?magaza=erbaybahce&utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/stihl-ms-360-361-uyumlu-motorlu-testere-zinciri-koseli-36-dis-38-6816892?magaza=erbaybahce",
+    "store": "N11",
+    "title": "Stihl 3/8-36 Uyumlu Diş Köşeli Testere Zinciri",
+    "discount": 28,
+    "coupon": ""
+  },
+  "1473": {
+    "target": "https://www.n11.com/urun/stihl-ms-360-361-uyumlu-motorlu-testere-zinciri-koseli-36-dis-38-6816892?magaza=erbaybahce&utm_source=ig&utm_medium=otonom&utm_campaign=netfirsat",
+    "raw": "https://www.n11.com/urun/stihl-ms-360-361-uyumlu-motorlu-testere-zinciri-koseli-36-dis-38-6816892?magaza=erbaybahce&utm_source=ig&utm_medium=otonom&utm_campaign=netfirsat",
+    "store": "N11",
+    "title": "",
     "discount": 0,
     "coupon": ""
   },
@@ -2380,22 +2396,6 @@
     "raw": "https://www.hepsiburada.com/xaser-shiny-x60-ryzen-5-7500f-16gb-ddr5-1tb-m-2-ssd-8gb-gigabyte-rtx5060-sivi-sogutmali-oyuncu-bilgisayari-p-HBCV0000HKDP51",
     "store": "HEPSIBURADA",
     "title": "Xaser Shiny X60  Ryzen 5 7500F 16GB DDR5 1TB M.2 SSD 8GB Gigabyte RTX5060 Sıvı Soğutmalı Oyuncu Bilgisayarı",
-    "discount": 12,
-    "coupon": ""
-  },
-  "1248": {
-    "target": "https://www.hepsiburada.com/xaser-sword-x60-amd-r7-5700x-a520m-gigabyte-8gb-rtx5060-32gb-ram-1tb-m-2-ssd-sivi-sogutmali-masaustu-oyuncu-bilgisayari-p-HBCV00008TGWSG?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.hepsiburada.com/xaser-sword-x60-amd-r7-5700x-a520m-gigabyte-8gb-rtx5060-32gb-ram-1tb-m-2-ssd-sivi-sogutmali-masaustu-oyuncu-bilgisayari-p-HBCV00008TGWSG",
-    "store": "HEPSIBURADA",
-    "title": "Xaser Sword X60 AMD R7-5700X/A520M/Gigabyte 8GB RTX5060/ 32GB RAM /1TB M.2 SSD/Sıvı Soğutmalı Masaüstü Oyuncu Bilgisayar",
-    "discount": 12,
-    "coupon": ""
-  },
-  "1247": {
-    "target": "https://www.hepsiburada.com/xaser-elite-x90-ryzen-7-7800x3d-16gb-ddr5-ram-1tb-m-2-nvme-ssd-8gb-rtx5060-sivi-sogutmali-oyuncu-tavsiye-sistem-p-HBCV0000DB652C?utm_source=__SRC__&utm_medium=otonom&utm_campaign=netfirsat",
-    "raw": "https://www.hepsiburada.com/xaser-elite-x90-ryzen-7-7800x3d-16gb-ddr5-ram-1tb-m-2-nvme-ssd-8gb-rtx5060-sivi-sogutmali-oyuncu-tavsiye-sistem-p-HBCV0000DB652C",
-    "store": "HEPSIBURADA",
-    "title": "Xaser Elite X90 Ryzen 7 7800X3D 16GB Ddr5 Ram 1tb M.2 Nvme SSD 8gb RTX5060 Sıvı Soğutmalı Oyuncu Tavsiye Sistem",
     "discount": 12,
     "coupon": ""
   }
